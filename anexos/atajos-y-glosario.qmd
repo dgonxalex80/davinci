@@ -1,0 +1,144 @@
+---
+title: "Anexo A"
+---
+
+## Atajos de teclado más útiles
+
+### Importación y proyecto
+
+| Acción | Atajo |
+|---|---|
+| Importar archivos y medios | `Ctrl/Cmd + I` |
+| Importar línea de tiempo | `Ctrl/Cmd + Shift + I` |
+| Exportar proyecto | `Ctrl/Cmd + E` |
+| Renombrar clip o medio | `F2` |
+| Seleccionar todo | `Ctrl/Cmd + A` |
+| Cancelar selección | `Ctrl/Cmd + Shift + A` |
+
+### Edición
+
+| Acción | Atajo |
+|---|---|
+| Selección | `A` |
+| Corte | `B` |
+| Recorte | `T` |
+| Recorte dinámico | `W` |
+| Alternar modos deslizar/desplazar | `S` |
+| Asignar punto de entrada | `I` |
+| Asignar punto de salida | `O` |
+| Eliminar puntos de entrada y salida | `Alt/Opt + X` |
+| Marcar clip | `X` |
+| Insertar clip o medio | `F9` |
+| Sobreescribir clip o medio | `F10` |
+| Reemplazar clip o medio | `F11` |
+| Superponer clip o medio | `F12` |
+| Añadir al final de la línea de tiempo | `Shift + F12` |
+| Pegar e insertar | `Ctrl/Cmd + Shift + V` |
+| Sobreescribir y propagar un clip | `Shift + F10` |
+| Insertar y ajustar la duración | `Shift + F11` |
+| Eliminar clip o selección | `Suprimir` |
+| Eliminar y propagar selección | `Shift + Suprimir` |
+| Cortar y propagar | `Ctrl/Cmd + Shift + X` |
+| Cortar clip en la posición del cursor | `Shift + B` |
+| Dividir clip en la posición de la línea de tiempo | `Ctrl/Cmd + \` |
+| Unir clips | `Alt/Opt + \` |
+| Hacer coincidir fotogramas | `F` |
+| Atraer el cabezal | `N` |
+| Agregar marcador | `M` |
+| Agregar transición | `Ctrl/Cmd + T` |
+| Agregar transición de video | `Alt/Opt + T` |
+| Agregar transición de audio | `Shift + T` |
+
+### Timeline y reproducción
+
+| Acción | Atajo |
+|---|---|
+| Alternar clips a la izquierda | `Ctrl/Cmd + Shift + ,` |
+| Alternar clips a la derecha | `Ctrl/Cmd + Shift + .` |
+| Fotograma a la izquierda | `,` |
+| Fotograma a la derecha | `.` |
+| Reproducir o pausar | `Space` |
+| Reproducir selección actual | `/` |
+| Activar reproducción en bucle | `Ctrl/Cmd + /` |
+| Reproducir hacia atrás, parar y hacia delante | `J`, `K`, `L` |
+| Cambiar velocidad del clip seleccionado | `R` |
+| Congelar la imagen seleccionada | `Shift + R` |
+| Mostrar controles de procesamiento | `Ctrl/Cmd + R` |
+| Restablecer procesamiento | `Ctrl/Cmd + Alt/Opt + R` |
+| Mostrar editor de curvas | `Shift + C` |
+| Agregar fotograma clave | `Ctrl/Cmd + [` |
+| Agregar fotograma clave estático | `Ctrl/Cmd + ]` |
+| Trasladar fotogramas seleccionados | `Ctrl/Cmd + Cursores` |
+
+### Color y Fusion
+
+| Acción | Atajo |
+|---|---|
+| Abrir selector de herramientas de Fusion | `Shift + Espacio` |
+| Agrupar nodos | `Ctrl/Cmd + G` |
+| Visualizar nodo en monitor 1 | `1` |
+| Visualizar nodo en monitor 2 | `2` |
+| Añadir nodo en serie | `Alt/Opt + S` |
+| Añadir nodo en serie antes del actual | `Shift + S` |
+| Añadir nodo en paralelo | `Alt/Opt + P` |
+| Añadir nodo en una capa | `Alt/Opt + L` |
+| Añadir nodo invertido | `Alt/Opt + O` |
+| Añadir nodo separador | `Alt/Opt + Y` |
+| Activar o desactivar nodos seleccionados | `Ctrl/Cmd + D` |
+| Activar o desactivar todos los nodos | `Alt/Opt + D` |
+| Desactivar ajustes de Color y Fusion | `Shift + D` |
+
+### Visualización
+
+| Acción | Atajo |
+|---|---|
+| Ajustar zoom al tamaño de la ventana | `Shift + Z` |
+| Activar pantalla amplia | `Alt/Opt + F` |
+| Activar pantalla completa | `Ctrl/Cmd + F` |
+
+## Recomendación práctica
+
+La tabla se basó en el documento [books/Atajos DaVinci.pdf](/home/deg/Documentos/PERSONALES/ESCUELA/repository/davinci/books/Atajos%20DaVinci.pdf). Empieza memorizando solo los atajos que repites todos los días. La velocidad llega por repetición, no por memorizar listas largas de golpe.
+
+## Glosario básico de edición
+
+### Timeline
+
+Secuencia donde organizas el video final.
+
+### Media Pool
+
+Biblioteca del material importado.
+
+### Clip
+
+Unidad individual de video, audio o imagen.
+
+### Trim
+
+Ajuste fino del inicio o final de un clip.
+
+### Render
+
+Proceso de generar el archivo final exportado.
+
+### Frame rate
+
+Cantidad de fotogramas por segundo.
+
+### Nodo
+
+Bloque de operación usado en Fusion o Color.
+
+### Keyframe
+
+Punto que define un cambio en una animación o parámetro.
+
+## Uso recomendado del anexo
+
+Consulta este anexo cuando olvides un término o quieras acelerar acciones repetitivas.
+
+## Referencias
+
+-   Manual oficial de DaVinci Resolve.
+-   [Referencias generales](../references.qmd).

@@ -1,0 +1,72 @@
+---
+title: "Capítulo 5"
+---
+
+# Organización del material
+
+## Objetivo
+
+Mantener el proyecto ordenado para editar más rápido y reducir errores.
+
+## Crear bins o carpetas
+
+Los bins permiten clasificar el material dentro del proyecto.
+
+Una organización simple puede ser:
+
+-   video principal,
+-   audio,
+-   música,
+-   imágenes,
+-   títulos,
+-   exportaciones de referencia.
+
+## Renombrar clips
+
+Renombrar clips ayuda a reconocer contenido sin abrir cada archivo.
+
+## Clasificación por tipo
+
+Separar por formato o función mejora la velocidad de búsqueda.
+
+## Uso de metadatos básicos
+
+Los metadatos facilitan filtrar clips por:
+
+-   fecha,
+-   cámara,
+-   escena,
+-   descripción.
+
+## Smart Bins
+
+Los Smart Bins permiten agrupar clips automáticamente según reglas. Son útiles cuando el proyecto crece y necesitas localizar material por:
+
+- tipo de archivo,
+- palabra clave,
+- cámara,
+- metadatos concretos.
+
+Para un principiante no son obligatorios, pero conviene saber que existen porque aceleran mucho la organización.
+
+## Buenas prácticas
+
+-   Usa nombres breves pero descriptivos.
+-   Mantén una lógica uniforme.
+-   No mezcles archivos finales con material fuente.
+-   Elimina duplicados inútiles.
+
+## Consejo práctico
+
+Si el proyecto dura más de un día, la organización deja de ser opcional.
+
+## Mini práctica
+
+Crea bins para `video`, `audio`, `musica` e `imagenes`. Clasifica tus archivos y renombra al menos cinco clips.
+
+## Referencias sugeridas
+
+-   Material oficial sobre organización de media.
+-   Guías del principiante y del editor sobre bins y Smart Bins.
+-   [Anexo de carpetas y checklist](../anexos/errores-carpetas-y-checklist.qmd).
+-   [Referencias generales](../references.qmd).

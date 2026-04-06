@@ -1,0 +1,1108 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.26">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="dgonzalez">
+
+<title>DaVinci Resolve desde cero</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./capitulos/capitulo-01.html" rel="next">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-587c61ba64f3a5504c4d52d930310e48.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-783fb454f434f39bd664e3b0f8e25066.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No se han encontrado resultados",
+    "search-matching-documents-text": "documentos encontrados",
+    "search-copy-link-title": "Copiar el enlace en la búsqueda",
+    "search-hide-matches-text": "Ocultar resultados adicionales",
+    "search-more-match-text": "resultado adicional en este documento",
+    "search-more-matches-text": "resultados adicionales en este documento",
+    "search-clear-button-title": "Borrar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Buscar"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-sidebar docked quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./index.html"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Inicio</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Buscar" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Contenido</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Buscar"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Inicio</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/capitulo-01.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Capítulo 1</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/capitulo-02.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Capítulo 2</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/capitulo-03.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Capítulo 3</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/capitulo-04.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Capítulo 4</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/capitulo-05.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Capítulo 5</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/capitulo-06.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Capítulo 6</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/capitulo-07.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Capítulo 7</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/capitulo-08.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Capítulo 8</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/capitulo-09.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Capítulo 9</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/capitulo-10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Capítulo 10</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/capitulo-11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Capítulo 11</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/capitulo-12.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Capítulo 12</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/capitulo-13.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Capítulo 13</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/capitulo-14.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Capítulo 14</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/capitulo-15.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Capítulo 15</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/capitulo-16.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Capítulo 16</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/capitulo-17.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Capítulo 17</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/capitulo-18.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Capítulo 18</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/capitulo-19.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Capítulo 19</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/capitulo-20.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Capítulo 20</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Apéndices</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Alternar sección">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./anexos/atajos-y-glosario.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Anexo A</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./anexos/errores-carpetas-y-checklist.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Anexo B</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./anexos/flujo-produccion-audiovisual.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Anexo C. Flujo de producción audiovisual</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">D</span>&nbsp; <span class="chapter-title">Referencias</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">En esta página</h2>
+   
+  <ul>
+  <li><a href="#qué-encontrarás" id="toc-qué-encontrarás" class="nav-link active" data-scroll-target="#qué-encontrarás"><span class="header-section-number">1.1</span> Qué encontrarás</a></li>
+  <li><a href="#resumen-práctico-para-editar-un-video-de-la-forma-más-simple" id="toc-resumen-práctico-para-editar-un-video-de-la-forma-más-simple" class="nav-link" data-scroll-target="#resumen-práctico-para-editar-un-video-de-la-forma-más-simple"><span class="header-section-number">1.2</span> Resumen práctico para editar un video de la forma más simple</a></li>
+  <li><a href="#regla-práctica-para-principiantes" id="toc-regla-práctica-para-principiantes" class="nav-link" data-scroll-target="#regla-práctica-para-principiantes"><span class="header-section-number">1.3</span> Regla práctica para principiantes</a></li>
+  <li><a href="#cómo-usar-este-material" id="toc-cómo-usar-este-material" class="nav-link" data-scroll-target="#cómo-usar-este-material"><span class="header-section-number">1.4</span> Cómo usar este material</a></li>
+  <li><a href="#temas-complementarios-incorporados" id="toc-temas-complementarios-incorporados" class="nav-link" data-scroll-target="#temas-complementarios-incorporados"><span class="header-section-number">1.5</span> Temas complementarios incorporados</a></li>
+  <li><a href="#índice-del-contenido" id="toc-índice-del-contenido" class="nav-link" data-scroll-target="#índice-del-contenido"><span class="header-section-number">1.6</span> Índice del contenido</a>
+  <ul class="collapse">
+  <li><a href="#capítulo-1.-introducción-a-davinci-resolve" id="toc-capítulo-1.-introducción-a-davinci-resolve" class="nav-link" data-scroll-target="#capítulo-1.-introducción-a-davinci-resolve"><span class="header-section-number">1.6.1</span> Capítulo 1. Introducción a DaVinci Resolve</a></li>
+  <li><a href="#capítulo-2.-instalación-y-configuración-inicial" id="toc-capítulo-2.-instalación-y-configuración-inicial" class="nav-link" data-scroll-target="#capítulo-2.-instalación-y-configuración-inicial"><span class="header-section-number">1.6.2</span> Capítulo 2. Instalación y configuración inicial</a></li>
+  <li><a href="#capítulo-3.-primer-contacto-con-la-interfaz" id="toc-capítulo-3.-primer-contacto-con-la-interfaz" class="nav-link" data-scroll-target="#capítulo-3.-primer-contacto-con-la-interfaz"><span class="header-section-number">1.6.3</span> Capítulo 3. Primer contacto con la interfaz</a></li>
+  <li><a href="#capítulo-4.-creación-de-proyectos" id="toc-capítulo-4.-creación-de-proyectos" class="nav-link" data-scroll-target="#capítulo-4.-creación-de-proyectos"><span class="header-section-number">1.6.4</span> Capítulo 4. Creación de proyectos</a></li>
+  <li><a href="#capítulo-5.-organización-del-material" id="toc-capítulo-5.-organización-del-material" class="nav-link" data-scroll-target="#capítulo-5.-organización-del-material"><span class="header-section-number">1.6.5</span> Capítulo 5. Organización del material</a></li>
+  <li><a href="#capítulo-6.-edición-básica-en-la-página-cut" id="toc-capítulo-6.-edición-básica-en-la-página-cut" class="nav-link" data-scroll-target="#capítulo-6.-edición-básica-en-la-página-cut"><span class="header-section-number">1.6.6</span> Capítulo 6. Edición básica en la página Cut</a></li>
+  <li><a href="#capítulo-7.-edición-básica-en-la-página-edit" id="toc-capítulo-7.-edición-básica-en-la-página-edit" class="nav-link" data-scroll-target="#capítulo-7.-edición-básica-en-la-página-edit"><span class="header-section-number">1.6.7</span> Capítulo 7. Edición básica en la página Edit</a></li>
+  <li><a href="#capítulo-8.-herramientas-esenciales-de-edición" id="toc-capítulo-8.-herramientas-esenciales-de-edición" class="nav-link" data-scroll-target="#capítulo-8.-herramientas-esenciales-de-edición"><span class="header-section-number">1.6.8</span> Capítulo 8. Herramientas esenciales de edición</a></li>
+  <li><a href="#capítulo-9.-transiciones-y-ritmo-visual" id="toc-capítulo-9.-transiciones-y-ritmo-visual" class="nav-link" data-scroll-target="#capítulo-9.-transiciones-y-ritmo-visual"><span class="header-section-number">1.6.9</span> Capítulo 9. Transiciones y ritmo visual</a></li>
+  <li><a href="#capítulo-10.-texto-títulos-y-elementos-gráficos" id="toc-capítulo-10.-texto-títulos-y-elementos-gráficos" class="nav-link" data-scroll-target="#capítulo-10.-texto-títulos-y-elementos-gráficos"><span class="header-section-number">1.6.10</span> Capítulo 10. Texto, títulos y elementos gráficos</a></li>
+  <li><a href="#capítulo-11.-trabajo-con-audio" id="toc-capítulo-11.-trabajo-con-audio" class="nav-link" data-scroll-target="#capítulo-11.-trabajo-con-audio"><span class="header-section-number">1.6.11</span> Capítulo 11. Trabajo con audio</a></li>
+  <li><a href="#capítulo-12.-introducción-a-fairlight" id="toc-capítulo-12.-introducción-a-fairlight" class="nav-link" data-scroll-target="#capítulo-12.-introducción-a-fairlight"><span class="header-section-number">1.6.12</span> Capítulo 12. Introducción a Fairlight</a></li>
+  <li><a href="#capítulo-13.-corrección-de-color-básica" id="toc-capítulo-13.-corrección-de-color-básica" class="nav-link" data-scroll-target="#capítulo-13.-corrección-de-color-básica"><span class="header-section-number">1.6.13</span> Capítulo 13. Corrección de color básica</a></li>
+  <li><a href="#capítulo-14.-uso-inicial-de-fusion" id="toc-capítulo-14.-uso-inicial-de-fusion" class="nav-link" data-scroll-target="#capítulo-14.-uso-inicial-de-fusion"><span class="header-section-number">1.6.14</span> Capítulo 14. Uso inicial de Fusion</a></li>
+  <li><a href="#capítulo-15.-velocidad-zoom-y-efectos-básicos" id="toc-capítulo-15.-velocidad-zoom-y-efectos-básicos" class="nav-link" data-scroll-target="#capítulo-15.-velocidad-zoom-y-efectos-básicos"><span class="header-section-number">1.6.15</span> Capítulo 15. Velocidad, zoom y efectos básicos</a></li>
+  <li><a href="#capítulo-16.-exportación-del-proyecto" id="toc-capítulo-16.-exportación-del-proyecto" class="nav-link" data-scroll-target="#capítulo-16.-exportación-del-proyecto"><span class="header-section-number">1.6.16</span> Capítulo 16. Exportación del proyecto</a></li>
+  <li><a href="#capítulo-17.-proyecto-práctico-guiado" id="toc-capítulo-17.-proyecto-práctico-guiado" class="nav-link" data-scroll-target="#capítulo-17.-proyecto-práctico-guiado"><span class="header-section-number">1.6.17</span> Capítulo 17. Proyecto práctico guiado</a></li>
+  <li><a href="#capítulo-18.-buenas-prácticas-de-edición" id="toc-capítulo-18.-buenas-prácticas-de-edición" class="nav-link" data-scroll-target="#capítulo-18.-buenas-prácticas-de-edición"><span class="header-section-number">1.6.18</span> Capítulo 18. Buenas prácticas de edición</a></li>
+  <li><a href="#capítulo-19.-ejercicios-para-practicar" id="toc-capítulo-19.-ejercicios-para-practicar" class="nav-link" data-scroll-target="#capítulo-19.-ejercicios-para-practicar"><span class="header-section-number">1.6.19</span> Capítulo 19. Ejercicios para practicar</a></li>
+  <li><a href="#capítulo-20.-ruta-para-seguir-avanzando" id="toc-capítulo-20.-ruta-para-seguir-avanzando" class="nav-link" data-scroll-target="#capítulo-20.-ruta-para-seguir-avanzando"><span class="header-section-number">1.6.20</span> Capítulo 20. Ruta para seguir avanzando</a></li>
+  </ul></li>
+  <li><a href="#anexos" id="toc-anexos" class="nav-link" data-scroll-target="#anexos"><span class="header-section-number">1.7</span> Anexos</a>
+  <ul class="collapse">
+  <li><a href="#anexo-a.-atajos-y-glosario-básico" id="toc-anexo-a.-atajos-y-glosario-básico" class="nav-link" data-scroll-target="#anexo-a.-atajos-y-glosario-básico"><span class="header-section-number">1.7.1</span> Anexo A. Atajos y glosario básico</a></li>
+  <li><a href="#anexo-b.-errores-frecuentes-carpetas-y-checklist" id="toc-anexo-b.-errores-frecuentes-carpetas-y-checklist" class="nav-link" data-scroll-target="#anexo-b.-errores-frecuentes-carpetas-y-checklist"><span class="header-section-number">1.7.2</span> Anexo B. Errores frecuentes, carpetas y checklist</a></li>
+  <li><a href="#anexo-c.-flujo-de-producción-audiovisual" id="toc-anexo-c.-flujo-de-producción-audiovisual" class="nav-link" data-scroll-target="#anexo-c.-flujo-de-producción-audiovisual"><span class="header-section-number">1.7.3</span> Anexo C. Flujo de producción audiovisual</a></li>
+  </ul></li>
+  <li><a href="#referencias-de-estudio" id="toc-referencias-de-estudio" class="nav-link" data-scroll-target="#referencias-de-estudio"><span class="header-section-number">1.8</span> Referencias de estudio</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">DaVinci Resolve desde cero</h1>
+<p class="subtitle lead">Aprendizaje práctico de edición de video con DaVinci Resolve</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Autor/a</div>
+    <div class="quarto-title-meta-contents">
+             <p>dgonzalez </p>
+          </div>
+  </div>
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><img src="img/logo.png" class="page-logo img-fluid" alt="Logo del curso de DaVinci Resolve"></p>
+<div class="hero-intro">
+<p><span class="hero-badge">Curso DaVinci</span></p>
+<section id="davinci-resolve-desde-cero" class="level1" data-number="1">
+<h1 data-number="1"><span class="header-section-number">1</span> DaVinci Resolve desde cero</h1>
+<p>Aprende edición de video con un recorrido progresivo, claro y práctico. Este libro web organiza el contenido en un capítulo por página para facilitar el estudio, la navegación y la publicación en GitHub Pages con <strong>Quarto</strong>.</p>
+</section>
+</div>
+<div class="feature-card">
+<p>Bienvenido al curso de <strong>DaVinci Resolve</strong> orientado al aprendizaje de edición de video desde cero.</p>
+<p>Desde la instalación y la organización del material hasta la exportación final, el enfoque está pensado para avanzar sin complejidad innecesaria y con resultados útiles desde las primeras prácticas.</p>
+</div>
+<section id="qué-encontrarás" class="level2" data-number="1.1">
+<h2 data-number="1.1" class="anchored" data-anchor-id="qué-encontrarás"><span class="header-section-number">1.1</span> Qué encontrarás</h2>
+<ul>
+<li>20 capítulos ordenados desde la instalación hasta la ruta de especialización.</li>
+<li>Un enfoque orientado a principiantes, con lenguaje simple y tareas concretas.</li>
+<li>Anexos con atajos, glosario, errores comunes, estructura de carpetas y checklist.</li>
+<li>Una página final de referencias para ampliar el estudio con fuentes oficiales.</li>
+<li>Temas complementarios reforzados con manuales y guías incluidas en <code>books/</code>.</li>
+</ul>
+</section>
+<section id="resumen-práctico-para-editar-un-video-de-la-forma-más-simple" class="level2" data-number="1.2">
+<h2 data-number="1.2" class="anchored" data-anchor-id="resumen-práctico-para-editar-un-video-de-la-forma-más-simple"><span class="header-section-number">1.2</span> Resumen práctico para editar un video de la forma más simple</h2>
+<p>Si tu objetivo es editar rápido y bien, este es el flujo mínimo recomendado:</p>
+<ol type="1">
+<li>Crea un proyecto nuevo y define la resolución y el frame rate antes de importar clips.</li>
+<li>Importa todo al Media Pool y separa video, audio, imágenes y música en carpetas.</li>
+<li>En la página Edit, arma primero una versión simple del video con cortes directos.</li>
+<li>Elimina errores, pausas largas, repeticiones y espacios vacíos.</li>
+<li>Ajusta el audio para que la voz sea clara y la música no distraiga.</li>
+<li>Corrige color solo con lo esencial: brillo, contraste y saturación.</li>
+<li>Agrega un título simple si hace falta.</li>
+<li>Exporta en MP4 con un preset para web o YouTube.</li>
+</ol>
+</section>
+<section id="regla-práctica-para-principiantes" class="level2" data-number="1.3">
+<h2 data-number="1.3" class="anchored" data-anchor-id="regla-práctica-para-principiantes"><span class="header-section-number">1.3</span> Regla práctica para principiantes</h2>
+<p>Al comenzar, concéntrate solo en estas páginas:</p>
+<ul>
+<li><strong>Media</strong> para importar y organizar.</li>
+<li><strong>Edit</strong> para cortar, mover y montar.</li>
+<li><strong>Color</strong> para corregir lo básico.</li>
+<li><strong>Deliver</strong> para exportar.</li>
+</ul>
+<p>Eso cubre la mayoría de proyectos iniciales sin perder tiempo en herramientas avanzadas antes de dominar la base.</p>
+</section>
+<section id="cómo-usar-este-material" class="level2" data-number="1.4">
+<h2 data-number="1.4" class="anchored" data-anchor-id="cómo-usar-este-material"><span class="header-section-number">1.4</span> Cómo usar este material</h2>
+<ul>
+<li>Lee los capítulos en orden si nunca has usado Resolve.</li>
+<li>Si ya instalaste el programa, puedes empezar desde el capítulo 3 o 4.</li>
+<li>Después de cada capítulo, intenta aplicar lo aprendido en un proyecto corto.</li>
+<li>Usa los anexos como material de consulta rápida mientras editas.</li>
+</ul>
+</section>
+<section id="temas-complementarios-incorporados" class="level2" data-number="1.5">
+<h2 data-number="1.5" class="anchored" data-anchor-id="temas-complementarios-incorporados"><span class="header-section-number">1.5</span> Temas complementarios incorporados</h2>
+<p>Con base en los manuales y guías disponibles en la carpeta <code>books/</code>, el curso ahora refuerza también:</p>
+<ul>
+<li>respaldos del proyecto y duplicación de timelines,</li>
+<li>Smart Bins y organización automática,</li>
+<li>uso de subclips y apoyo de B-roll,</li>
+<li>marcadores para revisar y acelerar el montaje,</li>
+<li>continuidad de color y shot matching,</li>
+<li>monitoreo y orden de pistas de audio,</li>
+<li>exportación rápida y presets,</li>
+<li>el flujo completo de preproducción, producción y postproducción.</li>
+</ul>
+<p><img src="img/metodologia2.png" class="content-image img-fluid" alt="Metodología general del curso"></p>
+</section>
+<section id="índice-del-contenido" class="level2" data-number="1.6">
+<h2 data-number="1.6" class="anchored" data-anchor-id="índice-del-contenido"><span class="header-section-number">1.6</span> Índice del contenido</h2>
+<p><img src="img/esquema.png" class="content-image img-fluid" alt="Esquema general del curso de DaVinci Resolve"></p>
+<section id="capítulo-1.-introducción-a-davinci-resolve" class="level3" data-number="1.6.1">
+<h3 data-number="1.6.1" class="anchored" data-anchor-id="capítulo-1.-introducción-a-davinci-resolve"><span class="header-section-number">1.6.1</span> Capítulo 1. Introducción a DaVinci Resolve</h3>
+<ul>
+<li>Qué es DaVinci Resolve.</li>
+<li>Para qué sirve.</li>
+<li>Diferencia entre versión gratuita y Studio.</li>
+<li>Páginas principales: Media, Cut, Edit, Fusion, Color, Fairlight y Deliver.</li>
+<li>Flujo general de trabajo.</li>
+</ul>
+</section>
+<section id="capítulo-2.-instalación-y-configuración-inicial" class="level3" data-number="1.6.2">
+<h3 data-number="1.6.2" class="anchored" data-anchor-id="capítulo-2.-instalación-y-configuración-inicial"><span class="header-section-number">1.6.2</span> Capítulo 2. Instalación y configuración inicial</h3>
+<ul>
+<li>Descarga e instalación.</li>
+<li>Requisitos básicos del equipo.</li>
+<li>Configuración inicial del programa.</li>
+<li>Ajustes de proyecto.</li>
+<li>Configuración de carpetas de trabajo.</li>
+<li>Organización de archivos antes de editar.</li>
+</ul>
+</section>
+<section id="capítulo-3.-primer-contacto-con-la-interfaz" class="level3" data-number="1.6.3">
+<h3 data-number="1.6.3" class="anchored" data-anchor-id="capítulo-3.-primer-contacto-con-la-interfaz"><span class="header-section-number">1.6.3</span> Capítulo 3. Primer contacto con la interfaz</h3>
+<ul>
+<li>Estructura general de la pantalla.</li>
+<li>Panel de medios.</li>
+<li>Monitor de vista previa.</li>
+<li>Línea de tiempo.</li>
+<li>Inspector.</li>
+<li>Barra de herramientas.</li>
+<li>Personalización del espacio de trabajo.</li>
+</ul>
+</section>
+<section id="capítulo-4.-creación-de-proyectos" class="level3" data-number="1.6.4">
+<h3 data-number="1.6.4" class="anchored" data-anchor-id="capítulo-4.-creación-de-proyectos"><span class="header-section-number">1.6.4</span> Capítulo 4. Creación de proyectos</h3>
+<ul>
+<li>Crear un proyecto nuevo.</li>
+<li>Guardar y abrir proyectos.</li>
+<li>Configurar resolución y frame rate.</li>
+<li>Importar video, audio e imágenes.</li>
+<li>Diferencia entre Media Pool y Timeline.</li>
+<li>Respaldo del proyecto y copias de seguridad.</li>
+</ul>
+</section>
+<section id="capítulo-5.-organización-del-material" class="level3" data-number="1.6.5">
+<h3 data-number="1.6.5" class="anchored" data-anchor-id="capítulo-5.-organización-del-material"><span class="header-section-number">1.6.5</span> Capítulo 5. Organización del material</h3>
+<ul>
+<li>Crear bins o carpetas.</li>
+<li>Renombrar clips.</li>
+<li>Clasificar archivos por tipo.</li>
+<li>Uso de metadatos básicos.</li>
+<li>Smart Bins y organización automática.</li>
+<li>Buenas prácticas de orden.</li>
+</ul>
+</section>
+<section id="capítulo-6.-edición-básica-en-la-página-cut" class="level3" data-number="1.6.6">
+<h3 data-number="1.6.6" class="anchored" data-anchor-id="capítulo-6.-edición-básica-en-la-página-cut"><span class="header-section-number">1.6.6</span> Capítulo 6. Edición básica en la página Cut</h3>
+<ul>
+<li>Qué es la página Cut.</li>
+<li>Cuándo conviene usarla.</li>
+<li>Insertar clips rápidamente.</li>
+<li>Recortar inicio y final.</li>
+<li>Navegación rápida.</li>
+<li>Ensamblar un video corto.</li>
+</ul>
+</section>
+<section id="capítulo-7.-edición-básica-en-la-página-edit" class="level3" data-number="1.6.7">
+<h3 data-number="1.6.7" class="anchored" data-anchor-id="capítulo-7.-edición-básica-en-la-página-edit"><span class="header-section-number">1.6.7</span> Capítulo 7. Edición básica en la página Edit</h3>
+<ul>
+<li>Diferencias entre Cut y Edit.</li>
+<li>Crear una secuencia.</li>
+<li>Agregar clips a la línea de tiempo.</li>
+<li>Uso de subclips y B-roll.</li>
+<li>Herramientas de selección y corte.</li>
+<li>Mover, recortar y reorganizar clips.</li>
+<li>Duplicar timelines para proteger versiones.</li>
+<li>Borrar errores y espacios vacíos.</li>
+</ul>
+</section>
+<section id="capítulo-8.-herramientas-esenciales-de-edición" class="level3" data-number="1.6.8">
+<h3 data-number="1.6.8" class="anchored" data-anchor-id="capítulo-8.-herramientas-esenciales-de-edición"><span class="header-section-number">1.6.8</span> Capítulo 8. Herramientas esenciales de edición</h3>
+<ul>
+<li>Blade o cuchilla.</li>
+<li>Trim.</li>
+<li>Zoom en la línea de tiempo.</li>
+<li>Snapping.</li>
+<li>Marcadores y revisión de puntos clave.</li>
+<li>Deshacer y rehacer.</li>
+<li>Copiar y pegar atributos.</li>
+<li>Uso correcto de pistas de video y audio.</li>
+</ul>
+</section>
+<section id="capítulo-9.-transiciones-y-ritmo-visual" class="level3" data-number="1.6.9">
+<h3 data-number="1.6.9" class="anchored" data-anchor-id="capítulo-9.-transiciones-y-ritmo-visual"><span class="header-section-number">1.6.9</span> Capítulo 9. Transiciones y ritmo visual</h3>
+<ul>
+<li>Qué es una transición.</li>
+<li>Cortes directos.</li>
+<li>Fundidos de entrada y salida.</li>
+<li>Transiciones entre clips.</li>
+<li>Cuándo usar y cuándo no abusar de ellas.</li>
+<li>Cómo mejorar el ritmo del video.</li>
+</ul>
+</section>
+<section id="capítulo-10.-texto-títulos-y-elementos-gráficos" class="level3" data-number="1.6.10">
+<h3 data-number="1.6.10" class="anchored" data-anchor-id="capítulo-10.-texto-títulos-y-elementos-gráficos"><span class="header-section-number">1.6.10</span> Capítulo 10. Texto, títulos y elementos gráficos</h3>
+<ul>
+<li>Agregar títulos simples.</li>
+<li>Modificar fuente, tamaño y color.</li>
+<li>Posición y animación básica.</li>
+<li>Subtítulos sencillos.</li>
+<li>Insertar imágenes y logotipos.</li>
+<li>Superponer textos sobre video.</li>
+</ul>
+</section>
+<section id="capítulo-11.-trabajo-con-audio" class="level3" data-number="1.6.11">
+<h3 data-number="1.6.11" class="anchored" data-anchor-id="capítulo-11.-trabajo-con-audio"><span class="header-section-number">1.6.11</span> Capítulo 11. Trabajo con audio</h3>
+<ul>
+<li>Importar música y voz.</li>
+<li>Diferencia entre audio mono y estéreo.</li>
+<li>Subir y bajar volumen.</li>
+<li>Cortar audio.</li>
+<li>Fundidos de audio.</li>
+<li>Monitoreo y orden de pistas.</li>
+<li>Balance entre voz, música y efectos.</li>
+<li>Evitar saturación y distorsión.</li>
+</ul>
+</section>
+<section id="capítulo-12.-introducción-a-fairlight" class="level3" data-number="1.6.12">
+<h3 data-number="1.6.12" class="anchored" data-anchor-id="capítulo-12.-introducción-a-fairlight"><span class="header-section-number">1.6.12</span> Capítulo 12. Introducción a Fairlight</h3>
+<ul>
+<li>Qué es Fairlight.</li>
+<li>Herramientas básicas de audio.</li>
+<li>Normalización de volumen.</li>
+<li>Ecualización básica.</li>
+<li>Reducción simple de ruido.</li>
+<li>Mejora de claridad en la voz.</li>
+</ul>
+</section>
+<section id="capítulo-13.-corrección-de-color-básica" class="level3" data-number="1.6.13">
+<h3 data-number="1.6.13" class="anchored" data-anchor-id="capítulo-13.-corrección-de-color-básica"><span class="header-section-number">1.6.13</span> Capítulo 13. Corrección de color básica</h3>
+<ul>
+<li>Qué es la página Color.</li>
+<li>Conceptos de brillo, contraste y saturación.</li>
+<li>Balance de blancos.</li>
+<li>Ajuste de exposición.</li>
+<li>Mejorar apariencia general del video.</li>
+<li>Introducción a nodos.</li>
+<li>Continuidad entre planos.</li>
+<li>Shot matching básico.</li>
+<li>Correcciones básicas sin complicarse.</li>
+</ul>
+</section>
+<section id="capítulo-14.-uso-inicial-de-fusion" class="level3" data-number="1.6.14">
+<h3 data-number="1.6.14" class="anchored" data-anchor-id="capítulo-14.-uso-inicial-de-fusion"><span class="header-section-number">1.6.14</span> Capítulo 14. Uso inicial de Fusion</h3>
+<ul>
+<li>Qué es Fusion.</li>
+<li>Para qué sirve.</li>
+<li>Diferencia entre edición y composición.</li>
+<li>Concepto de nodos.</li>
+<li>Crear una animación simple de texto.</li>
+<li>Efectos básicos sin entrar en complejidad.</li>
+</ul>
+</section>
+<section id="capítulo-15.-velocidad-zoom-y-efectos-básicos" class="level3" data-number="1.6.15">
+<h3 data-number="1.6.15" class="anchored" data-anchor-id="capítulo-15.-velocidad-zoom-y-efectos-básicos"><span class="header-section-number">1.6.15</span> Capítulo 15. Velocidad, zoom y efectos básicos</h3>
+<ul>
+<li>Cámara lenta y rápida.</li>
+<li>Congelar fotogramas.</li>
+<li>Zoom digital.</li>
+<li>Reencuadre.</li>
+<li>Efectos sencillos.</li>
+<li>Cuándo usar efectos con moderación.</li>
+</ul>
+</section>
+<section id="capítulo-16.-exportación-del-proyecto" class="level3" data-number="1.6.16">
+<h3 data-number="1.6.16" class="anchored" data-anchor-id="capítulo-16.-exportación-del-proyecto"><span class="header-section-number">1.6.16</span> Capítulo 16. Exportación del proyecto</h3>
+<ul>
+<li>Qué es la página Deliver.</li>
+<li>Configuraciones de exportación.</li>
+<li>Exportar en MP4.</li>
+<li>Exportar para YouTube.</li>
+<li>Exportación rápida y presets.</li>
+<li>Exportar en buena calidad sin archivos demasiado pesados.</li>
+<li>Errores comunes al exportar.</li>
+</ul>
+</section>
+<section id="capítulo-17.-proyecto-práctico-guiado" class="level3" data-number="1.6.17">
+<h3 data-number="1.6.17" class="anchored" data-anchor-id="capítulo-17.-proyecto-práctico-guiado"><span class="header-section-number">1.6.17</span> Capítulo 17. Proyecto práctico guiado</h3>
+<ul>
+<li>Crear un video corto desde cero.</li>
+<li>Importar clips.</li>
+<li>Ordenarlos.</li>
+<li>Cortar errores.</li>
+<li>Agregar música.</li>
+<li>Poner título.</li>
+<li>Ajustar color básico.</li>
+<li>Exportar el video final.</li>
+</ul>
+</section>
+<section id="capítulo-18.-buenas-prácticas-de-edición" class="level3" data-number="1.6.18">
+<h3 data-number="1.6.18" class="anchored" data-anchor-id="capítulo-18.-buenas-prácticas-de-edición"><span class="header-section-number">1.6.18</span> Capítulo 18. Buenas prácticas de edición</h3>
+<ul>
+<li>Cómo organizar proyectos.</li>
+<li>Cómo no perder archivos.</li>
+<li>Cómo nombrar exportaciones.</li>
+<li>Respaldo del trabajo.</li>
+<li>Qué errores cometen los principiantes.</li>
+<li>Consejos para editar más rápido.</li>
+</ul>
+</section>
+<section id="capítulo-19.-ejercicios-para-practicar" class="level3" data-number="1.6.19">
+<h3 data-number="1.6.19" class="anchored" data-anchor-id="capítulo-19.-ejercicios-para-practicar"><span class="header-section-number">1.6.19</span> Capítulo 19. Ejercicios para practicar</h3>
+<ul>
+<li>Editar una presentación personal.</li>
+<li>Crear un video familiar.</li>
+<li>Hacer un video corto para redes.</li>
+<li>Sincronizar voz con imágenes.</li>
+<li>Corregir audio bajo.</li>
+<li>Mejorar color de un clip oscuro.</li>
+</ul>
+</section>
+<section id="capítulo-20.-ruta-para-seguir-avanzando" class="level3" data-number="1.6.20">
+<h3 data-number="1.6.20" class="anchored" data-anchor-id="capítulo-20.-ruta-para-seguir-avanzando"><span class="header-section-number">1.6.20</span> Capítulo 20. Ruta para seguir avanzando</h3>
+<ul>
+<li>Profundizar en color.</li>
+<li>Aprender mejor Fairlight.</li>
+<li>Empezar con Fusion.</li>
+<li>Edición multicámara.</li>
+<li>Trabajo con subtítulos.</li>
+<li>Exportaciones profesionales.</li>
+<li>Organización de un portafolio de proyectos.</li>
+</ul>
+</section>
+</section>
+<section id="anexos" class="level2" data-number="1.7">
+<h2 data-number="1.7" class="anchored" data-anchor-id="anexos"><span class="header-section-number">1.7</span> Anexos</h2>
+<section id="anexo-a.-atajos-y-glosario-básico" class="level3" data-number="1.7.1">
+<h3 data-number="1.7.1" class="anchored" data-anchor-id="anexo-a.-atajos-y-glosario-básico"><span class="header-section-number">1.7.1</span> Anexo A. Atajos y glosario básico</h3>
+<ul>
+<li>Atajos de teclado más útiles.</li>
+<li>Conceptos esenciales de edición y postproducción.</li>
+</ul>
+</section>
+<section id="anexo-b.-errores-frecuentes-carpetas-y-checklist" class="level3" data-number="1.7.2">
+<h3 data-number="1.7.2" class="anchored" data-anchor-id="anexo-b.-errores-frecuentes-carpetas-y-checklist"><span class="header-section-number">1.7.2</span> Anexo B. Errores frecuentes, carpetas y checklist</h3>
+<ul>
+<li>Problemas comunes y soluciones rápidas.</li>
+<li>Estructura recomendada de carpetas.</li>
+<li>Checklist antes de exportar.</li>
+</ul>
+</section>
+<section id="anexo-c.-flujo-de-producción-audiovisual" class="level3" data-number="1.7.3">
+<h3 data-number="1.7.3" class="anchored" data-anchor-id="anexo-c.-flujo-de-producción-audiovisual"><span class="header-section-number">1.7.3</span> Anexo C. Flujo de producción audiovisual</h3>
+<ul>
+<li>Diagrama de preproducción, producción y postproducción.</li>
+<li>Tareas clave en cada etapa.</li>
+<li>Relación entre planeación, grabación, edición y entrega.</li>
+</ul>
+</section>
+</section>
+<section id="referencias-de-estudio" class="level2" data-number="1.8">
+<h2 data-number="1.8" class="anchored" data-anchor-id="referencias-de-estudio"><span class="header-section-number">1.8</span> Referencias de estudio</h2>
+<p>Consulta la página <a href="./references.html">Referencias</a> para revisar material oficial y recursos recomendados.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiado");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiado");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./capitulos/capitulo-01.html" class="pagination-link" aria-label="Capítulo 1">
+        <span class="nav-page-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Capítulo 1</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

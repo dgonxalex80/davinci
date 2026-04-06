@@ -1,0 +1,54 @@
+---
+title: "Capítulo 10"
+---
+
+# Texto, títulos y elementos gráficos
+
+## Objetivo
+
+Agregar textos y gráficos simples sin sobrecargar el video.
+
+## Títulos simples
+
+Un buen título debe ser:
+
+-   legible,
+-   breve,
+-   coherente con el contenido.
+
+## Fuente, tamaño y color
+
+Prioriza la lectura antes que el adorno. Evita combinar demasiados estilos.
+
+## Posición y animación básica
+
+La animación debe ser sutil. Un texto que entra limpio y sale limpio suele bastar.
+
+## Subtítulos sencillos
+
+Son útiles para:
+
+-   mejorar comprensión,
+-   facilitar accesibilidad,
+-   adaptar contenido a redes.
+
+## Imágenes y logotipos
+
+Úsalos solo si aportan contexto o identidad visual.
+
+## Superposición de texto sobre video
+
+Procura mantener contraste suficiente para no perder legibilidad.
+
+## Error común
+
+Llenar la pantalla con demasiados elementos a la vez.
+
+## Mini práctica
+
+Agrega un título de apertura, un rótulo con nombre y un cierre simple al final del video.
+
+## Referencias sugeridas
+
+-   Manual oficial de títulos y generadores.
+-   [Referencias generales](../references.qmd).

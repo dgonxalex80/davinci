@@ -1,0 +1,72 @@
+---
+title: "Capítulo 7"
+---
+
+# Edición básica en la página Edit
+
+## Objetivo
+
+Entender la página Edit como el espacio principal para la edición tradicional.
+
+## Diferencias entre Cut y Edit
+
+La página Cut prioriza rapidez. La página Edit ofrece más control y precisión.
+
+## Crear una secuencia
+
+La secuencia o timeline es la base del montaje. Allí ordenas la historia visual.
+
+## Agregar clips a la línea de tiempo
+
+Arrastra clips desde el Media Pool y colócalos según el orden narrativo deseado.
+
+## Uso de subclips y B-roll
+
+Los subclips ayudan a separar fragmentos útiles dentro de una toma más larga. Esto facilita trabajar con entrevistas, clases o grabaciones extensas.
+
+El B-roll sirve para cubrir cortes, enriquecer la narración y apoyar lo que se está diciendo con imágenes complementarias.
+
+## Herramientas de selección y corte
+
+Las acciones más comunes son:
+
+-   seleccionar,
+-   mover,
+-   cortar,
+-   recortar.
+
+## Reorganizar clips
+
+Mover bloques de contenido es normal en edición. El orden final casi nunca coincide con el orden de grabación.
+
+## Duplicar timelines para proteger versiones
+
+Antes de hacer cambios grandes, conviene duplicar la timeline. Así puedes:
+
+- probar una nueva estructura,
+- comparar variantes,
+- volver atrás sin destruir una versión funcional.
+
+## Borrar errores y espacios vacíos
+
+Elimina:
+
+-   silencios largos,
+-   errores al hablar,
+-   tomas repetidas,
+-   huecos negros.
+
+## Idea clave
+
+Editar no es solo cortar, sino decidir qué se queda y en qué momento aparece.
+
+## Mini práctica
+
+Edita una presentación personal de un minuto y elimina pausas innecesarias.
+
+## Referencias sugeridas
+
+-   Manual oficial de la página Edit.
+-   Guía del editor sobre subclips, B-roll y backups de timeline.
+-   [Glosario y atajos](../anexos/atajos-y-glosario.qmd).
+-   [Referencias generales](../references.qmd).

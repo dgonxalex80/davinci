@@ -1,0 +1,52 @@
+---
+title: "Anexo B"
+---
+
+## Errores frecuentes y solución
+
+### El audio está muy bajo
+
+Revisa ganancia, normalización y equilibrio con la música.
+
+### El video exportado pesa demasiado
+
+Reduce bitrate o usa una configuración pensada para web.
+
+### Aparecen clips offline
+
+Eso suele pasar cuando se movieron archivos fuera de la ruta original.
+
+### El proyecto se siente desordenado
+
+Revisa bins, nombres de archivos y separación de pistas.
+
+## Estructura recomendada de carpetas
+
+Una base simple y funcional:
+
+-   `proyecto/`
+-   `video/`
+-   `audio/`
+-   `imagenes/`
+-   `graficos/`
+-   `exportaciones/`
+-   `respaldo/`
+
+## Checklist antes de exportar
+
+-   Verificar que no haya espacios negros.
+-   Revisar ortografía de títulos.
+-   Confirmar niveles de audio.
+-   Revisar color general.
+-   Confirmar resolución y frame rate.
+-   Elegir formato correcto.
+-   Comprobar carpeta de salida.
+
+## Consejo final
+
+La mayoría de errores en principiantes no son técnicos, sino de organización y revisión insuficiente.
+
+## Referencias
+
+-   Manual oficial de gestión de medios y exportación.
+-   [Referencias generales](../references.qmd).

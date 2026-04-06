@@ -1,0 +1,54 @@
+---
+title: "Capítulo 17"
+---
+
+# Proyecto práctico guiado
+
+## Objetivo
+
+Integrar lo aprendido en un proyecto corto de principio a fin.
+
+## Paso 1. Crear el proyecto
+
+Asigna un nombre claro y define resolución y frame rate.
+
+## Paso 2. Importar clips
+
+Carga videos, audios, imágenes y música en el Media Pool.
+
+## Paso 3. Ordenar material
+
+Clasifica en bins antes de tocar la línea de tiempo.
+
+## Paso 4. Cortar errores
+
+Haz una primera limpieza del material.
+
+## Paso 5. Agregar música
+
+Usa una pista separada y controla el volumen.
+
+## Paso 6. Poner título
+
+Añade una apertura breve o un texto identificador.
+
+## Paso 7. Ajustar color básico
+
+Corrige exposición, contraste y saturación de los planos principales.
+
+## Paso 8. Exportar
+
+Genera un MP4 y revísalo completo.
+
+## Resultado esperado
+
+Un video corto, ordenado, entendible y limpio, aunque todavía no tenga acabado profesional avanzado.
+
+## Mini práctica
+
+Haz un video de 45 a 90 segundos sobre una presentación personal o una actividad cotidiana.
+
+## Referencias sugeridas
+
+-   Releer capítulos 4, 7, 11, 13 y 16.
+-   [Referencias generales](../references.qmd).

@@ -1,0 +1,69 @@
+---
+title: "Capítulo 13"
+---
+
+# Corrección de color básica
+
+## Objetivo
+
+Mejorar la imagen del video sin entrar todavía en gradación avanzada.
+
+## Qué es la página Color
+
+Es el espacio donde ajustas la apariencia visual de los clips.
+
+## Brillo, contraste y saturación
+
+Estos tres controles permiten mejorar gran parte de los videos básicos.
+
+## Balance de blancos
+
+Corrige dominantes de color no deseadas para que la imagen se vea más natural.
+
+## Exposición
+
+Ajusta qué tan clara u oscura se ve una toma.
+
+## Mejorar apariencia general
+
+La meta inicial es consistencia y claridad, no un estilo extremo.
+
+## Continuidad entre planos
+
+Cuando dos tomas pertenecen a la misma escena, deberían verse coherentes entre sí. La continuidad visual evita que un plano se vea demasiado oscuro, frío o saturado en comparación con el anterior.
+
+## Introducción a nodos
+
+Los nodos organizan ajustes por bloques. Al inicio basta con entender que ayudan a estructurar la corrección.
+
+## Shot matching básico
+
+El shot matching consiste en igualar planos para que mantengan una apariencia consistente. En nivel inicial, basta con comparar:
+
+- exposición,
+- temperatura de color,
+- contraste,
+- tono de piel.
+
+## Correcciones sin complicarse
+
+Un flujo básico puede ser:
+
+1. corregir balance,
+2. ajustar exposición,
+3. mejorar contraste,
+4. tocar saturación.
+
+## Error común
+
+Sobrecorregir y terminar con colores irreales o pieles poco naturales.
+
+## Mini práctica
+
+Corrige un clip oscuro y otro demasiado frío usando solo ajustes básicos.
+
+## Referencias sugeridas
+
+-   Manual oficial de la página Color.
+-   Guía del colorista sobre continuidad visual y comparación entre planos.
+-   [Referencias generales](../references.qmd).

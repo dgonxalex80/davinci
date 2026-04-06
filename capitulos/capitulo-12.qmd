@@ -1,0 +1,52 @@
+---
+title: "Capítulo 12"
+---
+
+# Introducción a Fairlight
+
+## Objetivo
+
+Conocer la página Fairlight y aplicar mejoras sencillas al audio.
+
+## Qué es Fairlight
+
+Es el entorno de audio de Resolve para mezclar, limpiar y mejorar sonido.
+
+## Herramientas básicas
+
+Las más útiles para empezar son:
+
+-   nivel de volumen,
+-   paneo,
+-   ecualización,
+-   normalización,
+-   reducción simple de ruido.
+
+## Normalización de volumen
+
+Sirve para llevar clips a un nivel más consistente.
+
+## Ecualización básica
+
+Permite limpiar frecuencias molestas y dar más claridad a la voz.
+
+## Reducción simple de ruido
+
+Conviene usarla con moderación. Un exceso puede hacer que la voz suene artificial.
+
+## Mejora de claridad
+
+Busca que el diálogo se oiga definido, estable y sin competir con la música.
+
+## Idea clave
+
+No necesitas una mezcla compleja para lograr un audio mucho mejor que el original.
+
+## Mini práctica
+
+Normaliza un clip de voz, aplica una ecualización suave y compara antes y después.
+
+## Referencias sugeridas
+
+-   Manual oficial de Fairlight.
+-   [Referencias generales](../references.qmd).

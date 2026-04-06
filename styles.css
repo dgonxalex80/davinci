@@ -1,0 +1,164 @@
+body {
+  font-family: "Space Grotesk", "Trebuchet MS", sans-serif;
+  color: #1f2a37;
+  background: #f7f8fb;
+}
+
+h1,
+h2 {
+  font-family: "Space Grotesk", "Trebuchet MS", sans-serif;
+  letter-spacing: -0.02em;
+  color: #0f3d8a;
+}
+
+h1 {
+  font-size: clamp(2.3rem, 5vw, 3.6rem);
+}
+
+.title {
+  margin-bottom: 0.4rem;
+}
+
+.subtitle {
+  color: #1f2a37;
+  font-size: 1.15rem;
+}
+
+.quarto-title-meta-heading {
+  color: #6b7280;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.sidebar {
+  background: #eef2f8;
+  border-right: 1px solid #dbe3ef;
+}
+
+.sidebar .sidebar-title,
+.sidebar-item-text.sidebar-link-text,
+#quarto-sidebar .sidebar-item-container .active,
+#quarto-sidebar .sidebar-item-container .sidebar-link.active {
+  color: #0f3d8a;
+}
+
+#quarto-sidebar .sidebar-item {
+  font-weight: 600;
+}
+
+#quarto-sidebar .sidebar-item-container .sidebar-link:hover,
+#quarto-sidebar .sidebar-item-toggle:hover {
+  color: #215bb8;
+}
+
+#TOC,
+.sidebar nav[role="doc-toc"] {
+  font-family: "Space Grotesk", "Trebuchet MS", sans-serif;
+}
+
+#TOC .active,
+.toc-active {
+  color: #215bb8 !important;
+}
+
+.content main {
+  background: #ffffff;
+  border: 1px solid #e5ebf4;
+  border-radius: 18px;
+  padding: 2rem 2.25rem;
+  box-shadow: 0 16px 35px rgba(15, 61, 138, 0.06);
+}
+
+a {
+  color: #215bb8;
+}
+
+a:hover {
+  color: #0f3d8a;
+}
+
+ul li::marker,
+ol li::marker {
+  color: #215bb8;
+}
+
+blockquote {
+  border-left: 4px solid #215bb8;
+  background: #f5f8fe;
+  padding: 1rem 1.2rem;
+  border-radius: 12px;
+}
+
+code {
+  color: #0f3d8a;
+  background: #eef4ff;
+}
+
+p,
+li {
+  line-height: 1.72;
+  color: #1f2a37;
+}
+
+.hero-intro {
+  margin-bottom: 1.5rem;
+}
+
+.page-logo {
+  display: block;
+  max-width: 220px;
+  width: 100%;
+  margin: 0 auto 1.25rem;
+}
+
+.hero-badge {
+  display: inline-block;
+  margin-bottom: 1rem;
+  padding: 0.55rem 1rem;
+  border-radius: 12px;
+  background: #5e88c9;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.feature-card {
+  margin: 1.5rem 0 2rem;
+  padding: 1.5rem;
+  border: 2px solid #5e88c9;
+  border-radius: 16px;
+  background: linear-gradient(180deg, #f8fbff 0%, #f1f6ff 100%);
+  box-shadow: 0 12px 30px rgba(33, 91, 184, 0.08);
+}
+
+.feature-card p:last-child {
+  margin-bottom: 0;
+}
+
+.content-image {
+  display: block;
+  width: 100%;
+  max-width: 880px;
+  margin: 1.25rem auto 2rem;
+  border-radius: 16px;
+  border: 1px solid #dbe3ef;
+  box-shadow: 0 14px 30px rgba(33, 91, 184, 0.08);
+}
+
+.quarto-title-block .quarto-title-banner,
+.quarto-title-banner {
+  display: none;
+}
+
+@media (max-width: 980px) {
+  .content main {
+    padding: 1.25rem;
+    border-radius: 18px;
+  }
+}
+
+@media (max-width: 640px) {
+  .feature-card {
+    padding: 1.1rem;
+  }
+}

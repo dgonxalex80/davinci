@@ -1,0 +1,55 @@
+---
+title: "Capítulo 14"
+---
+
+# Uso inicial de Fusion
+
+## Objetivo
+
+Entender para qué sirve Fusion y hacer una primera animación simple.
+
+## Qué es Fusion
+
+Fusion es el entorno de composición visual y efectos de Resolve.
+
+## Para qué sirve
+
+Se usa para:
+
+-   animar textos,
+-   componer capas,
+-   crear efectos,
+-   trabajar con nodos.
+
+## Edición vs composición
+
+La edición organiza clips en secuencia. La composición construye efectos y gráficos dentro de un clip o escena.
+
+## Concepto de nodos
+
+Cada nodo representa una operación. Los nodos se conectan para formar un flujo visual.
+
+## Animación simple de texto
+
+Una práctica inicial ideal es hacer que un texto:
+
+-   aparezca,
+-   se desplace ligeramente,
+-   desaparezca.
+
+## Efectos básicos
+
+No hace falta entrar en composiciones complejas para obtener resultados útiles.
+
+## Consejo práctico
+
+Aprende Fusion de manera gradual. No lo conviertas en un obstáculo para terminar proyectos sencillos.
+
+## Mini práctica
+
+Crea un título animado básico y úsalo como apertura de un video corto.
+
+## Referencias sugeridas
+
+-   Manual oficial de Fusion.
+-   [Referencias generales](../references.qmd).

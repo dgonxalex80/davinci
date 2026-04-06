@@ -1,0 +1,60 @@
+---
+title: "Capítulo 20"
+---
+
+# Ruta para seguir avanzando
+
+## Objetivo
+
+Definir una progresión lógica después de dominar lo básico.
+
+## Profundizar en color
+
+El siguiente paso natural es aprender corrección más precisa y gradación.
+
+## Mejorar en Fairlight
+
+Vale la pena estudiar:
+
+-   mezcla,
+-   automatización,
+-   limpieza más avanzada,
+-   consistencia entre escenas.
+
+## Empezar con Fusion
+
+Una vez sólida la edición base, Fusion amplía posibilidades gráficas y de composición.
+
+## Edición multicámara
+
+Es ideal para entrevistas, clases, eventos y grabaciones con varias fuentes.
+
+## Trabajo con subtítulos
+
+Cada vez es más importante para accesibilidad y distribución multiplataforma.
+
+## Exportaciones profesionales
+
+Aprender formatos, códecs y entregas según cliente o plataforma mejora la calidad del flujo profesional.
+
+## Portafolio de proyectos
+
+Guardar trabajos terminados y bien nombrados te ayuda a medir progreso y mostrar resultados.
+
+## Ruta sugerida
+
+1.  Domina edición básica.
+2.  Mejora audio.
+3.  Aprende color.
+4.  Introduce Fusion.
+5.  Practica proyectos completos.
+
+## Cierre
+
+El progreso real no viene por conocer todas las herramientas, sino por terminar proyectos cada vez mejores.
+
+## Referencias sugeridas
+
+-   Manual oficial completo de DaVinci Resolve.
+-   Guías de entrenamiento oficiales.
+-   [Referencias generales](../references.qmd).

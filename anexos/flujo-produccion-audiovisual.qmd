@@ -1,0 +1,85 @@
+---
+title: "Anexo C"
+---
+
+# Flujo de producción audiovisual
+
+Este anexo resume las tres grandes etapas de un proyecto audiovisual y muestra cómo se conectan entre sí antes de llegar a la edición final en DaVinci Resolve.
+
+![](../img/metodologia.png){.content-image fig-alt="Metodología del flujo audiovisual"}
+
+## Diagramas por etapa
+
+### Preproducción
+
+```{}
+```
+
+La preproducción define lo que se va a grabar y cómo se va a ejecutar. Aquí se busca reducir improvisaciones y problemas posteriores.
+
+#### Tareas clave
+
+-   definir objetivo del video,
+-   identificar público y formato,
+-   escribir guion, escaleta o lista de escenas,
+-   preparar lista de planos,
+-   elegir locaciones,
+-   revisar permisos,
+-   planificar horarios,
+-   organizar equipo técnico y humano.
+
+### Producción
+
+```{}
+```
+
+La producción es la etapa de grabación. Lo importante aquí es capturar material suficiente, claro y bien organizado.
+
+#### Tareas clave
+
+-   preparar cámara, micrófonos e iluminación,
+-   verificar baterías, memoria y almacenamiento,
+-   grabar toma principal y tomas de apoyo,
+-   cuidar continuidad visual y sonora,
+-   registrar varias versiones cuando sea necesario,
+-   respaldar el material al terminar.
+
+### Postproducción
+
+```{}
+```
+
+La postproducción convierte el material grabado en una pieza final. Es la fase donde DaVinci Resolve tiene mayor protagonismo.
+
+#### Tareas clave
+
+-   descargar y ordenar archivos,
+-   crear proyecto y timeline,
+-   hacer selección de tomas,
+-   montar una primera versión,
+-   limpiar audio y ajustar niveles,
+-   corregir color,
+-   añadir títulos y elementos gráficos,
+-   revisar,
+-   exportar y entregar.
+
+## Relación con DaVinci Resolve
+
+Dentro del flujo de Resolve, la etapa de postproducción se conecta así:
+
+-   **Media**: importación y organización.
+-   **Cut/Edit**: montaje.
+-   **Fairlight**: audio.
+-   **Color**: corrección y continuidad.
+-   **Deliver**: exportación.
+
+## Idea clave
+
+Muchos problemas de edición se originan antes de abrir Resolve. Una buena preproducción y una grabación ordenada reducen correcciones innecesarias en postproducción.
+
+## Referencias
+
+-   Manual del principiante de DaVinci Resolve.
+-   Guía del editor de DaVinci Resolve.
+-   Guía de edición ágil con DaVinci Resolve.
+-   [Referencias generales](../references.qmd).

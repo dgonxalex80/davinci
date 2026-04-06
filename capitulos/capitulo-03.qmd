@@ -1,0 +1,67 @@
+---
+title: "Capítulo 3"
+---
+
+# Primer contacto con la interfaz
+
+## Objetivo
+
+Reconocer las áreas principales de la interfaz para moverse con seguridad desde el inicio.
+
+## Estructura general de la pantalla
+
+La interfaz cambia según la página elegida, pero mantiene áreas comunes:
+
+-   panel de medios,
+-   visor,
+-   línea de tiempo,
+-   inspector,
+-   herramientas.
+
+## Panel de medios
+
+Aquí ves y organizas clips, bins y recursos del proyecto. Es tu biblioteca de trabajo.
+
+## Monitor de vista previa
+
+Permite revisar clips individuales y también la reproducción de la línea de tiempo.
+
+## Línea de tiempo
+
+Es el lugar donde se arma el video final. Aquí ordenas, cortas y ajustas clips.
+
+## Inspector
+
+Sirve para modificar propiedades del clip seleccionado, por ejemplo:
+
+-   posición,
+-   escala,
+-   rotación,
+-   opacidad,
+-   parámetros de audio.
+
+## Barra de herramientas
+
+Contiene funciones rápidas para selección, corte, trim, snapping y zoom.
+
+## Personalización del espacio de trabajo
+
+Conforme avances, podrás:
+
+-   mostrar u ocultar paneles,
+-   cambiar tamaños,
+-   adaptar el espacio a tareas concretas.
+
+## Idea clave
+
+No memorices todo en un día. Primero aprende dónde está cada cosa y qué resuelve.
+
+## Mini práctica
+
+Abre un proyecto vacío y localiza Media Pool, visor, timeline e Inspector. Cambia entre páginas y observa cómo se reorganiza la interfaz.
+
+## Referencias sugeridas
+
+-   Manual de interfaz y ventanas.
+-   [Glosario y atajos](../anexos/atajos-y-glosario.qmd).
+-   [Referencias generales](../references.qmd).

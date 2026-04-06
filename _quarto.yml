@@ -1,0 +1,54 @@
+project:
+  type: book
+  output-dir: docs
+
+lang: es
+
+book:
+  title: "DaVinci Resolve desde cero"
+  subtitle: "Aprendizaje práctico de edición de video con DaVinci Resolve"
+  author: "dgonzalez"
+  search: true
+  page-navigation: true
+  sidebar:
+    title: "Contenido"
+    style: docked
+  chapters:
+    - index.qmd
+    - capitulos/capitulo-01.qmd
+    - capitulos/capitulo-02.qmd
+    - capitulos/capitulo-03.qmd
+    - capitulos/capitulo-04.qmd
+    - capitulos/capitulo-05.qmd
+    - capitulos/capitulo-06.qmd
+    - capitulos/capitulo-07.qmd
+    - capitulos/capitulo-08.qmd
+    - capitulos/capitulo-09.qmd
+    - capitulos/capitulo-10.qmd
+    - capitulos/capitulo-11.qmd
+    - capitulos/capitulo-12.qmd
+    - capitulos/capitulo-13.qmd
+    - capitulos/capitulo-14.qmd
+    - capitulos/capitulo-15.qmd
+    - capitulos/capitulo-16.qmd
+    - capitulos/capitulo-17.qmd
+    - capitulos/capitulo-18.qmd
+    - capitulos/capitulo-19.qmd
+    - capitulos/capitulo-20.qmd
+  appendices:
+    - anexos/atajos-y-glosario.qmd
+    - anexos/errores-carpetas-y-checklist.qmd
+    - anexos/flujo-produccion-audiovisual.qmd
+    - references.qmd
+
+format:
+  html:
+    theme: flatly
+    css: styles.css
+    toc: true
+    toc-depth: 3
+    smooth-scroll: true
+    title-block-banner: false
+    toc-title: "En esta página"
+
+editor: visual

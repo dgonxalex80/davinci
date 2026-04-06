@@ -1,0 +1,69 @@
+---
+title: "Capítulo 4"
+---
+
+# Creación de proyectos
+
+## Objetivo
+
+Aprender a iniciar proyectos correctamente y entender la relación entre material importado y secuencia de edición.
+
+## Crear un proyecto nuevo
+
+Al crear un proyecto, asígnale un nombre claro y relacionado con el contenido.
+
+Ejemplo:
+
+-   `entrevista-clase-01`
+-   `video-presentacion`
+
+## Guardar y abrir proyectos
+
+Conviene mantener nombres consistentes para identificar versiones y evitar confusiones.
+
+## Configurar resolución y frame rate
+
+Dos parámetros definen la base visual del proyecto:
+
+-   resolución,
+-   fotogramas por segundo.
+
+Si tu material principal está grabado en 1080p a 30 fps, esa suele ser la mejor base para comenzar.
+
+## Respaldos del proyecto
+
+Una práctica importante es activar o revisar las copias de seguridad del proyecto desde el inicio. Esto ayuda a:
+
+- recuperar avances si ocurre un fallo,
+- comparar versiones,
+- evitar perder horas de trabajo.
+
+Además del proyecto principal, conviene guardar versiones de la timeline cuando hagas cambios grandes.
+
+## Importar video, audio e imágenes
+
+Importa solo material realmente útil. Un proyecto más limpio es más fácil de editar.
+
+## Media Pool vs Timeline
+
+### Media Pool
+
+Es la colección de archivos fuente.
+
+### Timeline
+
+Es la secuencia editada donde colocas esos archivos.
+
+## Error común
+
+Confundir importar clips con tener el video ya armado. Importar solo agrega recursos; editar ocurre en la timeline.
+
+## Mini práctica
+
+Crea un proyecto, importa tres videos, una música y una imagen. Luego crea una línea de tiempo y arrastra los clips.
+
+## Referencias sugeridas
+
+-   Manual oficial sobre proyectos y timelines.
+-   Guías del editor y del principiante sobre backups y gestión de timelines.
+-   [Referencias generales](../references.qmd).

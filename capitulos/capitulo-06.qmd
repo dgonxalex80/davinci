@@ -1,0 +1,55 @@
+---
+title: "Capítulo 6"
+---
+
+# Edición básica en la página Cut
+
+## Objetivo
+
+Usar la página Cut para montar videos cortos de manera rápida.
+
+## Qué es la página Cut
+
+La página Cut está diseñada para edición veloz, con una interfaz orientada al ensamblaje rápido.
+
+## Cuándo conviene usarla
+
+Es útil para:
+
+-   videos cortos,
+-   contenido para redes,
+-   borradores rápidos,
+-   primeras selecciones.
+
+## Insertar clips rápidamente
+
+Puedes arrastrar clips y construir una primera versión sin entrar en edición detallada.
+
+## Recortar inicio y final
+
+La lógica es simple:
+
+-   quitar lo que sobra al inicio,
+-   quitar lo que sobra al final,
+-   dejar solo lo útil.
+
+## Navegación rápida
+
+La página Cut facilita desplazarte por la secuencia sin demasiados paneles complejos.
+
+## Ensamblar un video corto
+
+La meta no es perfección, sino una base clara y funcional.
+
+## Consejo práctico
+
+Usa Cut para crear un primer armado y luego pasa a Edit si necesitas ajustes más finos.
+
+## Mini práctica
+
+Construye un video de 30 a 60 segundos usando solo la página Cut.
+
+## Referencias sugeridas
+
+-   Guías de edición rápida de Blackmagic.
+-   [Referencias generales](../references.qmd).

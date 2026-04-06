@@ -1,0 +1,70 @@
+---
+title: "Capítulo 8"
+---
+
+# Herramientas esenciales de edición
+
+## Objetivo
+
+Dominar las herramientas básicas que se usan todos los días al editar.
+
+## Blade o cuchilla
+
+Sirve para cortar un clip en dos partes y aislar segmentos específicos.
+
+## Trim
+
+Permite ajustar bordes de un clip sin necesidad de rehacer toda la edición.
+
+## Zoom en la línea de tiempo
+
+Ayuda a trabajar con precisión en detalles o a ver la secuencia completa.
+
+## Snapping
+
+Hace que los clips se alineen automáticamente. Es útil para evitar microespacios.
+
+## Marcadores
+
+Los marcadores sirven para señalar puntos importantes en la edición, por ejemplo:
+
+- errores a corregir,
+- partes destacadas,
+- cambios pendientes,
+- referencias para música o efectos.
+
+## Deshacer y rehacer
+
+Son funciones fundamentales para experimentar sin miedo.
+
+## Copiar y pegar atributos
+
+Permite reutilizar ajustes entre clips, por ejemplo:
+
+-   tamaño,
+-   posición,
+-   color básico,
+-   volumen.
+
+## Uso correcto de pistas
+
+Mantener pistas separadas ayuda a trabajar mejor:
+
+-   video principal en una pista,
+-   títulos en otra,
+-   música en otra,
+-   voz en otra.
+
+## Consejo práctico
+
+Aprender pocas herramientas pero usarlas bien vale más que conocer muchas y no integrarlas al flujo.
+
+## Mini práctica
+
+Haz cinco cortes con Blade, ajusta tres clips con Trim, activa Snapping para reordenarlos sin dejar huecos y coloca marcadores en tres puntos que quieras revisar.
+
+## Referencias sugeridas
+
+-   Manual oficial de herramientas de edición.
+-   [Anexo de atajos](../anexos/atajos-y-glosario.qmd).
+-   [Referencias generales](../references.qmd).

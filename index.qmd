@@ -1,0 +1,293 @@
+---
+title: "Inicio"
+---
+
+![](img/logo.png){.page-logo fig-alt="Logo del curso de DaVinci Resolve"}
+
+<div class="hero-intro">
+<span class="hero-badge">Curso DaVinci</span>
+
+# DaVinci Resolve desde cero
+
+Aprende edición de video con un recorrido progresivo, claro y práctico. Este libro web organiza el contenido en un capítulo por página para facilitar el estudio, la navegación y la publicación en GitHub Pages con **Quarto**.
+</div>
+
+::: {.feature-card}
+Bienvenido al curso de **DaVinci Resolve** orientado al aprendizaje de edición de video desde cero.
+
+Desde la instalación y la organización del material hasta la exportación final, el enfoque está pensado para avanzar sin complejidad innecesaria y con resultados útiles desde las primeras prácticas.
+:::
+
+## Qué encontrarás
+
+- 20 capítulos ordenados desde la instalación hasta la ruta de especialización.
+- Un enfoque orientado a principiantes, con lenguaje simple y tareas concretas.
+- Anexos con atajos, glosario, errores comunes, estructura de carpetas y checklist.
+- Una página final de referencias para ampliar el estudio con fuentes oficiales.
+- Temas complementarios reforzados con manuales y guías incluidas en `books/`.
+
+## Resumen práctico para editar un video de la forma más simple
+
+Si tu objetivo es editar rápido y bien, este es el flujo mínimo recomendado:
+
+1. Crea un proyecto nuevo y define la resolución y el frame rate antes de importar clips.
+2. Importa todo al Media Pool y separa video, audio, imágenes y música en carpetas.
+3. En la página Edit, arma primero una versión simple del video con cortes directos.
+4. Elimina errores, pausas largas, repeticiones y espacios vacíos.
+5. Ajusta el audio para que la voz sea clara y la música no distraiga.
+6. Corrige color solo con lo esencial: brillo, contraste y saturación.
+7. Agrega un título simple si hace falta.
+8. Exporta en MP4 con un preset para web o YouTube.
+
+## Regla práctica para principiantes
+
+Al comenzar, concéntrate solo en estas páginas:
+
+- **Media** para importar y organizar.
+- **Edit** para cortar, mover y montar.
+- **Color** para corregir lo básico.
+- **Deliver** para exportar.
+
+Eso cubre la mayoría de proyectos iniciales sin perder tiempo en herramientas avanzadas antes de dominar la base.
+
+## Cómo usar este material
+
+- Lee los capítulos en orden si nunca has usado Resolve.
+- Si ya instalaste el programa, puedes empezar desde el capítulo 3 o 4.
+- Después de cada capítulo, intenta aplicar lo aprendido en un proyecto corto.
+- Usa los anexos como material de consulta rápida mientras editas.
+
+## Temas complementarios incorporados
+
+Con base en los manuales y guías disponibles en la carpeta `books/`, el curso ahora refuerza también:
+
+- respaldos del proyecto y duplicación de timelines,
+- Smart Bins y organización automática,
+- uso de subclips y apoyo de B-roll,
+- marcadores para revisar y acelerar el montaje,
+- continuidad de color y shot matching,
+- monitoreo y orden de pistas de audio,
+- exportación rápida y presets,
+- el flujo completo de preproducción, producción y postproducción.
+
+![](img/metodologia2.png){.content-image fig-alt="Metodología general del curso"}
+
+## Índice del contenido
+
+![](img/esquema.png){.content-image fig-alt="Esquema general del curso de DaVinci Resolve"}
+
+### Capítulo 1. Introducción a DaVinci Resolve
+
+- Qué es DaVinci Resolve.
+- Para qué sirve.
+- Diferencia entre versión gratuita y Studio.
+- Páginas principales: Media, Cut, Edit, Fusion, Color, Fairlight y Deliver.
+- Flujo general de trabajo.
+
+### Capítulo 2. Instalación y configuración inicial
+
+- Descarga e instalación.
+- Requisitos básicos del equipo.
+- Configuración inicial del programa.
+- Ajustes de proyecto.
+- Configuración de carpetas de trabajo.
+- Organización de archivos antes de editar.
+
+### Capítulo 3. Primer contacto con la interfaz
+
+- Estructura general de la pantalla.
+- Panel de medios.
+- Monitor de vista previa.
+- Línea de tiempo.
+- Inspector.
+- Barra de herramientas.
+- Personalización del espacio de trabajo.
+
+### Capítulo 4. Creación de proyectos
+
+- Crear un proyecto nuevo.
+- Guardar y abrir proyectos.
+- Configurar resolución y frame rate.
+- Importar video, audio e imágenes.
+- Diferencia entre Media Pool y Timeline.
+- Respaldo del proyecto y copias de seguridad.
+
+### Capítulo 5. Organización del material
+
+- Crear bins o carpetas.
+- Renombrar clips.
+- Clasificar archivos por tipo.
+- Uso de metadatos básicos.
+- Smart Bins y organización automática.
+- Buenas prácticas de orden.
+
+### Capítulo 6. Edición básica en la página Cut
+
+- Qué es la página Cut.
+- Cuándo conviene usarla.
+- Insertar clips rápidamente.
+- Recortar inicio y final.
+- Navegación rápida.
+- Ensamblar un video corto.
+
+### Capítulo 7. Edición básica en la página Edit
+
+- Diferencias entre Cut y Edit.
+- Crear una secuencia.
+- Agregar clips a la línea de tiempo.
+- Uso de subclips y B-roll.
+- Herramientas de selección y corte.
+- Mover, recortar y reorganizar clips.
+- Duplicar timelines para proteger versiones.
+- Borrar errores y espacios vacíos.
+
+### Capítulo 8. Herramientas esenciales de edición
+
+- Blade o cuchilla.
+- Trim.
+- Zoom en la línea de tiempo.
+- Snapping.
+- Marcadores y revisión de puntos clave.
+- Deshacer y rehacer.
+- Copiar y pegar atributos.
+- Uso correcto de pistas de video y audio.
+
+### Capítulo 9. Transiciones y ritmo visual
+
+- Qué es una transición.
+- Cortes directos.
+- Fundidos de entrada y salida.
+- Transiciones entre clips.
+- Cuándo usar y cuándo no abusar de ellas.
+- Cómo mejorar el ritmo del video.
+
+### Capítulo 10. Texto, títulos y elementos gráficos
+
+- Agregar títulos simples.
+- Modificar fuente, tamaño y color.
+- Posición y animación básica.
+- Subtítulos sencillos.
+- Insertar imágenes y logotipos.
+- Superponer textos sobre video.
+
+### Capítulo 11. Trabajo con audio
+
+- Importar música y voz.
+- Diferencia entre audio mono y estéreo.
+- Subir y bajar volumen.
+- Cortar audio.
+- Fundidos de audio.
+- Monitoreo y orden de pistas.
+- Balance entre voz, música y efectos.
+- Evitar saturación y distorsión.
+
+### Capítulo 12. Introducción a Fairlight
+
+- Qué es Fairlight.
+- Herramientas básicas de audio.
+- Normalización de volumen.
+- Ecualización básica.
+- Reducción simple de ruido.
+- Mejora de claridad en la voz.
+
+### Capítulo 13. Corrección de color básica
+
+- Qué es la página Color.
+- Conceptos de brillo, contraste y saturación.
+- Balance de blancos.
+- Ajuste de exposición.
+- Mejorar apariencia general del video.
+- Introducción a nodos.
+- Continuidad entre planos.
+- Shot matching básico.
+- Correcciones básicas sin complicarse.
+
+### Capítulo 14. Uso inicial de Fusion
+
+- Qué es Fusion.
+- Para qué sirve.
+- Diferencia entre edición y composición.
+- Concepto de nodos.
+- Crear una animación simple de texto.
+- Efectos básicos sin entrar en complejidad.
+
+### Capítulo 15. Velocidad, zoom y efectos básicos
+
+- Cámara lenta y rápida.
+- Congelar fotogramas.
+- Zoom digital.
+- Reencuadre.
+- Efectos sencillos.
+- Cuándo usar efectos con moderación.
+
+### Capítulo 16. Exportación del proyecto
+
+- Qué es la página Deliver.
+- Configuraciones de exportación.
+- Exportar en MP4.
+- Exportar para YouTube.
+- Exportación rápida y presets.
+- Exportar en buena calidad sin archivos demasiado pesados.
+- Errores comunes al exportar.
+
+### Capítulo 17. Proyecto práctico guiado
+
+- Crear un video corto desde cero.
+- Importar clips.
+- Ordenarlos.
+- Cortar errores.
+- Agregar música.
+- Poner título.
+- Ajustar color básico.
+- Exportar el video final.
+
+### Capítulo 18. Buenas prácticas de edición
+
+- Cómo organizar proyectos.
+- Cómo no perder archivos.
+- Cómo nombrar exportaciones.
+- Respaldo del trabajo.
+- Qué errores cometen los principiantes.
+- Consejos para editar más rápido.
+
+### Capítulo 19. Ejercicios para practicar
+
+- Editar una presentación personal.
+- Crear un video familiar.
+- Hacer un video corto para redes.
+- Sincronizar voz con imágenes.
+- Corregir audio bajo.
+- Mejorar color de un clip oscuro.
+
+### Capítulo 20. Ruta para seguir avanzando
+
+- Profundizar en color.
+- Aprender mejor Fairlight.
+- Empezar con Fusion.
+- Edición multicámara.
+- Trabajo con subtítulos.
+- Exportaciones profesionales.
+- Organización de un portafolio de proyectos.
+
+## Anexos
+
+### Anexo A. Atajos y glosario básico
+
+- Atajos de teclado más útiles.
+- Conceptos esenciales de edición y postproducción.
+
+### Anexo B. Errores frecuentes, carpetas y checklist
+
+- Problemas comunes y soluciones rápidas.
+- Estructura recomendada de carpetas.
+- Checklist antes de exportar.
+
+### Anexo C. Flujo de producción audiovisual
+
+- Diagrama de preproducción, producción y postproducción.
+- Tareas clave en cada etapa.
+- Relación entre planeación, grabación, edición y entrega.
+
+## Referencias de estudio
+
+Consulta la página [Referencias](references.qmd) para revisar material oficial y recursos recomendados.

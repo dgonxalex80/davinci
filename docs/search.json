@@ -1,0 +1,2655 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "DaVinci Resolve desde cero",
+    "section": "",
+    "text": "1.1 Qué encontrarás",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Inicio</span>"
+    ]
+  },
+  {
+    "objectID": "index.html#qué-encontrarás",
+    "href": "index.html#qué-encontrarás",
+    "title": "DaVinci Resolve desde cero",
+    "section": "",
+    "text": "20 capítulos ordenados desde la instalación hasta la ruta de especialización.\nUn enfoque orientado a principiantes, con lenguaje simple y tareas concretas.\nAnexos con atajos, glosario, errores comunes, estructura de carpetas y checklist.\nUna página final de referencias para ampliar el estudio con fuentes oficiales.\nTemas complementarios reforzados con manuales y guías incluidas en books/.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Inicio</span>"
+    ]
+  },
+  {
+    "objectID": "index.html#resumen-práctico-para-editar-un-video-de-la-forma-más-simple",
+    "href": "index.html#resumen-práctico-para-editar-un-video-de-la-forma-más-simple",
+    "title": "DaVinci Resolve desde cero",
+    "section": "1.2 Resumen práctico para editar un video de la forma más simple",
+    "text": "1.2 Resumen práctico para editar un video de la forma más simple\nSi tu objetivo es editar rápido y bien, este es el flujo mínimo recomendado:\n\nCrea un proyecto nuevo y define la resolución y el frame rate antes de importar clips.\nImporta todo al Media Pool y separa video, audio, imágenes y música en carpetas.\nEn la página Edit, arma primero una versión simple del video con cortes directos.\nElimina errores, pausas largas, repeticiones y espacios vacíos.\nAjusta el audio para que la voz sea clara y la música no distraiga.\nCorrige color solo con lo esencial: brillo, contraste y saturación.\nAgrega un título simple si hace falta.\nExporta en MP4 con un preset para web o YouTube.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Inicio</span>"
+    ]
+  },
+  {
+    "objectID": "index.html#regla-práctica-para-principiantes",
+    "href": "index.html#regla-práctica-para-principiantes",
+    "title": "DaVinci Resolve desde cero",
+    "section": "1.3 Regla práctica para principiantes",
+    "text": "1.3 Regla práctica para principiantes\nAl comenzar, concéntrate solo en estas páginas:\n\nMedia para importar y organizar.\nEdit para cortar, mover y montar.\nColor para corregir lo básico.\nDeliver para exportar.\n\nEso cubre la mayoría de proyectos iniciales sin perder tiempo en herramientas avanzadas antes de dominar la base.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Inicio</span>"
+    ]
+  },
+  {
+    "objectID": "index.html#cómo-usar-este-material",
+    "href": "index.html#cómo-usar-este-material",
+    "title": "DaVinci Resolve desde cero",
+    "section": "1.4 Cómo usar este material",
+    "text": "1.4 Cómo usar este material\n\nLee los capítulos en orden si nunca has usado Resolve.\nSi ya instalaste el programa, puedes empezar desde el capítulo 3 o 4.\nDespués de cada capítulo, intenta aplicar lo aprendido en un proyecto corto.\nUsa los anexos como material de consulta rápida mientras editas.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Inicio</span>"
+    ]
+  },
+  {
+    "objectID": "index.html#temas-complementarios-incorporados",
+    "href": "index.html#temas-complementarios-incorporados",
+    "title": "DaVinci Resolve desde cero",
+    "section": "1.5 Temas complementarios incorporados",
+    "text": "1.5 Temas complementarios incorporados\nCon base en los manuales y guías disponibles en la carpeta books/, el curso ahora refuerza también:\n\nrespaldos del proyecto y duplicación de timelines,\nSmart Bins y organización automática,\nuso de subclips y apoyo de B-roll,\nmarcadores para revisar y acelerar el montaje,\ncontinuidad de color y shot matching,\nmonitoreo y orden de pistas de audio,\nexportación rápida y presets,\nel flujo completo de preproducción, producción y postproducción.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Inicio</span>"
+    ]
+  },
+  {
+    "objectID": "index.html#índice-del-contenido",
+    "href": "index.html#índice-del-contenido",
+    "title": "DaVinci Resolve desde cero",
+    "section": "1.6 Índice del contenido",
+    "text": "1.6 Índice del contenido\n\n\n1.6.1 Capítulo 1. Introducción a DaVinci Resolve\n\nQué es DaVinci Resolve.\nPara qué sirve.\nDiferencia entre versión gratuita y Studio.\nPáginas principales: Media, Cut, Edit, Fusion, Color, Fairlight y Deliver.\nFlujo general de trabajo.\n\n\n\n1.6.2 Capítulo 2. Instalación y configuración inicial\n\nDescarga e instalación.\nRequisitos básicos del equipo.\nConfiguración inicial del programa.\nAjustes de proyecto.\nConfiguración de carpetas de trabajo.\nOrganización de archivos antes de editar.\n\n\n\n1.6.3 Capítulo 3. Primer contacto con la interfaz\n\nEstructura general de la pantalla.\nPanel de medios.\nMonitor de vista previa.\nLínea de tiempo.\nInspector.\nBarra de herramientas.\nPersonalización del espacio de trabajo.\n\n\n\n1.6.4 Capítulo 4. Creación de proyectos\n\nCrear un proyecto nuevo.\nGuardar y abrir proyectos.\nConfigurar resolución y frame rate.\nImportar video, audio e imágenes.\nDiferencia entre Media Pool y Timeline.\nRespaldo del proyecto y copias de seguridad.\n\n\n\n1.6.5 Capítulo 5. Organización del material\n\nCrear bins o carpetas.\nRenombrar clips.\nClasificar archivos por tipo.\nUso de metadatos básicos.\nSmart Bins y organización automática.\nBuenas prácticas de orden.\n\n\n\n1.6.6 Capítulo 6. Edición básica en la página Cut\n\nQué es la página Cut.\nCuándo conviene usarla.\nInsertar clips rápidamente.\nRecortar inicio y final.\nNavegación rápida.\nEnsamblar un video corto.\n\n\n\n1.6.7 Capítulo 7. Edición básica en la página Edit\n\nDiferencias entre Cut y Edit.\nCrear una secuencia.\nAgregar clips a la línea de tiempo.\nUso de subclips y B-roll.\nHerramientas de selección y corte.\nMover, recortar y reorganizar clips.\nDuplicar timelines para proteger versiones.\nBorrar errores y espacios vacíos.\n\n\n\n1.6.8 Capítulo 8. Herramientas esenciales de edición\n\nBlade o cuchilla.\nTrim.\nZoom en la línea de tiempo.\nSnapping.\nMarcadores y revisión de puntos clave.\nDeshacer y rehacer.\nCopiar y pegar atributos.\nUso correcto de pistas de video y audio.\n\n\n\n1.6.9 Capítulo 9. Transiciones y ritmo visual\n\nQué es una transición.\nCortes directos.\nFundidos de entrada y salida.\nTransiciones entre clips.\nCuándo usar y cuándo no abusar de ellas.\nCómo mejorar el ritmo del video.\n\n\n\n1.6.10 Capítulo 10. Texto, títulos y elementos gráficos\n\nAgregar títulos simples.\nModificar fuente, tamaño y color.\nPosición y animación básica.\nSubtítulos sencillos.\nInsertar imágenes y logotipos.\nSuperponer textos sobre video.\n\n\n\n1.6.11 Capítulo 11. Trabajo con audio\n\nImportar música y voz.\nDiferencia entre audio mono y estéreo.\nSubir y bajar volumen.\nCortar audio.\nFundidos de audio.\nMonitoreo y orden de pistas.\nBalance entre voz, música y efectos.\nEvitar saturación y distorsión.\n\n\n\n1.6.12 Capítulo 12. Introducción a Fairlight\n\nQué es Fairlight.\nHerramientas básicas de audio.\nNormalización de volumen.\nEcualización básica.\nReducción simple de ruido.\nMejora de claridad en la voz.\n\n\n\n1.6.13 Capítulo 13. Corrección de color básica\n\nQué es la página Color.\nConceptos de brillo, contraste y saturación.\nBalance de blancos.\nAjuste de exposición.\nMejorar apariencia general del video.\nIntroducción a nodos.\nContinuidad entre planos.\nShot matching básico.\nCorrecciones básicas sin complicarse.\n\n\n\n1.6.14 Capítulo 14. Uso inicial de Fusion\n\nQué es Fusion.\nPara qué sirve.\nDiferencia entre edición y composición.\nConcepto de nodos.\nCrear una animación simple de texto.\nEfectos básicos sin entrar en complejidad.\n\n\n\n1.6.15 Capítulo 15. Velocidad, zoom y efectos básicos\n\nCámara lenta y rápida.\nCongelar fotogramas.\nZoom digital.\nReencuadre.\nEfectos sencillos.\nCuándo usar efectos con moderación.\n\n\n\n1.6.16 Capítulo 16. Exportación del proyecto\n\nQué es la página Deliver.\nConfiguraciones de exportación.\nExportar en MP4.\nExportar para YouTube.\nExportación rápida y presets.\nExportar en buena calidad sin archivos demasiado pesados.\nErrores comunes al exportar.\n\n\n\n1.6.17 Capítulo 17. Proyecto práctico guiado\n\nCrear un video corto desde cero.\nImportar clips.\nOrdenarlos.\nCortar errores.\nAgregar música.\nPoner título.\nAjustar color básico.\nExportar el video final.\n\n\n\n1.6.18 Capítulo 18. Buenas prácticas de edición\n\nCómo organizar proyectos.\nCómo no perder archivos.\nCómo nombrar exportaciones.\nRespaldo del trabajo.\nQué errores cometen los principiantes.\nConsejos para editar más rápido.\n\n\n\n1.6.19 Capítulo 19. Ejercicios para practicar\n\nEditar una presentación personal.\nCrear un video familiar.\nHacer un video corto para redes.\nSincronizar voz con imágenes.\nCorregir audio bajo.\nMejorar color de un clip oscuro.\n\n\n\n1.6.20 Capítulo 20. Ruta para seguir avanzando\n\nProfundizar en color.\nAprender mejor Fairlight.\nEmpezar con Fusion.\nEdición multicámara.\nTrabajo con subtítulos.\nExportaciones profesionales.\nOrganización de un portafolio de proyectos.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Inicio</span>"
+    ]
+  },
+  {
+    "objectID": "index.html#anexos",
+    "href": "index.html#anexos",
+    "title": "DaVinci Resolve desde cero",
+    "section": "1.7 Anexos",
+    "text": "1.7 Anexos\n\n1.7.1 Anexo A. Atajos y glosario básico\n\nAtajos de teclado más útiles.\nConceptos esenciales de edición y postproducción.\n\n\n\n1.7.2 Anexo B. Errores frecuentes, carpetas y checklist\n\nProblemas comunes y soluciones rápidas.\nEstructura recomendada de carpetas.\nChecklist antes de exportar.\n\n\n\n1.7.3 Anexo C. Flujo de producción audiovisual\n\nDiagrama de preproducción, producción y postproducción.\nTareas clave en cada etapa.\nRelación entre planeación, grabación, edición y entrega.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Inicio</span>"
+    ]
+  },
+  {
+    "objectID": "index.html#referencias-de-estudio",
+    "href": "index.html#referencias-de-estudio",
+    "title": "DaVinci Resolve desde cero",
+    "section": "1.8 Referencias de estudio",
+    "text": "1.8 Referencias de estudio\nConsulta la página Referencias para revisar material oficial y recursos recomendados.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Inicio</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-01.html",
+    "href": "capitulos/capitulo-01.html",
+    "title": "2  Capítulo 1",
+    "section": "",
+    "text": "3 Introducción a DaVinci Resolve",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Capítulo 1</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-01.html#objetivo",
+    "href": "capitulos/capitulo-01.html#objetivo",
+    "title": "2  Capítulo 1",
+    "section": "3.1 Objetivo",
+    "text": "3.1 Objetivo\nComprender qué es DaVinci Resolve, para qué sirve y cómo encaja cada página principal dentro del flujo de trabajo.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Capítulo 1</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-01.html#qué-es-davinci-resolve",
+    "href": "capitulos/capitulo-01.html#qué-es-davinci-resolve",
+    "title": "2  Capítulo 1",
+    "section": "3.2 Qué es DaVinci Resolve",
+    "text": "3.2 Qué es DaVinci Resolve\nDaVinci Resolve es un programa de edición de video profesional que integra en una sola aplicación:\n\nedición,\ncorrección de color,\ncomposición,\naudio,\nexportación.\n\nSu gran ventaja es que permite trabajar en casi todas las etapas del video sin cambiar de software.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Capítulo 1</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-01.html#para-qué-sirve",
+    "href": "capitulos/capitulo-01.html#para-qué-sirve",
+    "title": "2  Capítulo 1",
+    "section": "3.3 Para qué sirve",
+    "text": "3.3 Para qué sirve\nPuedes usarlo para:\n\neditar videos para YouTube o redes sociales,\nmontar entrevistas,\ncrear cortos,\ncorregir color,\nlimpiar audio,\nhacer títulos y animaciones básicas.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Capítulo 1</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-01.html#versión-gratuita-vs-studio",
+    "href": "capitulos/capitulo-01.html#versión-gratuita-vs-studio",
+    "title": "2  Capítulo 1",
+    "section": "3.4 Versión gratuita vs Studio",
+    "text": "3.4 Versión gratuita vs Studio\nLa versión gratuita cubre perfectamente el aprendizaje inicial. La versión Studio añade funciones avanzadas como:\n\nmás efectos,\nherramientas extra de inteligencia artificial,\nsoporte ampliado para formatos y aceleración avanzada.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Capítulo 1</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-01.html#páginas-principales",
+    "href": "capitulos/capitulo-01.html#páginas-principales",
+    "title": "2  Capítulo 1",
+    "section": "3.5 Páginas principales",
+    "text": "3.5 Páginas principales\n\n3.5.1 Media\nSirve para importar y revisar el material.\n\n\n3.5.2 Cut\nEstá pensada para edición rápida, recorte ágil y armado veloz de secuencias.\n\n\n3.5.3 Edit\nEs la página principal para edición tradicional y detallada.\n\n\n3.5.4 Fusion\nSe usa para composición, motion graphics y efectos basados en nodos.\n\n\n3.5.5 Color\nPermite corregir y estilizar la imagen.\n\n\n3.5.6 Fairlight\nEstá orientada a mezcla, limpieza y mejora del audio.\n\n\n3.5.7 Deliver\nSirve para exportar el proyecto final.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Capítulo 1</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-01.html#flujo-general-de-trabajo",
+    "href": "capitulos/capitulo-01.html#flujo-general-de-trabajo",
+    "title": "2  Capítulo 1",
+    "section": "3.6 Flujo general de trabajo",
+    "text": "3.6 Flujo general de trabajo\nUn flujo simple suele ser:\n\nImportar archivos.\nOrganizar clips.\nMontar la secuencia.\nLimpiar audio.\nAjustar color.\nExportar.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Capítulo 1</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-01.html#idea-clave",
+    "href": "capitulos/capitulo-01.html#idea-clave",
+    "title": "2  Capítulo 1",
+    "section": "3.7 Idea clave",
+    "text": "3.7 Idea clave\nNo necesitas dominar todas las páginas al principio. Con Media, Edit, Color y Deliver puedes resolver la mayoría de proyectos básicos.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Capítulo 1</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-01.html#mini-práctica",
+    "href": "capitulos/capitulo-01.html#mini-práctica",
+    "title": "2  Capítulo 1",
+    "section": "3.8 Mini práctica",
+    "text": "3.8 Mini práctica\nAbre Resolve e identifica visualmente cada página. No edites nada todavía; solo ubica su función.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Capítulo 1</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-01.html#referencias-sugeridas",
+    "href": "capitulos/capitulo-01.html#referencias-sugeridas",
+    "title": "2  Capítulo 1",
+    "section": "3.9 Referencias sugeridas",
+    "text": "3.9 Referencias sugeridas\n\nManual oficial de DaVinci Resolve.\nGuías de entrenamiento de Blackmagic Design.\nReferencias generales.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Capítulo 1</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-02.html",
+    "href": "capitulos/capitulo-02.html",
+    "title": "3  Capítulo 2",
+    "section": "",
+    "text": "4 Instalación y configuración inicial",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Capítulo 2</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-02.html#objetivo",
+    "href": "capitulos/capitulo-02.html#objetivo",
+    "title": "3  Capítulo 2",
+    "section": "4.1 Objetivo",
+    "text": "4.1 Objetivo\nInstalar DaVinci Resolve correctamente y dejar preparado un entorno de trabajo ordenado.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Capítulo 2</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-02.html#descarga-e-instalación",
+    "href": "capitulos/capitulo-02.html#descarga-e-instalación",
+    "title": "3  Capítulo 2",
+    "section": "4.2 Descarga e instalación",
+    "text": "4.2 Descarga e instalación\nLa instalación comienza descargando el instalador correspondiente a tu sistema operativo desde el sitio oficial del fabricante. Durante este paso:\n\nelige la versión correcta,\nrevisa compatibilidad,\nasegúrate de tener espacio libre.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Capítulo 2</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-02.html#requisitos-básicos-del-equipo",
+    "href": "capitulos/capitulo-02.html#requisitos-básicos-del-equipo",
+    "title": "3  Capítulo 2",
+    "section": "4.3 Requisitos básicos del equipo",
+    "text": "4.3 Requisitos básicos del equipo\nPara empezar, conviene contar con:\n\nprocesador moderno,\nmemoria RAM suficiente,\nalmacenamiento rápido,\ntarjeta gráfica compatible.\n\nSi el equipo es limitado, trabaja con resoluciones moderadas y pocos efectos.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Capítulo 2</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-02.html#configuración-inicial-del-programa",
+    "href": "capitulos/capitulo-02.html#configuración-inicial-del-programa",
+    "title": "3  Capítulo 2",
+    "section": "4.4 Configuración inicial del programa",
+    "text": "4.4 Configuración inicial del programa\nAl abrir Resolve por primera vez, revisa:\n\nidioma,\nubicación de caché,\ndiscos de trabajo,\npreferencias generales.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Capítulo 2</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-02.html#ajustes-de-proyecto",
+    "href": "capitulos/capitulo-02.html#ajustes-de-proyecto",
+    "title": "3  Capítulo 2",
+    "section": "4.5 Ajustes de proyecto",
+    "text": "4.5 Ajustes de proyecto\nAntes de editar, define:\n\nresolución,\nframe rate,\nformato de audio.\n\nCambiar estas bases a mitad del proyecto puede generar inconsistencias.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Capítulo 2</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-02.html#carpetas-de-trabajo",
+    "href": "capitulos/capitulo-02.html#carpetas-de-trabajo",
+    "title": "3  Capítulo 2",
+    "section": "4.6 Carpetas de trabajo",
+    "text": "4.6 Carpetas de trabajo\nUna estructura simple evita problemas:\n\nproyecto/\nvideo/\naudio/\nimagenes/\nexportaciones/\nrespaldo/",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Capítulo 2</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-02.html#organización-previa-del-material",
+    "href": "capitulos/capitulo-02.html#organización-previa-del-material",
+    "title": "3  Capítulo 2",
+    "section": "4.7 Organización previa del material",
+    "text": "4.7 Organización previa del material\nAntes de abrir el editor:\n\nrenombra archivos confusos,\nelimina duplicados,\nsepara por sesión, escena o fecha.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Capítulo 2</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-02.html#consejo-práctico",
+    "href": "capitulos/capitulo-02.html#consejo-práctico",
+    "title": "3  Capítulo 2",
+    "section": "4.8 Consejo práctico",
+    "text": "4.8 Consejo práctico\nEl tiempo invertido en ordenar archivos antes de editar se recupera después con menos errores y búsquedas más rápidas.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Capítulo 2</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-02.html#mini-práctica",
+    "href": "capitulos/capitulo-02.html#mini-práctica",
+    "title": "3  Capítulo 2",
+    "section": "4.9 Mini práctica",
+    "text": "4.9 Mini práctica\nCrea una carpeta de proyecto con subcarpetas para video, audio e imágenes. Luego abre Resolve y configura un proyecto nuevo.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Capítulo 2</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-02.html#referencias-sugeridas",
+    "href": "capitulos/capitulo-02.html#referencias-sugeridas",
+    "title": "3  Capítulo 2",
+    "section": "4.10 Referencias sugeridas",
+    "text": "4.10 Referencias sugeridas\n\nManual oficial de instalación y configuración.\nAnexo de estructura de carpetas.\nReferencias generales.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Capítulo 2</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-03.html",
+    "href": "capitulos/capitulo-03.html",
+    "title": "4  Capítulo 3",
+    "section": "",
+    "text": "5 Primer contacto con la interfaz",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Capítulo 3</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-03.html#objetivo",
+    "href": "capitulos/capitulo-03.html#objetivo",
+    "title": "4  Capítulo 3",
+    "section": "5.1 Objetivo",
+    "text": "5.1 Objetivo\nReconocer las áreas principales de la interfaz para moverse con seguridad desde el inicio.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Capítulo 3</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-03.html#estructura-general-de-la-pantalla",
+    "href": "capitulos/capitulo-03.html#estructura-general-de-la-pantalla",
+    "title": "4  Capítulo 3",
+    "section": "5.2 Estructura general de la pantalla",
+    "text": "5.2 Estructura general de la pantalla\nLa interfaz cambia según la página elegida, pero mantiene áreas comunes:\n\npanel de medios,\nvisor,\nlínea de tiempo,\ninspector,\nherramientas.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Capítulo 3</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-03.html#panel-de-medios",
+    "href": "capitulos/capitulo-03.html#panel-de-medios",
+    "title": "4  Capítulo 3",
+    "section": "5.3 Panel de medios",
+    "text": "5.3 Panel de medios\nAquí ves y organizas clips, bins y recursos del proyecto. Es tu biblioteca de trabajo.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Capítulo 3</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-03.html#monitor-de-vista-previa",
+    "href": "capitulos/capitulo-03.html#monitor-de-vista-previa",
+    "title": "4  Capítulo 3",
+    "section": "5.4 Monitor de vista previa",
+    "text": "5.4 Monitor de vista previa\nPermite revisar clips individuales y también la reproducción de la línea de tiempo.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Capítulo 3</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-03.html#línea-de-tiempo",
+    "href": "capitulos/capitulo-03.html#línea-de-tiempo",
+    "title": "4  Capítulo 3",
+    "section": "5.5 Línea de tiempo",
+    "text": "5.5 Línea de tiempo\nEs el lugar donde se arma el video final. Aquí ordenas, cortas y ajustas clips.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Capítulo 3</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-03.html#inspector",
+    "href": "capitulos/capitulo-03.html#inspector",
+    "title": "4  Capítulo 3",
+    "section": "5.6 Inspector",
+    "text": "5.6 Inspector\nSirve para modificar propiedades del clip seleccionado, por ejemplo:\n\nposición,\nescala,\nrotación,\nopacidad,\nparámetros de audio.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Capítulo 3</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-03.html#barra-de-herramientas",
+    "href": "capitulos/capitulo-03.html#barra-de-herramientas",
+    "title": "4  Capítulo 3",
+    "section": "5.7 Barra de herramientas",
+    "text": "5.7 Barra de herramientas\nContiene funciones rápidas para selección, corte, trim, snapping y zoom.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Capítulo 3</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-03.html#personalización-del-espacio-de-trabajo",
+    "href": "capitulos/capitulo-03.html#personalización-del-espacio-de-trabajo",
+    "title": "4  Capítulo 3",
+    "section": "5.8 Personalización del espacio de trabajo",
+    "text": "5.8 Personalización del espacio de trabajo\nConforme avances, podrás:\n\nmostrar u ocultar paneles,\ncambiar tamaños,\nadaptar el espacio a tareas concretas.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Capítulo 3</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-03.html#idea-clave",
+    "href": "capitulos/capitulo-03.html#idea-clave",
+    "title": "4  Capítulo 3",
+    "section": "5.9 Idea clave",
+    "text": "5.9 Idea clave\nNo memorices todo en un día. Primero aprende dónde está cada cosa y qué resuelve.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Capítulo 3</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-03.html#mini-práctica",
+    "href": "capitulos/capitulo-03.html#mini-práctica",
+    "title": "4  Capítulo 3",
+    "section": "5.10 Mini práctica",
+    "text": "5.10 Mini práctica\nAbre un proyecto vacío y localiza Media Pool, visor, timeline e Inspector. Cambia entre páginas y observa cómo se reorganiza la interfaz.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Capítulo 3</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-03.html#referencias-sugeridas",
+    "href": "capitulos/capitulo-03.html#referencias-sugeridas",
+    "title": "4  Capítulo 3",
+    "section": "5.11 Referencias sugeridas",
+    "text": "5.11 Referencias sugeridas\n\nManual de interfaz y ventanas.\nGlosario y atajos.\nReferencias generales.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Capítulo 3</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-04.html",
+    "href": "capitulos/capitulo-04.html",
+    "title": "5  Capítulo 4",
+    "section": "",
+    "text": "6 Creación de proyectos",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Capítulo 4</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-04.html#objetivo",
+    "href": "capitulos/capitulo-04.html#objetivo",
+    "title": "5  Capítulo 4",
+    "section": "6.1 Objetivo",
+    "text": "6.1 Objetivo\nAprender a iniciar proyectos correctamente y entender la relación entre material importado y secuencia de edición.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Capítulo 4</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-04.html#crear-un-proyecto-nuevo",
+    "href": "capitulos/capitulo-04.html#crear-un-proyecto-nuevo",
+    "title": "5  Capítulo 4",
+    "section": "6.2 Crear un proyecto nuevo",
+    "text": "6.2 Crear un proyecto nuevo\nAl crear un proyecto, asígnale un nombre claro y relacionado con el contenido.\nEjemplo:\n\nentrevista-clase-01\nvideo-presentacion",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Capítulo 4</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-04.html#guardar-y-abrir-proyectos",
+    "href": "capitulos/capitulo-04.html#guardar-y-abrir-proyectos",
+    "title": "5  Capítulo 4",
+    "section": "6.3 Guardar y abrir proyectos",
+    "text": "6.3 Guardar y abrir proyectos\nConviene mantener nombres consistentes para identificar versiones y evitar confusiones.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Capítulo 4</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-04.html#configurar-resolución-y-frame-rate",
+    "href": "capitulos/capitulo-04.html#configurar-resolución-y-frame-rate",
+    "title": "5  Capítulo 4",
+    "section": "6.4 Configurar resolución y frame rate",
+    "text": "6.4 Configurar resolución y frame rate\nDos parámetros definen la base visual del proyecto:\n\nresolución,\nfotogramas por segundo.\n\nSi tu material principal está grabado en 1080p a 30 fps, esa suele ser la mejor base para comenzar.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Capítulo 4</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-04.html#respaldos-del-proyecto",
+    "href": "capitulos/capitulo-04.html#respaldos-del-proyecto",
+    "title": "5  Capítulo 4",
+    "section": "6.5 Respaldos del proyecto",
+    "text": "6.5 Respaldos del proyecto\nUna práctica importante es activar o revisar las copias de seguridad del proyecto desde el inicio. Esto ayuda a:\n\nrecuperar avances si ocurre un fallo,\ncomparar versiones,\nevitar perder horas de trabajo.\n\nAdemás del proyecto principal, conviene guardar versiones de la timeline cuando hagas cambios grandes.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Capítulo 4</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-04.html#importar-video-audio-e-imágenes",
+    "href": "capitulos/capitulo-04.html#importar-video-audio-e-imágenes",
+    "title": "5  Capítulo 4",
+    "section": "6.6 Importar video, audio e imágenes",
+    "text": "6.6 Importar video, audio e imágenes\nImporta solo material realmente útil. Un proyecto más limpio es más fácil de editar.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Capítulo 4</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-04.html#media-pool-vs-timeline",
+    "href": "capitulos/capitulo-04.html#media-pool-vs-timeline",
+    "title": "5  Capítulo 4",
+    "section": "6.7 Media Pool vs Timeline",
+    "text": "6.7 Media Pool vs Timeline\n\n6.7.1 Media Pool\nEs la colección de archivos fuente.\n\n\n6.7.2 Timeline\nEs la secuencia editada donde colocas esos archivos.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Capítulo 4</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-04.html#error-común",
+    "href": "capitulos/capitulo-04.html#error-común",
+    "title": "5  Capítulo 4",
+    "section": "6.8 Error común",
+    "text": "6.8 Error común\nConfundir importar clips con tener el video ya armado. Importar solo agrega recursos; editar ocurre en la timeline.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Capítulo 4</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-04.html#mini-práctica",
+    "href": "capitulos/capitulo-04.html#mini-práctica",
+    "title": "5  Capítulo 4",
+    "section": "6.9 Mini práctica",
+    "text": "6.9 Mini práctica\nCrea un proyecto, importa tres videos, una música y una imagen. Luego crea una línea de tiempo y arrastra los clips.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Capítulo 4</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-04.html#referencias-sugeridas",
+    "href": "capitulos/capitulo-04.html#referencias-sugeridas",
+    "title": "5  Capítulo 4",
+    "section": "6.10 Referencias sugeridas",
+    "text": "6.10 Referencias sugeridas\n\nManual oficial sobre proyectos y timelines.\nGuías del editor y del principiante sobre backups y gestión de timelines.\nReferencias generales.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Capítulo 4</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-05.html",
+    "href": "capitulos/capitulo-05.html",
+    "title": "6  Capítulo 5",
+    "section": "",
+    "text": "7 Organización del material",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Capítulo 5</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-05.html#objetivo",
+    "href": "capitulos/capitulo-05.html#objetivo",
+    "title": "6  Capítulo 5",
+    "section": "7.1 Objetivo",
+    "text": "7.1 Objetivo\nMantener el proyecto ordenado para editar más rápido y reducir errores.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Capítulo 5</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-05.html#crear-bins-o-carpetas",
+    "href": "capitulos/capitulo-05.html#crear-bins-o-carpetas",
+    "title": "6  Capítulo 5",
+    "section": "7.2 Crear bins o carpetas",
+    "text": "7.2 Crear bins o carpetas\nLos bins permiten clasificar el material dentro del proyecto.\nUna organización simple puede ser:\n\nvideo principal,\naudio,\nmúsica,\nimágenes,\ntítulos,\nexportaciones de referencia.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Capítulo 5</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-05.html#renombrar-clips",
+    "href": "capitulos/capitulo-05.html#renombrar-clips",
+    "title": "6  Capítulo 5",
+    "section": "7.3 Renombrar clips",
+    "text": "7.3 Renombrar clips\nRenombrar clips ayuda a reconocer contenido sin abrir cada archivo.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Capítulo 5</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-05.html#clasificación-por-tipo",
+    "href": "capitulos/capitulo-05.html#clasificación-por-tipo",
+    "title": "6  Capítulo 5",
+    "section": "7.4 Clasificación por tipo",
+    "text": "7.4 Clasificación por tipo\nSeparar por formato o función mejora la velocidad de búsqueda.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Capítulo 5</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-05.html#uso-de-metadatos-básicos",
+    "href": "capitulos/capitulo-05.html#uso-de-metadatos-básicos",
+    "title": "6  Capítulo 5",
+    "section": "7.5 Uso de metadatos básicos",
+    "text": "7.5 Uso de metadatos básicos\nLos metadatos facilitan filtrar clips por:\n\nfecha,\ncámara,\nescena,\ndescripción.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Capítulo 5</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-05.html#smart-bins",
+    "href": "capitulos/capitulo-05.html#smart-bins",
+    "title": "6  Capítulo 5",
+    "section": "7.6 Smart Bins",
+    "text": "7.6 Smart Bins\nLos Smart Bins permiten agrupar clips automáticamente según reglas. Son útiles cuando el proyecto crece y necesitas localizar material por:\n\ntipo de archivo,\npalabra clave,\ncámara,\nmetadatos concretos.\n\nPara un principiante no son obligatorios, pero conviene saber que existen porque aceleran mucho la organización.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Capítulo 5</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-05.html#buenas-prácticas",
+    "href": "capitulos/capitulo-05.html#buenas-prácticas",
+    "title": "6  Capítulo 5",
+    "section": "7.7 Buenas prácticas",
+    "text": "7.7 Buenas prácticas\n\nUsa nombres breves pero descriptivos.\nMantén una lógica uniforme.\nNo mezcles archivos finales con material fuente.\nElimina duplicados inútiles.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Capítulo 5</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-05.html#consejo-práctico",
+    "href": "capitulos/capitulo-05.html#consejo-práctico",
+    "title": "6  Capítulo 5",
+    "section": "7.8 Consejo práctico",
+    "text": "7.8 Consejo práctico\nSi el proyecto dura más de un día, la organización deja de ser opcional.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Capítulo 5</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-05.html#mini-práctica",
+    "href": "capitulos/capitulo-05.html#mini-práctica",
+    "title": "6  Capítulo 5",
+    "section": "7.9 Mini práctica",
+    "text": "7.9 Mini práctica\nCrea bins para video, audio, musica e imagenes. Clasifica tus archivos y renombra al menos cinco clips.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Capítulo 5</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-05.html#referencias-sugeridas",
+    "href": "capitulos/capitulo-05.html#referencias-sugeridas",
+    "title": "6  Capítulo 5",
+    "section": "7.10 Referencias sugeridas",
+    "text": "7.10 Referencias sugeridas\n\nMaterial oficial sobre organización de media.\nGuías del principiante y del editor sobre bins y Smart Bins.\nAnexo de carpetas y checklist.\nReferencias generales.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Capítulo 5</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-06.html",
+    "href": "capitulos/capitulo-06.html",
+    "title": "7  Capítulo 6",
+    "section": "",
+    "text": "8 Edición básica en la página Cut",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Capítulo 6</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-06.html#objetivo",
+    "href": "capitulos/capitulo-06.html#objetivo",
+    "title": "7  Capítulo 6",
+    "section": "8.1 Objetivo",
+    "text": "8.1 Objetivo\nUsar la página Cut para montar videos cortos de manera rápida.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Capítulo 6</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-06.html#qué-es-la-página-cut",
+    "href": "capitulos/capitulo-06.html#qué-es-la-página-cut",
+    "title": "7  Capítulo 6",
+    "section": "8.2 Qué es la página Cut",
+    "text": "8.2 Qué es la página Cut\nLa página Cut está diseñada para edición veloz, con una interfaz orientada al ensamblaje rápido.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Capítulo 6</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-06.html#cuándo-conviene-usarla",
+    "href": "capitulos/capitulo-06.html#cuándo-conviene-usarla",
+    "title": "7  Capítulo 6",
+    "section": "8.3 Cuándo conviene usarla",
+    "text": "8.3 Cuándo conviene usarla\nEs útil para:\n\nvideos cortos,\ncontenido para redes,\nborradores rápidos,\nprimeras selecciones.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Capítulo 6</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-06.html#insertar-clips-rápidamente",
+    "href": "capitulos/capitulo-06.html#insertar-clips-rápidamente",
+    "title": "7  Capítulo 6",
+    "section": "8.4 Insertar clips rápidamente",
+    "text": "8.4 Insertar clips rápidamente\nPuedes arrastrar clips y construir una primera versión sin entrar en edición detallada.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Capítulo 6</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-06.html#recortar-inicio-y-final",
+    "href": "capitulos/capitulo-06.html#recortar-inicio-y-final",
+    "title": "7  Capítulo 6",
+    "section": "8.5 Recortar inicio y final",
+    "text": "8.5 Recortar inicio y final\nLa lógica es simple:\n\nquitar lo que sobra al inicio,\nquitar lo que sobra al final,\ndejar solo lo útil.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Capítulo 6</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-06.html#navegación-rápida",
+    "href": "capitulos/capitulo-06.html#navegación-rápida",
+    "title": "7  Capítulo 6",
+    "section": "8.6 Navegación rápida",
+    "text": "8.6 Navegación rápida\nLa página Cut facilita desplazarte por la secuencia sin demasiados paneles complejos.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Capítulo 6</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-06.html#ensamblar-un-video-corto",
+    "href": "capitulos/capitulo-06.html#ensamblar-un-video-corto",
+    "title": "7  Capítulo 6",
+    "section": "8.7 Ensamblar un video corto",
+    "text": "8.7 Ensamblar un video corto\nLa meta no es perfección, sino una base clara y funcional.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Capítulo 6</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-06.html#consejo-práctico",
+    "href": "capitulos/capitulo-06.html#consejo-práctico",
+    "title": "7  Capítulo 6",
+    "section": "8.8 Consejo práctico",
+    "text": "8.8 Consejo práctico\nUsa Cut para crear un primer armado y luego pasa a Edit si necesitas ajustes más finos.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Capítulo 6</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-06.html#mini-práctica",
+    "href": "capitulos/capitulo-06.html#mini-práctica",
+    "title": "7  Capítulo 6",
+    "section": "8.9 Mini práctica",
+    "text": "8.9 Mini práctica\nConstruye un video de 30 a 60 segundos usando solo la página Cut.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Capítulo 6</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-06.html#referencias-sugeridas",
+    "href": "capitulos/capitulo-06.html#referencias-sugeridas",
+    "title": "7  Capítulo 6",
+    "section": "8.10 Referencias sugeridas",
+    "text": "8.10 Referencias sugeridas\n\nGuías de edición rápida de Blackmagic.\nReferencias generales.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Capítulo 6</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-07.html",
+    "href": "capitulos/capitulo-07.html",
+    "title": "8  Capítulo 7",
+    "section": "",
+    "text": "9 Edición básica en la página Edit",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Capítulo 7</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-07.html#objetivo",
+    "href": "capitulos/capitulo-07.html#objetivo",
+    "title": "8  Capítulo 7",
+    "section": "9.1 Objetivo",
+    "text": "9.1 Objetivo\nEntender la página Edit como el espacio principal para la edición tradicional.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Capítulo 7</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-07.html#diferencias-entre-cut-y-edit",
+    "href": "capitulos/capitulo-07.html#diferencias-entre-cut-y-edit",
+    "title": "8  Capítulo 7",
+    "section": "9.2 Diferencias entre Cut y Edit",
+    "text": "9.2 Diferencias entre Cut y Edit\nLa página Cut prioriza rapidez. La página Edit ofrece más control y precisión.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Capítulo 7</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-07.html#crear-una-secuencia",
+    "href": "capitulos/capitulo-07.html#crear-una-secuencia",
+    "title": "8  Capítulo 7",
+    "section": "9.3 Crear una secuencia",
+    "text": "9.3 Crear una secuencia\nLa secuencia o timeline es la base del montaje. Allí ordenas la historia visual.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Capítulo 7</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-07.html#agregar-clips-a-la-línea-de-tiempo",
+    "href": "capitulos/capitulo-07.html#agregar-clips-a-la-línea-de-tiempo",
+    "title": "8  Capítulo 7",
+    "section": "9.4 Agregar clips a la línea de tiempo",
+    "text": "9.4 Agregar clips a la línea de tiempo\nArrastra clips desde el Media Pool y colócalos según el orden narrativo deseado.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Capítulo 7</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-07.html#uso-de-subclips-y-b-roll",
+    "href": "capitulos/capitulo-07.html#uso-de-subclips-y-b-roll",
+    "title": "8  Capítulo 7",
+    "section": "9.5 Uso de subclips y B-roll",
+    "text": "9.5 Uso de subclips y B-roll\nLos subclips ayudan a separar fragmentos útiles dentro de una toma más larga. Esto facilita trabajar con entrevistas, clases o grabaciones extensas.\nEl B-roll sirve para cubrir cortes, enriquecer la narración y apoyar lo que se está diciendo con imágenes complementarias.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Capítulo 7</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-07.html#herramientas-de-selección-y-corte",
+    "href": "capitulos/capitulo-07.html#herramientas-de-selección-y-corte",
+    "title": "8  Capítulo 7",
+    "section": "9.6 Herramientas de selección y corte",
+    "text": "9.6 Herramientas de selección y corte\nLas acciones más comunes son:\n\nseleccionar,\nmover,\ncortar,\nrecortar.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Capítulo 7</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-07.html#reorganizar-clips",
+    "href": "capitulos/capitulo-07.html#reorganizar-clips",
+    "title": "8  Capítulo 7",
+    "section": "9.7 Reorganizar clips",
+    "text": "9.7 Reorganizar clips\nMover bloques de contenido es normal en edición. El orden final casi nunca coincide con el orden de grabación.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Capítulo 7</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-07.html#duplicar-timelines-para-proteger-versiones",
+    "href": "capitulos/capitulo-07.html#duplicar-timelines-para-proteger-versiones",
+    "title": "8  Capítulo 7",
+    "section": "9.8 Duplicar timelines para proteger versiones",
+    "text": "9.8 Duplicar timelines para proteger versiones\nAntes de hacer cambios grandes, conviene duplicar la timeline. Así puedes:\n\nprobar una nueva estructura,\ncomparar variantes,\nvolver atrás sin destruir una versión funcional.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Capítulo 7</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-07.html#borrar-errores-y-espacios-vacíos",
+    "href": "capitulos/capitulo-07.html#borrar-errores-y-espacios-vacíos",
+    "title": "8  Capítulo 7",
+    "section": "9.9 Borrar errores y espacios vacíos",
+    "text": "9.9 Borrar errores y espacios vacíos\nElimina:\n\nsilencios largos,\nerrores al hablar,\ntomas repetidas,\nhuecos negros.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Capítulo 7</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-07.html#idea-clave",
+    "href": "capitulos/capitulo-07.html#idea-clave",
+    "title": "8  Capítulo 7",
+    "section": "9.10 Idea clave",
+    "text": "9.10 Idea clave\nEditar no es solo cortar, sino decidir qué se queda y en qué momento aparece.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Capítulo 7</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-07.html#mini-práctica",
+    "href": "capitulos/capitulo-07.html#mini-práctica",
+    "title": "8  Capítulo 7",
+    "section": "9.11 Mini práctica",
+    "text": "9.11 Mini práctica\nEdita una presentación personal de un minuto y elimina pausas innecesarias.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Capítulo 7</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-07.html#referencias-sugeridas",
+    "href": "capitulos/capitulo-07.html#referencias-sugeridas",
+    "title": "8  Capítulo 7",
+    "section": "9.12 Referencias sugeridas",
+    "text": "9.12 Referencias sugeridas\n\nManual oficial de la página Edit.\nGuía del editor sobre subclips, B-roll y backups de timeline.\nGlosario y atajos.\nReferencias generales.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Capítulo 7</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-08.html",
+    "href": "capitulos/capitulo-08.html",
+    "title": "9  Capítulo 8",
+    "section": "",
+    "text": "10 Herramientas esenciales de edición",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Capítulo 8</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-08.html#objetivo",
+    "href": "capitulos/capitulo-08.html#objetivo",
+    "title": "9  Capítulo 8",
+    "section": "10.1 Objetivo",
+    "text": "10.1 Objetivo\nDominar las herramientas básicas que se usan todos los días al editar.",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Capítulo 8</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-08.html#blade-o-cuchilla",
+    "href": "capitulos/capitulo-08.html#blade-o-cuchilla",
+    "title": "9  Capítulo 8",
+    "section": "10.2 Blade o cuchilla",
+    "text": "10.2 Blade o cuchilla\nSirve para cortar un clip en dos partes y aislar segmentos específicos.",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Capítulo 8</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-08.html#trim",
+    "href": "capitulos/capitulo-08.html#trim",
+    "title": "9  Capítulo 8",
+    "section": "10.3 Trim",
+    "text": "10.3 Trim\nPermite ajustar bordes de un clip sin necesidad de rehacer toda la edición.",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Capítulo 8</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-08.html#zoom-en-la-línea-de-tiempo",
+    "href": "capitulos/capitulo-08.html#zoom-en-la-línea-de-tiempo",
+    "title": "9  Capítulo 8",
+    "section": "10.4 Zoom en la línea de tiempo",
+    "text": "10.4 Zoom en la línea de tiempo\nAyuda a trabajar con precisión en detalles o a ver la secuencia completa.",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Capítulo 8</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-08.html#snapping",
+    "href": "capitulos/capitulo-08.html#snapping",
+    "title": "9  Capítulo 8",
+    "section": "10.5 Snapping",
+    "text": "10.5 Snapping\nHace que los clips se alineen automáticamente. Es útil para evitar microespacios.",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Capítulo 8</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-08.html#marcadores",
+    "href": "capitulos/capitulo-08.html#marcadores",
+    "title": "9  Capítulo 8",
+    "section": "10.6 Marcadores",
+    "text": "10.6 Marcadores\nLos marcadores sirven para señalar puntos importantes en la edición, por ejemplo:\n\nerrores a corregir,\npartes destacadas,\ncambios pendientes,\nreferencias para música o efectos.",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Capítulo 8</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-08.html#deshacer-y-rehacer",
+    "href": "capitulos/capitulo-08.html#deshacer-y-rehacer",
+    "title": "9  Capítulo 8",
+    "section": "10.7 Deshacer y rehacer",
+    "text": "10.7 Deshacer y rehacer\nSon funciones fundamentales para experimentar sin miedo.",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Capítulo 8</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-08.html#copiar-y-pegar-atributos",
+    "href": "capitulos/capitulo-08.html#copiar-y-pegar-atributos",
+    "title": "9  Capítulo 8",
+    "section": "10.8 Copiar y pegar atributos",
+    "text": "10.8 Copiar y pegar atributos\nPermite reutilizar ajustes entre clips, por ejemplo:\n\ntamaño,\nposición,\ncolor básico,\nvolumen.",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Capítulo 8</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-08.html#uso-correcto-de-pistas",
+    "href": "capitulos/capitulo-08.html#uso-correcto-de-pistas",
+    "title": "9  Capítulo 8",
+    "section": "10.9 Uso correcto de pistas",
+    "text": "10.9 Uso correcto de pistas\nMantener pistas separadas ayuda a trabajar mejor:\n\nvideo principal en una pista,\ntítulos en otra,\nmúsica en otra,\nvoz en otra.",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Capítulo 8</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-08.html#consejo-práctico",
+    "href": "capitulos/capitulo-08.html#consejo-práctico",
+    "title": "9  Capítulo 8",
+    "section": "10.10 Consejo práctico",
+    "text": "10.10 Consejo práctico\nAprender pocas herramientas pero usarlas bien vale más que conocer muchas y no integrarlas al flujo.",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Capítulo 8</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-08.html#mini-práctica",
+    "href": "capitulos/capitulo-08.html#mini-práctica",
+    "title": "9  Capítulo 8",
+    "section": "10.11 Mini práctica",
+    "text": "10.11 Mini práctica\nHaz cinco cortes con Blade, ajusta tres clips con Trim, activa Snapping para reordenarlos sin dejar huecos y coloca marcadores en tres puntos que quieras revisar.",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Capítulo 8</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-08.html#referencias-sugeridas",
+    "href": "capitulos/capitulo-08.html#referencias-sugeridas",
+    "title": "9  Capítulo 8",
+    "section": "10.12 Referencias sugeridas",
+    "text": "10.12 Referencias sugeridas\n\nManual oficial de herramientas de edición.\nAnexo de atajos.\nReferencias generales.",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Capítulo 8</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-09.html",
+    "href": "capitulos/capitulo-09.html",
+    "title": "10  Capítulo 9",
+    "section": "",
+    "text": "11 Transiciones y ritmo visual",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Capítulo 9</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-09.html#objetivo",
+    "href": "capitulos/capitulo-09.html#objetivo",
+    "title": "10  Capítulo 9",
+    "section": "11.1 Objetivo",
+    "text": "11.1 Objetivo\nUsar transiciones con criterio y mejorar el ritmo general del video.",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Capítulo 9</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-09.html#qué-es-una-transición",
+    "href": "capitulos/capitulo-09.html#qué-es-una-transición",
+    "title": "10  Capítulo 9",
+    "section": "11.2 Qué es una transición",
+    "text": "11.2 Qué es una transición\nEs el paso visual o sonoro entre un clip y otro.",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Capítulo 9</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-09.html#cortes-directos",
+    "href": "capitulos/capitulo-09.html#cortes-directos",
+    "title": "10  Capítulo 9",
+    "section": "11.3 Cortes directos",
+    "text": "11.3 Cortes directos\nSon la transición más común y normalmente la mejor opción.",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Capítulo 9</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-09.html#fundidos",
+    "href": "capitulos/capitulo-09.html#fundidos",
+    "title": "10  Capítulo 9",
+    "section": "11.4 Fundidos",
+    "text": "11.4 Fundidos\nLos fundidos de entrada y salida se usan para iniciar o cerrar escenas con suavidad.",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Capítulo 9</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-09.html#transiciones-entre-clips",
+    "href": "capitulos/capitulo-09.html#transiciones-entre-clips",
+    "title": "10  Capítulo 9",
+    "section": "11.5 Transiciones entre clips",
+    "text": "11.5 Transiciones entre clips\nPueden ayudar cuando hay cambio claro de tiempo, lugar o tono.",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Capítulo 9</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-09.html#cuándo-no-abusar",
+    "href": "capitulos/capitulo-09.html#cuándo-no-abusar",
+    "title": "10  Capítulo 9",
+    "section": "11.6 Cuándo no abusar",
+    "text": "11.6 Cuándo no abusar\nUsar demasiadas transiciones distrae y hace que el video se sienta amateur.",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Capítulo 9</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-09.html#ritmo-del-video",
+    "href": "capitulos/capitulo-09.html#ritmo-del-video",
+    "title": "10  Capítulo 9",
+    "section": "11.7 Ritmo del video",
+    "text": "11.7 Ritmo del video\nEl ritmo mejora cuando:\n\nlos cortes llegan a tiempo,\nno hay pausas innecesarias,\ncada plano aporta algo.",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Capítulo 9</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-09.html#regla-práctica",
+    "href": "capitulos/capitulo-09.html#regla-práctica",
+    "title": "10  Capítulo 9",
+    "section": "11.8 Regla práctica",
+    "text": "11.8 Regla práctica\nSi una transición llama más la atención que el contenido, probablemente sobra.",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Capítulo 9</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-09.html#mini-práctica",
+    "href": "capitulos/capitulo-09.html#mini-práctica",
+    "title": "10  Capítulo 9",
+    "section": "11.9 Mini práctica",
+    "text": "11.9 Mini práctica\nMonta una secuencia de 5 clips usando solo cortes directos y añade un fundido solo al inicio o al final.",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Capítulo 9</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-09.html#referencias-sugeridas",
+    "href": "capitulos/capitulo-09.html#referencias-sugeridas",
+    "title": "10  Capítulo 9",
+    "section": "11.10 Referencias sugeridas",
+    "text": "11.10 Referencias sugeridas\n\nManual oficial de transiciones.\nReferencias generales.",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Capítulo 9</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-10.html",
+    "href": "capitulos/capitulo-10.html",
+    "title": "11  Capítulo 10",
+    "section": "",
+    "text": "12 Texto, títulos y elementos gráficos",
+    "crumbs": [
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Capítulo 10</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-10.html#objetivo",
+    "href": "capitulos/capitulo-10.html#objetivo",
+    "title": "11  Capítulo 10",
+    "section": "12.1 Objetivo",
+    "text": "12.1 Objetivo\nAgregar textos y gráficos simples sin sobrecargar el video.",
+    "crumbs": [
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Capítulo 10</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-10.html#títulos-simples",
+    "href": "capitulos/capitulo-10.html#títulos-simples",
+    "title": "11  Capítulo 10",
+    "section": "12.2 Títulos simples",
+    "text": "12.2 Títulos simples\nUn buen título debe ser:\n\nlegible,\nbreve,\ncoherente con el contenido.",
+    "crumbs": [
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Capítulo 10</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-10.html#fuente-tamaño-y-color",
+    "href": "capitulos/capitulo-10.html#fuente-tamaño-y-color",
+    "title": "11  Capítulo 10",
+    "section": "12.3 Fuente, tamaño y color",
+    "text": "12.3 Fuente, tamaño y color\nPrioriza la lectura antes que el adorno. Evita combinar demasiados estilos.",
+    "crumbs": [
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Capítulo 10</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-10.html#posición-y-animación-básica",
+    "href": "capitulos/capitulo-10.html#posición-y-animación-básica",
+    "title": "11  Capítulo 10",
+    "section": "12.4 Posición y animación básica",
+    "text": "12.4 Posición y animación básica\nLa animación debe ser sutil. Un texto que entra limpio y sale limpio suele bastar.",
+    "crumbs": [
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Capítulo 10</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-10.html#subtítulos-sencillos",
+    "href": "capitulos/capitulo-10.html#subtítulos-sencillos",
+    "title": "11  Capítulo 10",
+    "section": "12.5 Subtítulos sencillos",
+    "text": "12.5 Subtítulos sencillos\nSon útiles para:\n\nmejorar comprensión,\nfacilitar accesibilidad,\nadaptar contenido a redes.",
+    "crumbs": [
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Capítulo 10</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-10.html#imágenes-y-logotipos",
+    "href": "capitulos/capitulo-10.html#imágenes-y-logotipos",
+    "title": "11  Capítulo 10",
+    "section": "12.6 Imágenes y logotipos",
+    "text": "12.6 Imágenes y logotipos\nÚsalos solo si aportan contexto o identidad visual.",
+    "crumbs": [
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Capítulo 10</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-10.html#superposición-de-texto-sobre-video",
+    "href": "capitulos/capitulo-10.html#superposición-de-texto-sobre-video",
+    "title": "11  Capítulo 10",
+    "section": "12.7 Superposición de texto sobre video",
+    "text": "12.7 Superposición de texto sobre video\nProcura mantener contraste suficiente para no perder legibilidad.",
+    "crumbs": [
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Capítulo 10</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-10.html#error-común",
+    "href": "capitulos/capitulo-10.html#error-común",
+    "title": "11  Capítulo 10",
+    "section": "12.8 Error común",
+    "text": "12.8 Error común\nLlenar la pantalla con demasiados elementos a la vez.",
+    "crumbs": [
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Capítulo 10</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-10.html#mini-práctica",
+    "href": "capitulos/capitulo-10.html#mini-práctica",
+    "title": "11  Capítulo 10",
+    "section": "12.9 Mini práctica",
+    "text": "12.9 Mini práctica\nAgrega un título de apertura, un rótulo con nombre y un cierre simple al final del video.",
+    "crumbs": [
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Capítulo 10</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-10.html#referencias-sugeridas",
+    "href": "capitulos/capitulo-10.html#referencias-sugeridas",
+    "title": "11  Capítulo 10",
+    "section": "12.10 Referencias sugeridas",
+    "text": "12.10 Referencias sugeridas\n\nManual oficial de títulos y generadores.\nReferencias generales.",
+    "crumbs": [
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Capítulo 10</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-11.html",
+    "href": "capitulos/capitulo-11.html",
+    "title": "12  Capítulo 11",
+    "section": "",
+    "text": "13 Trabajo con audio",
+    "crumbs": [
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Capítulo 11</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-11.html#objetivo",
+    "href": "capitulos/capitulo-11.html#objetivo",
+    "title": "12  Capítulo 11",
+    "section": "13.1 Objetivo",
+    "text": "13.1 Objetivo\nMejorar el audio del proyecto con ajustes simples y efectivos.",
+    "crumbs": [
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Capítulo 11</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-11.html#importar-música-y-voz",
+    "href": "capitulos/capitulo-11.html#importar-música-y-voz",
+    "title": "12  Capítulo 11",
+    "section": "13.2 Importar música y voz",
+    "text": "13.2 Importar música y voz\nMantén voz y música en pistas separadas para controlarlas por independiente.",
+    "crumbs": [
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Capítulo 11</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-11.html#mono-y-estéreo",
+    "href": "capitulos/capitulo-11.html#mono-y-estéreo",
+    "title": "12  Capítulo 11",
+    "section": "13.3 Mono y estéreo",
+    "text": "13.3 Mono y estéreo\nEntender la diferencia ayuda a evitar problemas de reproducción y balance.",
+    "crumbs": [
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Capítulo 11</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-11.html#subir-y-bajar-volumen",
+    "href": "capitulos/capitulo-11.html#subir-y-bajar-volumen",
+    "title": "12  Capítulo 11",
+    "section": "13.4 Subir y bajar volumen",
+    "text": "13.4 Subir y bajar volumen\nAjusta niveles con criterio. La voz principal debe entenderse siempre.",
+    "crumbs": [
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Capítulo 11</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-11.html#cortar-audio",
+    "href": "capitulos/capitulo-11.html#cortar-audio",
+    "title": "12  Capítulo 11",
+    "section": "13.5 Cortar audio",
+    "text": "13.5 Cortar audio\nAl igual que el video, el audio debe limpiarse de errores, silencios y sobras.",
+    "crumbs": [
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Capítulo 11</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-11.html#fundidos-de-audio",
+    "href": "capitulos/capitulo-11.html#fundidos-de-audio",
+    "title": "12  Capítulo 11",
+    "section": "13.6 Fundidos de audio",
+    "text": "13.6 Fundidos de audio\nAyudan a evitar entradas o salidas bruscas.",
+    "crumbs": [
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Capítulo 11</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-11.html#monitoreo-y-orden-de-pistas",
+    "href": "capitulos/capitulo-11.html#monitoreo-y-orden-de-pistas",
+    "title": "12  Capítulo 11",
+    "section": "13.7 Monitoreo y orden de pistas",
+    "text": "13.7 Monitoreo y orden de pistas\nConviene escuchar el proyecto con atención y mantener un orden claro de pistas:\n\nvoz principal,\nmúsica,\nefectos,\nambiente.\n\nTambién es útil nombrar pistas y diferenciarlas para evitar errores al mezclar.",
+    "crumbs": [
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Capítulo 11</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-11.html#balance-entre-voz-música-y-efectos",
+    "href": "capitulos/capitulo-11.html#balance-entre-voz-música-y-efectos",
+    "title": "12  Capítulo 11",
+    "section": "13.8 Balance entre voz, música y efectos",
+    "text": "13.8 Balance entre voz, música y efectos\nUna mezcla básica debe priorizar:\n\nclaridad de voz,\nmúsica de apoyo,\nefectos solo cuando aportan.",
+    "crumbs": [
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Capítulo 11</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-11.html#evitar-saturación-y-distorsión",
+    "href": "capitulos/capitulo-11.html#evitar-saturación-y-distorsión",
+    "title": "12  Capítulo 11",
+    "section": "13.9 Evitar saturación y distorsión",
+    "text": "13.9 Evitar saturación y distorsión\nSi el audio llega demasiado alto, perderá calidad y sonará desagradable.",
+    "crumbs": [
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Capítulo 11</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-11.html#consejo-práctico",
+    "href": "capitulos/capitulo-11.html#consejo-práctico",
+    "title": "12  Capítulo 11",
+    "section": "13.10 Consejo práctico",
+    "text": "13.10 Consejo práctico\nAntes de exportar, escucha con audífonos y con parlantes. Los problemas cambian según el dispositivo.",
+    "crumbs": [
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Capítulo 11</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-11.html#mini-práctica",
+    "href": "capitulos/capitulo-11.html#mini-práctica",
+    "title": "12  Capítulo 11",
+    "section": "13.11 Mini práctica",
+    "text": "13.11 Mini práctica\nAjusta una voz principal y baja la música hasta que la narración se entienda sin esfuerzo.",
+    "crumbs": [
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Capítulo 11</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-11.html#referencias-sugeridas",
+    "href": "capitulos/capitulo-11.html#referencias-sugeridas",
+    "title": "12  Capítulo 11",
+    "section": "13.12 Referencias sugeridas",
+    "text": "13.12 Referencias sugeridas\n\nManual oficial de audio y mezcla básica.\nGuía de Fairlight sobre organización de pistas, niveles y edición de diálogo.\nAnexo de errores frecuentes.\nReferencias generales.",
+    "crumbs": [
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Capítulo 11</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-12.html",
+    "href": "capitulos/capitulo-12.html",
+    "title": "13  Capítulo 12",
+    "section": "",
+    "text": "14 Introducción a Fairlight",
+    "crumbs": [
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Capítulo 12</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-12.html#objetivo",
+    "href": "capitulos/capitulo-12.html#objetivo",
+    "title": "13  Capítulo 12",
+    "section": "14.1 Objetivo",
+    "text": "14.1 Objetivo\nConocer la página Fairlight y aplicar mejoras sencillas al audio.",
+    "crumbs": [
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Capítulo 12</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-12.html#qué-es-fairlight",
+    "href": "capitulos/capitulo-12.html#qué-es-fairlight",
+    "title": "13  Capítulo 12",
+    "section": "14.2 Qué es Fairlight",
+    "text": "14.2 Qué es Fairlight\nEs el entorno de audio de Resolve para mezclar, limpiar y mejorar sonido.",
+    "crumbs": [
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Capítulo 12</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-12.html#herramientas-básicas",
+    "href": "capitulos/capitulo-12.html#herramientas-básicas",
+    "title": "13  Capítulo 12",
+    "section": "14.3 Herramientas básicas",
+    "text": "14.3 Herramientas básicas\nLas más útiles para empezar son:\n\nnivel de volumen,\npaneo,\necualización,\nnormalización,\nreducción simple de ruido.",
+    "crumbs": [
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Capítulo 12</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-12.html#normalización-de-volumen",
+    "href": "capitulos/capitulo-12.html#normalización-de-volumen",
+    "title": "13  Capítulo 12",
+    "section": "14.4 Normalización de volumen",
+    "text": "14.4 Normalización de volumen\nSirve para llevar clips a un nivel más consistente.",
+    "crumbs": [
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Capítulo 12</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-12.html#ecualización-básica",
+    "href": "capitulos/capitulo-12.html#ecualización-básica",
+    "title": "13  Capítulo 12",
+    "section": "14.5 Ecualización básica",
+    "text": "14.5 Ecualización básica\nPermite limpiar frecuencias molestas y dar más claridad a la voz.",
+    "crumbs": [
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Capítulo 12</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-12.html#reducción-simple-de-ruido",
+    "href": "capitulos/capitulo-12.html#reducción-simple-de-ruido",
+    "title": "13  Capítulo 12",
+    "section": "14.6 Reducción simple de ruido",
+    "text": "14.6 Reducción simple de ruido\nConviene usarla con moderación. Un exceso puede hacer que la voz suene artificial.",
+    "crumbs": [
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Capítulo 12</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-12.html#mejora-de-claridad",
+    "href": "capitulos/capitulo-12.html#mejora-de-claridad",
+    "title": "13  Capítulo 12",
+    "section": "14.7 Mejora de claridad",
+    "text": "14.7 Mejora de claridad\nBusca que el diálogo se oiga definido, estable y sin competir con la música.",
+    "crumbs": [
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Capítulo 12</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-12.html#idea-clave",
+    "href": "capitulos/capitulo-12.html#idea-clave",
+    "title": "13  Capítulo 12",
+    "section": "14.8 Idea clave",
+    "text": "14.8 Idea clave\nNo necesitas una mezcla compleja para lograr un audio mucho mejor que el original.",
+    "crumbs": [
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Capítulo 12</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-12.html#mini-práctica",
+    "href": "capitulos/capitulo-12.html#mini-práctica",
+    "title": "13  Capítulo 12",
+    "section": "14.9 Mini práctica",
+    "text": "14.9 Mini práctica\nNormaliza un clip de voz, aplica una ecualización suave y compara antes y después.",
+    "crumbs": [
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Capítulo 12</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-12.html#referencias-sugeridas",
+    "href": "capitulos/capitulo-12.html#referencias-sugeridas",
+    "title": "13  Capítulo 12",
+    "section": "14.10 Referencias sugeridas",
+    "text": "14.10 Referencias sugeridas\n\nManual oficial de Fairlight.\nReferencias generales.",
+    "crumbs": [
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Capítulo 12</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-13.html",
+    "href": "capitulos/capitulo-13.html",
+    "title": "14  Capítulo 13",
+    "section": "",
+    "text": "15 Corrección de color básica",
+    "crumbs": [
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Capítulo 13</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-13.html#objetivo",
+    "href": "capitulos/capitulo-13.html#objetivo",
+    "title": "14  Capítulo 13",
+    "section": "15.1 Objetivo",
+    "text": "15.1 Objetivo\nMejorar la imagen del video sin entrar todavía en gradación avanzada.",
+    "crumbs": [
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Capítulo 13</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-13.html#qué-es-la-página-color",
+    "href": "capitulos/capitulo-13.html#qué-es-la-página-color",
+    "title": "14  Capítulo 13",
+    "section": "15.2 Qué es la página Color",
+    "text": "15.2 Qué es la página Color\nEs el espacio donde ajustas la apariencia visual de los clips.",
+    "crumbs": [
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Capítulo 13</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-13.html#brillo-contraste-y-saturación",
+    "href": "capitulos/capitulo-13.html#brillo-contraste-y-saturación",
+    "title": "14  Capítulo 13",
+    "section": "15.3 Brillo, contraste y saturación",
+    "text": "15.3 Brillo, contraste y saturación\nEstos tres controles permiten mejorar gran parte de los videos básicos.",
+    "crumbs": [
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Capítulo 13</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-13.html#balance-de-blancos",
+    "href": "capitulos/capitulo-13.html#balance-de-blancos",
+    "title": "14  Capítulo 13",
+    "section": "15.4 Balance de blancos",
+    "text": "15.4 Balance de blancos\nCorrige dominantes de color no deseadas para que la imagen se vea más natural.",
+    "crumbs": [
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Capítulo 13</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-13.html#exposición",
+    "href": "capitulos/capitulo-13.html#exposición",
+    "title": "14  Capítulo 13",
+    "section": "15.5 Exposición",
+    "text": "15.5 Exposición\nAjusta qué tan clara u oscura se ve una toma.",
+    "crumbs": [
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Capítulo 13</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-13.html#mejorar-apariencia-general",
+    "href": "capitulos/capitulo-13.html#mejorar-apariencia-general",
+    "title": "14  Capítulo 13",
+    "section": "15.6 Mejorar apariencia general",
+    "text": "15.6 Mejorar apariencia general\nLa meta inicial es consistencia y claridad, no un estilo extremo.",
+    "crumbs": [
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Capítulo 13</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-13.html#continuidad-entre-planos",
+    "href": "capitulos/capitulo-13.html#continuidad-entre-planos",
+    "title": "14  Capítulo 13",
+    "section": "15.7 Continuidad entre planos",
+    "text": "15.7 Continuidad entre planos\nCuando dos tomas pertenecen a la misma escena, deberían verse coherentes entre sí. La continuidad visual evita que un plano se vea demasiado oscuro, frío o saturado en comparación con el anterior.",
+    "crumbs": [
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Capítulo 13</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-13.html#introducción-a-nodos",
+    "href": "capitulos/capitulo-13.html#introducción-a-nodos",
+    "title": "14  Capítulo 13",
+    "section": "15.8 Introducción a nodos",
+    "text": "15.8 Introducción a nodos\nLos nodos organizan ajustes por bloques. Al inicio basta con entender que ayudan a estructurar la corrección.",
+    "crumbs": [
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Capítulo 13</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-13.html#shot-matching-básico",
+    "href": "capitulos/capitulo-13.html#shot-matching-básico",
+    "title": "14  Capítulo 13",
+    "section": "15.9 Shot matching básico",
+    "text": "15.9 Shot matching básico\nEl shot matching consiste en igualar planos para que mantengan una apariencia consistente. En nivel inicial, basta con comparar:\n\nexposición,\ntemperatura de color,\ncontraste,\ntono de piel.",
+    "crumbs": [
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Capítulo 13</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-13.html#correcciones-sin-complicarse",
+    "href": "capitulos/capitulo-13.html#correcciones-sin-complicarse",
+    "title": "14  Capítulo 13",
+    "section": "15.10 Correcciones sin complicarse",
+    "text": "15.10 Correcciones sin complicarse\nUn flujo básico puede ser:\n\ncorregir balance,\najustar exposición,\nmejorar contraste,\ntocar saturación.",
+    "crumbs": [
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Capítulo 13</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-13.html#error-común",
+    "href": "capitulos/capitulo-13.html#error-común",
+    "title": "14  Capítulo 13",
+    "section": "15.11 Error común",
+    "text": "15.11 Error común\nSobrecorregir y terminar con colores irreales o pieles poco naturales.",
+    "crumbs": [
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Capítulo 13</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-13.html#mini-práctica",
+    "href": "capitulos/capitulo-13.html#mini-práctica",
+    "title": "14  Capítulo 13",
+    "section": "15.12 Mini práctica",
+    "text": "15.12 Mini práctica\nCorrige un clip oscuro y otro demasiado frío usando solo ajustes básicos.",
+    "crumbs": [
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Capítulo 13</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-13.html#referencias-sugeridas",
+    "href": "capitulos/capitulo-13.html#referencias-sugeridas",
+    "title": "14  Capítulo 13",
+    "section": "15.13 Referencias sugeridas",
+    "text": "15.13 Referencias sugeridas\n\nManual oficial de la página Color.\nGuía del colorista sobre continuidad visual y comparación entre planos.\nReferencias generales.",
+    "crumbs": [
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Capítulo 13</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-14.html",
+    "href": "capitulos/capitulo-14.html",
+    "title": "15  Capítulo 14",
+    "section": "",
+    "text": "16 Uso inicial de Fusion",
+    "crumbs": [
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Capítulo 14</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-14.html#objetivo",
+    "href": "capitulos/capitulo-14.html#objetivo",
+    "title": "15  Capítulo 14",
+    "section": "16.1 Objetivo",
+    "text": "16.1 Objetivo\nEntender para qué sirve Fusion y hacer una primera animación simple.",
+    "crumbs": [
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Capítulo 14</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-14.html#qué-es-fusion",
+    "href": "capitulos/capitulo-14.html#qué-es-fusion",
+    "title": "15  Capítulo 14",
+    "section": "16.2 Qué es Fusion",
+    "text": "16.2 Qué es Fusion\nFusion es el entorno de composición visual y efectos de Resolve.",
+    "crumbs": [
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Capítulo 14</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-14.html#para-qué-sirve",
+    "href": "capitulos/capitulo-14.html#para-qué-sirve",
+    "title": "15  Capítulo 14",
+    "section": "16.3 Para qué sirve",
+    "text": "16.3 Para qué sirve\nSe usa para:\n\nanimar textos,\ncomponer capas,\ncrear efectos,\ntrabajar con nodos.",
+    "crumbs": [
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Capítulo 14</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-14.html#edición-vs-composición",
+    "href": "capitulos/capitulo-14.html#edición-vs-composición",
+    "title": "15  Capítulo 14",
+    "section": "16.4 Edición vs composición",
+    "text": "16.4 Edición vs composición\nLa edición organiza clips en secuencia. La composición construye efectos y gráficos dentro de un clip o escena.",
+    "crumbs": [
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Capítulo 14</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-14.html#concepto-de-nodos",
+    "href": "capitulos/capitulo-14.html#concepto-de-nodos",
+    "title": "15  Capítulo 14",
+    "section": "16.5 Concepto de nodos",
+    "text": "16.5 Concepto de nodos\nCada nodo representa una operación. Los nodos se conectan para formar un flujo visual.",
+    "crumbs": [
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Capítulo 14</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-14.html#animación-simple-de-texto",
+    "href": "capitulos/capitulo-14.html#animación-simple-de-texto",
+    "title": "15  Capítulo 14",
+    "section": "16.6 Animación simple de texto",
+    "text": "16.6 Animación simple de texto\nUna práctica inicial ideal es hacer que un texto:\n\naparezca,\nse desplace ligeramente,\ndesaparezca.",
+    "crumbs": [
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Capítulo 14</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-14.html#efectos-básicos",
+    "href": "capitulos/capitulo-14.html#efectos-básicos",
+    "title": "15  Capítulo 14",
+    "section": "16.7 Efectos básicos",
+    "text": "16.7 Efectos básicos\nNo hace falta entrar en composiciones complejas para obtener resultados útiles.",
+    "crumbs": [
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Capítulo 14</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-14.html#consejo-práctico",
+    "href": "capitulos/capitulo-14.html#consejo-práctico",
+    "title": "15  Capítulo 14",
+    "section": "16.8 Consejo práctico",
+    "text": "16.8 Consejo práctico\nAprende Fusion de manera gradual. No lo conviertas en un obstáculo para terminar proyectos sencillos.",
+    "crumbs": [
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Capítulo 14</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-14.html#mini-práctica",
+    "href": "capitulos/capitulo-14.html#mini-práctica",
+    "title": "15  Capítulo 14",
+    "section": "16.9 Mini práctica",
+    "text": "16.9 Mini práctica\nCrea un título animado básico y úsalo como apertura de un video corto.",
+    "crumbs": [
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Capítulo 14</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-14.html#referencias-sugeridas",
+    "href": "capitulos/capitulo-14.html#referencias-sugeridas",
+    "title": "15  Capítulo 14",
+    "section": "16.10 Referencias sugeridas",
+    "text": "16.10 Referencias sugeridas\n\nManual oficial de Fusion.\nReferencias generales.",
+    "crumbs": [
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Capítulo 14</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-15.html",
+    "href": "capitulos/capitulo-15.html",
+    "title": "16  Capítulo 15",
+    "section": "",
+    "text": "17 Velocidad, zoom y efectos básicos",
+    "crumbs": [
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>Capítulo 15</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-15.html#objetivo",
+    "href": "capitulos/capitulo-15.html#objetivo",
+    "title": "16  Capítulo 15",
+    "section": "17.1 Objetivo",
+    "text": "17.1 Objetivo\nAplicar efectos sencillos con intención y sin exagerar.",
+    "crumbs": [
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>Capítulo 15</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-15.html#cámara-lenta-y-rápida",
+    "href": "capitulos/capitulo-15.html#cámara-lenta-y-rápida",
+    "title": "16  Capítulo 15",
+    "section": "17.2 Cámara lenta y rápida",
+    "text": "17.2 Cámara lenta y rápida\nModificar velocidad puede:\n\ndestacar una acción,\nacelerar procesos,\ndar energía al montaje.",
+    "crumbs": [
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>Capítulo 15</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-15.html#congelar-fotogramas",
+    "href": "capitulos/capitulo-15.html#congelar-fotogramas",
+    "title": "16  Capítulo 15",
+    "section": "17.3 Congelar fotogramas",
+    "text": "17.3 Congelar fotogramas\nSirve para remarcar un instante concreto.",
+    "crumbs": [
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>Capítulo 15</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-15.html#zoom-digital",
+    "href": "capitulos/capitulo-15.html#zoom-digital",
+    "title": "16  Capítulo 15",
+    "section": "17.4 Zoom digital",
+    "text": "17.4 Zoom digital\nPermite acercar visualmente una toma cuando no se grabó con otro encuadre.",
+    "crumbs": [
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>Capítulo 15</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-15.html#reencuadre",
+    "href": "capitulos/capitulo-15.html#reencuadre",
+    "title": "16  Capítulo 15",
+    "section": "17.5 Reencuadre",
+    "text": "17.5 Reencuadre\nAyuda a centrar mejor al sujeto o adaptar el material a otro formato.",
+    "crumbs": [
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>Capítulo 15</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-15.html#efectos-sencillos",
+    "href": "capitulos/capitulo-15.html#efectos-sencillos",
+    "title": "16  Capítulo 15",
+    "section": "17.6 Efectos sencillos",
+    "text": "17.6 Efectos sencillos\nUsa solo los que aporten claridad o énfasis.",
+    "crumbs": [
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>Capítulo 15</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-15.html#moderación",
+    "href": "capitulos/capitulo-15.html#moderación",
+    "title": "16  Capítulo 15",
+    "section": "17.7 Moderación",
+    "text": "17.7 Moderación\nLos efectos deben apoyar la historia, no sustituirla.",
+    "crumbs": [
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>Capítulo 15</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-15.html#mini-práctica",
+    "href": "capitulos/capitulo-15.html#mini-práctica",
+    "title": "16  Capítulo 15",
+    "section": "17.8 Mini práctica",
+    "text": "17.8 Mini práctica\nAplica un cambio de velocidad a un clip y un zoom suave a otro, revisando que el resultado siga viéndose natural.",
+    "crumbs": [
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>Capítulo 15</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-15.html#referencias-sugeridas",
+    "href": "capitulos/capitulo-15.html#referencias-sugeridas",
+    "title": "16  Capítulo 15",
+    "section": "17.9 Referencias sugeridas",
+    "text": "17.9 Referencias sugeridas\n\nManual oficial de retime y transformaciones.\nReferencias generales.",
+    "crumbs": [
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>Capítulo 15</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-16.html",
+    "href": "capitulos/capitulo-16.html",
+    "title": "17  Capítulo 16",
+    "section": "",
+    "text": "18 Exportación del proyecto",
+    "crumbs": [
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Capítulo 16</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-16.html#objetivo",
+    "href": "capitulos/capitulo-16.html#objetivo",
+    "title": "17  Capítulo 16",
+    "section": "18.1 Objetivo",
+    "text": "18.1 Objetivo\nExportar videos correctamente según el destino final.",
+    "crumbs": [
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Capítulo 16</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-16.html#qué-es-la-página-deliver",
+    "href": "capitulos/capitulo-16.html#qué-es-la-página-deliver",
+    "title": "17  Capítulo 16",
+    "section": "18.2 Qué es la página Deliver",
+    "text": "18.2 Qué es la página Deliver\nEs la sección desde donde preparas y generas el archivo final.",
+    "crumbs": [
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Capítulo 16</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-16.html#configuraciones-de-exportación",
+    "href": "capitulos/capitulo-16.html#configuraciones-de-exportación",
+    "title": "17  Capítulo 16",
+    "section": "18.3 Configuraciones de exportación",
+    "text": "18.3 Configuraciones de exportación\nDebes revisar:\n\nformato,\ncódec,\nresolución,\nframe rate,\ncalidad,\nnombre y carpeta de salida.",
+    "crumbs": [
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Capítulo 16</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-16.html#exportar-en-mp4",
+    "href": "capitulos/capitulo-16.html#exportar-en-mp4",
+    "title": "17  Capítulo 16",
+    "section": "18.4 Exportar en MP4",
+    "text": "18.4 Exportar en MP4\nEs la opción más común para web, clases y redes.",
+    "crumbs": [
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Capítulo 16</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-16.html#exportar-para-youtube",
+    "href": "capitulos/capitulo-16.html#exportar-para-youtube",
+    "title": "17  Capítulo 16",
+    "section": "18.5 Exportar para YouTube",
+    "text": "18.5 Exportar para YouTube\nSuele bastar con un preset para web y buena calidad visual sin peso excesivo.",
+    "crumbs": [
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Capítulo 16</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-16.html#exportación-rápida-y-presets",
+    "href": "capitulos/capitulo-16.html#exportación-rápida-y-presets",
+    "title": "17  Capítulo 16",
+    "section": "18.6 Exportación rápida y presets",
+    "text": "18.6 Exportación rápida y presets\nDaVinci Resolve incluye opciones de exportación rápida y presets que agilizan la salida de videos para plataformas comunes. Esto es útil cuando:\n\nnecesitas una revisión rápida,\nvas a publicar en web,\nno quieres configurar todo manualmente.",
+    "crumbs": [
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Capítulo 16</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-16.html#buena-calidad-sin-archivos-demasiado-pesados",
+    "href": "capitulos/capitulo-16.html#buena-calidad-sin-archivos-demasiado-pesados",
+    "title": "17  Capítulo 16",
+    "section": "18.7 Buena calidad sin archivos demasiado pesados",
+    "text": "18.7 Buena calidad sin archivos demasiado pesados\nBusca equilibrio entre nitidez y tamaño. Exportar al máximo no siempre es necesario.",
+    "crumbs": [
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Capítulo 16</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-16.html#errores-comunes",
+    "href": "capitulos/capitulo-16.html#errores-comunes",
+    "title": "17  Capítulo 16",
+    "section": "18.8 Errores comunes",
+    "text": "18.8 Errores comunes\n\nexportar con resolución equivocada,\nusar un frame rate distinto al proyecto,\nolvidar revisar el audio,\nguardar en una ruta incorrecta.",
+    "crumbs": [
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Capítulo 16</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-16.html#checklist-mínimo-antes-de-exportar",
+    "href": "capitulos/capitulo-16.html#checklist-mínimo-antes-de-exportar",
+    "title": "17  Capítulo 16",
+    "section": "18.9 Checklist mínimo antes de exportar",
+    "text": "18.9 Checklist mínimo antes de exportar\n\nReproduce el final del video.\nVerifica títulos.\nRevisa niveles de audio.\nConfirma formato de salida.",
+    "crumbs": [
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Capítulo 16</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-16.html#mini-práctica",
+    "href": "capitulos/capitulo-16.html#mini-práctica",
+    "title": "17  Capítulo 16",
+    "section": "18.10 Mini práctica",
+    "text": "18.10 Mini práctica\nExporta un video corto en MP4 y revisa el archivo final antes de compartirlo.",
+    "crumbs": [
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Capítulo 16</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-16.html#referencias-sugeridas",
+    "href": "capitulos/capitulo-16.html#referencias-sugeridas",
+    "title": "17  Capítulo 16",
+    "section": "18.11 Referencias sugeridas",
+    "text": "18.11 Referencias sugeridas\n\nManual oficial de Deliver y render.\nGuías del principiante y de novedades sobre Quick Export y presets de salida.\nAnexo de checklist.\nReferencias generales.",
+    "crumbs": [
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Capítulo 16</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-17.html",
+    "href": "capitulos/capitulo-17.html",
+    "title": "18  Capítulo 17",
+    "section": "",
+    "text": "19 Proyecto práctico guiado",
+    "crumbs": [
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>Capítulo 17</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-17.html#objetivo",
+    "href": "capitulos/capitulo-17.html#objetivo",
+    "title": "18  Capítulo 17",
+    "section": "19.1 Objetivo",
+    "text": "19.1 Objetivo\nIntegrar lo aprendido en un proyecto corto de principio a fin.",
+    "crumbs": [
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>Capítulo 17</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-17.html#paso-1.-crear-el-proyecto",
+    "href": "capitulos/capitulo-17.html#paso-1.-crear-el-proyecto",
+    "title": "18  Capítulo 17",
+    "section": "19.2 Paso 1. Crear el proyecto",
+    "text": "19.2 Paso 1. Crear el proyecto\nAsigna un nombre claro y define resolución y frame rate.",
+    "crumbs": [
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>Capítulo 17</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-17.html#paso-2.-importar-clips",
+    "href": "capitulos/capitulo-17.html#paso-2.-importar-clips",
+    "title": "18  Capítulo 17",
+    "section": "19.3 Paso 2. Importar clips",
+    "text": "19.3 Paso 2. Importar clips\nCarga videos, audios, imágenes y música en el Media Pool.",
+    "crumbs": [
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>Capítulo 17</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-17.html#paso-3.-ordenar-material",
+    "href": "capitulos/capitulo-17.html#paso-3.-ordenar-material",
+    "title": "18  Capítulo 17",
+    "section": "19.4 Paso 3. Ordenar material",
+    "text": "19.4 Paso 3. Ordenar material\nClasifica en bins antes de tocar la línea de tiempo.",
+    "crumbs": [
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>Capítulo 17</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-17.html#paso-4.-cortar-errores",
+    "href": "capitulos/capitulo-17.html#paso-4.-cortar-errores",
+    "title": "18  Capítulo 17",
+    "section": "19.5 Paso 4. Cortar errores",
+    "text": "19.5 Paso 4. Cortar errores\nHaz una primera limpieza del material.",
+    "crumbs": [
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>Capítulo 17</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-17.html#paso-5.-agregar-música",
+    "href": "capitulos/capitulo-17.html#paso-5.-agregar-música",
+    "title": "18  Capítulo 17",
+    "section": "19.6 Paso 5. Agregar música",
+    "text": "19.6 Paso 5. Agregar música\nUsa una pista separada y controla el volumen.",
+    "crumbs": [
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>Capítulo 17</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-17.html#paso-6.-poner-título",
+    "href": "capitulos/capitulo-17.html#paso-6.-poner-título",
+    "title": "18  Capítulo 17",
+    "section": "19.7 Paso 6. Poner título",
+    "text": "19.7 Paso 6. Poner título\nAñade una apertura breve o un texto identificador.",
+    "crumbs": [
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>Capítulo 17</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-17.html#paso-7.-ajustar-color-básico",
+    "href": "capitulos/capitulo-17.html#paso-7.-ajustar-color-básico",
+    "title": "18  Capítulo 17",
+    "section": "19.8 Paso 7. Ajustar color básico",
+    "text": "19.8 Paso 7. Ajustar color básico\nCorrige exposición, contraste y saturación de los planos principales.",
+    "crumbs": [
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>Capítulo 17</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-17.html#paso-8.-exportar",
+    "href": "capitulos/capitulo-17.html#paso-8.-exportar",
+    "title": "18  Capítulo 17",
+    "section": "19.9 Paso 8. Exportar",
+    "text": "19.9 Paso 8. Exportar\nGenera un MP4 y revísalo completo.",
+    "crumbs": [
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>Capítulo 17</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-17.html#resultado-esperado",
+    "href": "capitulos/capitulo-17.html#resultado-esperado",
+    "title": "18  Capítulo 17",
+    "section": "19.10 Resultado esperado",
+    "text": "19.10 Resultado esperado\nUn video corto, ordenado, entendible y limpio, aunque todavía no tenga acabado profesional avanzado.",
+    "crumbs": [
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>Capítulo 17</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-17.html#mini-práctica",
+    "href": "capitulos/capitulo-17.html#mini-práctica",
+    "title": "18  Capítulo 17",
+    "section": "19.11 Mini práctica",
+    "text": "19.11 Mini práctica\nHaz un video de 45 a 90 segundos sobre una presentación personal o una actividad cotidiana.",
+    "crumbs": [
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>Capítulo 17</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-17.html#referencias-sugeridas",
+    "href": "capitulos/capitulo-17.html#referencias-sugeridas",
+    "title": "18  Capítulo 17",
+    "section": "19.12 Referencias sugeridas",
+    "text": "19.12 Referencias sugeridas\n\nReleer capítulos 4, 7, 11, 13 y 16.\nReferencias generales.",
+    "crumbs": [
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>Capítulo 17</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-18.html",
+    "href": "capitulos/capitulo-18.html",
+    "title": "19  Capítulo 18",
+    "section": "",
+    "text": "20 Buenas prácticas de edición",
+    "crumbs": [
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>Capítulo 18</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-18.html#objetivo",
+    "href": "capitulos/capitulo-18.html#objetivo",
+    "title": "19  Capítulo 18",
+    "section": "20.1 Objetivo",
+    "text": "20.1 Objetivo\nAdoptar hábitos de trabajo que reduzcan errores y mejoren velocidad.",
+    "crumbs": [
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>Capítulo 18</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-18.html#cómo-organizar-proyectos",
+    "href": "capitulos/capitulo-18.html#cómo-organizar-proyectos",
+    "title": "19  Capítulo 18",
+    "section": "20.2 Cómo organizar proyectos",
+    "text": "20.2 Cómo organizar proyectos\nLa organización debe mantenerse tanto fuera como dentro de Resolve.",
+    "crumbs": [
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>Capítulo 18</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-18.html#cómo-no-perder-archivos",
+    "href": "capitulos/capitulo-18.html#cómo-no-perder-archivos",
+    "title": "19  Capítulo 18",
+    "section": "20.3 Cómo no perder archivos",
+    "text": "20.3 Cómo no perder archivos\n\nNo muevas archivos después de importarlos.\nUsa carpetas estables.\nHaz respaldos periódicos.",
+    "crumbs": [
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>Capítulo 18</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-18.html#cómo-nombrar-exportaciones",
+    "href": "capitulos/capitulo-18.html#cómo-nombrar-exportaciones",
+    "title": "19  Capítulo 18",
+    "section": "20.4 Cómo nombrar exportaciones",
+    "text": "20.4 Cómo nombrar exportaciones\nUsa nombres con estructura:\n\nproyecto,\nversión,\nfecha o número.",
+    "crumbs": [
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>Capítulo 18</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-18.html#respaldo-del-trabajo",
+    "href": "capitulos/capitulo-18.html#respaldo-del-trabajo",
+    "title": "19  Capítulo 18",
+    "section": "20.5 Respaldo del trabajo",
+    "text": "20.5 Respaldo del trabajo\nGuardar varias versiones evita perder horas de edición por un error o archivo corrupto.",
+    "crumbs": [
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>Capítulo 18</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-18.html#errores-de-principiantes",
+    "href": "capitulos/capitulo-18.html#errores-de-principiantes",
+    "title": "19  Capítulo 18",
+    "section": "20.6 Errores de principiantes",
+    "text": "20.6 Errores de principiantes\n\nempezar sin organizar,\nusar demasiados efectos,\nignorar el audio,\nexportar sin revisar.",
+    "crumbs": [
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>Capítulo 18</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-18.html#consejos-para-editar-más-rápido",
+    "href": "capitulos/capitulo-18.html#consejos-para-editar-más-rápido",
+    "title": "19  Capítulo 18",
+    "section": "20.7 Consejos para editar más rápido",
+    "text": "20.7 Consejos para editar más rápido\n\naprende atajos,\nusa bins,\ndecide primero qué sobra,\ndeja el detalle fino para el final.",
+    "crumbs": [
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>Capítulo 18</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-18.html#mini-práctica",
+    "href": "capitulos/capitulo-18.html#mini-práctica",
+    "title": "19  Capítulo 18",
+    "section": "20.8 Mini práctica",
+    "text": "20.8 Mini práctica\nCrea una convención de nombres para proyectos y exportaciones y aplícala a tu siguiente ejercicio.",
+    "crumbs": [
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>Capítulo 18</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-18.html#referencias-sugeridas",
+    "href": "capitulos/capitulo-18.html#referencias-sugeridas",
+    "title": "19  Capítulo 18",
+    "section": "20.9 Referencias sugeridas",
+    "text": "20.9 Referencias sugeridas\n\nAnexo de errores y checklist.\nAnexo de atajos.\nReferencias generales.",
+    "crumbs": [
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>Capítulo 18</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-19.html",
+    "href": "capitulos/capitulo-19.html",
+    "title": "20  Capítulo 19",
+    "section": "",
+    "text": "21 Ejercicios para practicar",
+    "crumbs": [
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Capítulo 19</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-19.html#objetivo",
+    "href": "capitulos/capitulo-19.html#objetivo",
+    "title": "20  Capítulo 19",
+    "section": "21.1 Objetivo",
+    "text": "21.1 Objetivo\nProponer ejercicios concretos para reforzar habilidades básicas.",
+    "crumbs": [
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Capítulo 19</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-19.html#ejercicio-1.-presentación-personal",
+    "href": "capitulos/capitulo-19.html#ejercicio-1.-presentación-personal",
+    "title": "20  Capítulo 19",
+    "section": "21.2 Ejercicio 1. Presentación personal",
+    "text": "21.2 Ejercicio 1. Presentación personal\nGraba un video corto hablando a cámara y elimina errores y pausas.",
+    "crumbs": [
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Capítulo 19</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-19.html#ejercicio-2.-video-familiar",
+    "href": "capitulos/capitulo-19.html#ejercicio-2.-video-familiar",
+    "title": "20  Capítulo 19",
+    "section": "21.3 Ejercicio 2. Video familiar",
+    "text": "21.3 Ejercicio 2. Video familiar\nUsa clips cotidianos, agrega música y crea una secuencia con sentido.",
+    "crumbs": [
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Capítulo 19</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-19.html#ejercicio-3.-video-corto-para-redes",
+    "href": "capitulos/capitulo-19.html#ejercicio-3.-video-corto-para-redes",
+    "title": "20  Capítulo 19",
+    "section": "21.4 Ejercicio 3. Video corto para redes",
+    "text": "21.4 Ejercicio 3. Video corto para redes\nHaz una pieza breve, directa y con ritmo más dinámico.",
+    "crumbs": [
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Capítulo 19</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-19.html#ejercicio-4.-sincronizar-voz-con-imágenes",
+    "href": "capitulos/capitulo-19.html#ejercicio-4.-sincronizar-voz-con-imágenes",
+    "title": "20  Capítulo 19",
+    "section": "21.5 Ejercicio 4. Sincronizar voz con imágenes",
+    "text": "21.5 Ejercicio 4. Sincronizar voz con imágenes\nCombina narración con recursos visuales de apoyo.",
+    "crumbs": [
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Capítulo 19</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-19.html#ejercicio-5.-corregir-audio-bajo",
+    "href": "capitulos/capitulo-19.html#ejercicio-5.-corregir-audio-bajo",
+    "title": "20  Capítulo 19",
+    "section": "21.6 Ejercicio 5. Corregir audio bajo",
+    "text": "21.6 Ejercicio 5. Corregir audio bajo\nAplica ajuste de volumen y mejora de claridad.",
+    "crumbs": [
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Capítulo 19</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-19.html#ejercicio-6.-mejorar-color-de-un-clip-oscuro",
+    "href": "capitulos/capitulo-19.html#ejercicio-6.-mejorar-color-de-un-clip-oscuro",
+    "title": "20  Capítulo 19",
+    "section": "21.7 Ejercicio 6. Mejorar color de un clip oscuro",
+    "text": "21.7 Ejercicio 6. Mejorar color de un clip oscuro\nCorrige exposición y contraste sin destruir detalles.",
+    "crumbs": [
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Capítulo 19</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-19.html#método-recomendado",
+    "href": "capitulos/capitulo-19.html#método-recomendado",
+    "title": "20  Capítulo 19",
+    "section": "21.8 Método recomendado",
+    "text": "21.8 Método recomendado\nHaz cada ejercicio en una sesión diferente y guarda una versión final por práctica.",
+    "crumbs": [
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Capítulo 19</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-19.html#mini-práctica",
+    "href": "capitulos/capitulo-19.html#mini-práctica",
+    "title": "20  Capítulo 19",
+    "section": "21.9 Mini práctica",
+    "text": "21.9 Mini práctica\nElige uno de los ejercicios y define un objetivo técnico claro antes de empezar.",
+    "crumbs": [
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Capítulo 19</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-19.html#referencias-sugeridas",
+    "href": "capitulos/capitulo-19.html#referencias-sugeridas",
+    "title": "20  Capítulo 19",
+    "section": "21.10 Referencias sugeridas",
+    "text": "21.10 Referencias sugeridas\n\nVolver a los capítulos relacionados según la práctica.\nReferencias generales.",
+    "crumbs": [
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Capítulo 19</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-20.html",
+    "href": "capitulos/capitulo-20.html",
+    "title": "21  Capítulo 20",
+    "section": "",
+    "text": "22 Ruta para seguir avanzando",
+    "crumbs": [
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>Capítulo 20</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-20.html#objetivo",
+    "href": "capitulos/capitulo-20.html#objetivo",
+    "title": "21  Capítulo 20",
+    "section": "22.1 Objetivo",
+    "text": "22.1 Objetivo\nDefinir una progresión lógica después de dominar lo básico.",
+    "crumbs": [
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>Capítulo 20</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-20.html#profundizar-en-color",
+    "href": "capitulos/capitulo-20.html#profundizar-en-color",
+    "title": "21  Capítulo 20",
+    "section": "22.2 Profundizar en color",
+    "text": "22.2 Profundizar en color\nEl siguiente paso natural es aprender corrección más precisa y gradación.",
+    "crumbs": [
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>Capítulo 20</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-20.html#mejorar-en-fairlight",
+    "href": "capitulos/capitulo-20.html#mejorar-en-fairlight",
+    "title": "21  Capítulo 20",
+    "section": "22.3 Mejorar en Fairlight",
+    "text": "22.3 Mejorar en Fairlight\nVale la pena estudiar:\n\nmezcla,\nautomatización,\nlimpieza más avanzada,\nconsistencia entre escenas.",
+    "crumbs": [
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>Capítulo 20</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-20.html#empezar-con-fusion",
+    "href": "capitulos/capitulo-20.html#empezar-con-fusion",
+    "title": "21  Capítulo 20",
+    "section": "22.4 Empezar con Fusion",
+    "text": "22.4 Empezar con Fusion\nUna vez sólida la edición base, Fusion amplía posibilidades gráficas y de composición.",
+    "crumbs": [
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>Capítulo 20</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-20.html#edición-multicámara",
+    "href": "capitulos/capitulo-20.html#edición-multicámara",
+    "title": "21  Capítulo 20",
+    "section": "22.5 Edición multicámara",
+    "text": "22.5 Edición multicámara\nEs ideal para entrevistas, clases, eventos y grabaciones con varias fuentes.",
+    "crumbs": [
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>Capítulo 20</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-20.html#trabajo-con-subtítulos",
+    "href": "capitulos/capitulo-20.html#trabajo-con-subtítulos",
+    "title": "21  Capítulo 20",
+    "section": "22.6 Trabajo con subtítulos",
+    "text": "22.6 Trabajo con subtítulos\nCada vez es más importante para accesibilidad y distribución multiplataforma.",
+    "crumbs": [
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>Capítulo 20</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-20.html#exportaciones-profesionales",
+    "href": "capitulos/capitulo-20.html#exportaciones-profesionales",
+    "title": "21  Capítulo 20",
+    "section": "22.7 Exportaciones profesionales",
+    "text": "22.7 Exportaciones profesionales\nAprender formatos, códecs y entregas según cliente o plataforma mejora la calidad del flujo profesional.",
+    "crumbs": [
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>Capítulo 20</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-20.html#portafolio-de-proyectos",
+    "href": "capitulos/capitulo-20.html#portafolio-de-proyectos",
+    "title": "21  Capítulo 20",
+    "section": "22.8 Portafolio de proyectos",
+    "text": "22.8 Portafolio de proyectos\nGuardar trabajos terminados y bien nombrados te ayuda a medir progreso y mostrar resultados.",
+    "crumbs": [
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>Capítulo 20</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-20.html#ruta-sugerida",
+    "href": "capitulos/capitulo-20.html#ruta-sugerida",
+    "title": "21  Capítulo 20",
+    "section": "22.9 Ruta sugerida",
+    "text": "22.9 Ruta sugerida\n\nDomina edición básica.\nMejora audio.\nAprende color.\nIntroduce Fusion.\nPractica proyectos completos.",
+    "crumbs": [
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>Capítulo 20</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-20.html#cierre",
+    "href": "capitulos/capitulo-20.html#cierre",
+    "title": "21  Capítulo 20",
+    "section": "22.10 Cierre",
+    "text": "22.10 Cierre\nEl progreso real no viene por conocer todas las herramientas, sino por terminar proyectos cada vez mejores.",
+    "crumbs": [
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>Capítulo 20</span>"
+    ]
+  },
+  {
+    "objectID": "capitulos/capitulo-20.html#referencias-sugeridas",
+    "href": "capitulos/capitulo-20.html#referencias-sugeridas",
+    "title": "21  Capítulo 20",
+    "section": "22.11 Referencias sugeridas",
+    "text": "22.11 Referencias sugeridas\n\nManual oficial completo de DaVinci Resolve.\nGuías de entrenamiento oficiales.\nReferencias generales.",
+    "crumbs": [
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>Capítulo 20</span>"
+    ]
+  },
+  {
+    "objectID": "anexos/atajos-y-glosario.html",
+    "href": "anexos/atajos-y-glosario.html",
+    "title": "Apéndice A — Anexo A",
+    "section": "",
+    "text": "A.1 Atajos de teclado más útiles",
+    "crumbs": [
+      "Apéndices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Anexo A</span>"
+    ]
+  },
+  {
+    "objectID": "anexos/atajos-y-glosario.html#atajos-de-teclado-más-útiles",
+    "href": "anexos/atajos-y-glosario.html#atajos-de-teclado-más-útiles",
+    "title": "Apéndice A — Anexo A",
+    "section": "",
+    "text": "A.1.1 Importación y proyecto\n\n\n\nAcción\nAtajo\n\n\n\n\nImportar archivos y medios\nCtrl/Cmd + I\n\n\nImportar línea de tiempo\nCtrl/Cmd + Shift + I\n\n\nExportar proyecto\nCtrl/Cmd + E\n\n\nRenombrar clip o medio\nF2\n\n\nSeleccionar todo\nCtrl/Cmd + A\n\n\nCancelar selección\nCtrl/Cmd + Shift + A\n\n\n\n\n\nA.1.2 Edición\n\n\n\nAcción\nAtajo\n\n\n\n\nSelección\nA\n\n\nCorte\nB\n\n\nRecorte\nT\n\n\nRecorte dinámico\nW\n\n\nAlternar modos deslizar/desplazar\nS\n\n\nAsignar punto de entrada\nI\n\n\nAsignar punto de salida\nO\n\n\nEliminar puntos de entrada y salida\nAlt/Opt + X\n\n\nMarcar clip\nX\n\n\nInsertar clip o medio\nF9\n\n\nSobreescribir clip o medio\nF10\n\n\nReemplazar clip o medio\nF11\n\n\nSuperponer clip o medio\nF12\n\n\nAñadir al final de la línea de tiempo\nShift + F12\n\n\nPegar e insertar\nCtrl/Cmd + Shift + V\n\n\nSobreescribir y propagar un clip\nShift + F10\n\n\nInsertar y ajustar la duración\nShift + F11\n\n\nEliminar clip o selección\nSuprimir\n\n\nEliminar y propagar selección\nShift + Suprimir\n\n\nCortar y propagar\nCtrl/Cmd + Shift + X\n\n\nCortar clip en la posición del cursor\nShift + B\n\n\nDividir clip en la posición de la línea de tiempo\nCtrl/Cmd + \\\n\n\nUnir clips\nAlt/Opt + \\\n\n\nHacer coincidir fotogramas\nF\n\n\nAtraer el cabezal\nN\n\n\nAgregar marcador\nM\n\n\nAgregar transición\nCtrl/Cmd + T\n\n\nAgregar transición de video\nAlt/Opt + T\n\n\nAgregar transición de audio\nShift + T\n\n\n\n\n\nA.1.3 Timeline y reproducción\n\n\n\nAcción\nAtajo\n\n\n\n\nAlternar clips a la izquierda\nCtrl/Cmd + Shift + ,\n\n\nAlternar clips a la derecha\nCtrl/Cmd + Shift + .\n\n\nFotograma a la izquierda\n,\n\n\nFotograma a la derecha\n.\n\n\nReproducir o pausar\nSpace\n\n\nReproducir selección actual\n/\n\n\nActivar reproducción en bucle\nCtrl/Cmd + /\n\n\nReproducir hacia atrás, parar y hacia delante\nJ, K, L\n\n\nCambiar velocidad del clip seleccionado\nR\n\n\nCongelar la imagen seleccionada\nShift + R\n\n\nMostrar controles de procesamiento\nCtrl/Cmd + R\n\n\nRestablecer procesamiento\nCtrl/Cmd + Alt/Opt + R\n\n\nMostrar editor de curvas\nShift + C\n\n\nAgregar fotograma clave\nCtrl/Cmd + [\n\n\nAgregar fotograma clave estático\nCtrl/Cmd + ]\n\n\nTrasladar fotogramas seleccionados\nCtrl/Cmd + Cursores\n\n\n\n\n\nA.1.4 Color y Fusion\n\n\n\nAcción\nAtajo\n\n\n\n\nAbrir selector de herramientas de Fusion\nShift + Espacio\n\n\nAgrupar nodos\nCtrl/Cmd + G\n\n\nVisualizar nodo en monitor 1\n1\n\n\nVisualizar nodo en monitor 2\n2\n\n\nAñadir nodo en serie\nAlt/Opt + S\n\n\nAñadir nodo en serie antes del actual\nShift + S\n\n\nAñadir nodo en paralelo\nAlt/Opt + P\n\n\nAñadir nodo en una capa\nAlt/Opt + L\n\n\nAñadir nodo invertido\nAlt/Opt + O\n\n\nAñadir nodo separador\nAlt/Opt + Y\n\n\nActivar o desactivar nodos seleccionados\nCtrl/Cmd + D\n\n\nActivar o desactivar todos los nodos\nAlt/Opt + D\n\n\nDesactivar ajustes de Color y Fusion\nShift + D\n\n\n\n\n\nA.1.5 Visualización\n\n\n\nAcción\nAtajo\n\n\n\n\nAjustar zoom al tamaño de la ventana\nShift + Z\n\n\nActivar pantalla amplia\nAlt/Opt + F\n\n\nActivar pantalla completa\nCtrl/Cmd + F",
+    "crumbs": [
+      "Apéndices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Anexo A</span>"
+    ]
+  },
+  {
+    "objectID": "anexos/atajos-y-glosario.html#recomendación-práctica",
+    "href": "anexos/atajos-y-glosario.html#recomendación-práctica",
+    "title": "Apéndice A — Anexo A",
+    "section": "A.2 Recomendación práctica",
+    "text": "A.2 Recomendación práctica\nLa tabla se basó en el documento books/Atajos DaVinci.pdf. Empieza memorizando solo los atajos que repites todos los días. La velocidad llega por repetición, no por memorizar listas largas de golpe.",
+    "crumbs": [
+      "Apéndices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Anexo A</span>"
+    ]
+  },
+  {
+    "objectID": "anexos/atajos-y-glosario.html#glosario-básico-de-edición",
+    "href": "anexos/atajos-y-glosario.html#glosario-básico-de-edición",
+    "title": "Apéndice A — Anexo A",
+    "section": "A.3 Glosario básico de edición",
+    "text": "A.3 Glosario básico de edición\n\nA.3.1 Timeline\nSecuencia donde organizas el video final.\n\n\nA.3.2 Media Pool\nBiblioteca del material importado.\n\n\nA.3.3 Clip\nUnidad individual de video, audio o imagen.\n\n\nA.3.4 Trim\nAjuste fino del inicio o final de un clip.\n\n\nA.3.5 Render\nProceso de generar el archivo final exportado.\n\n\nA.3.6 Frame rate\nCantidad de fotogramas por segundo.\n\n\nA.3.7 Nodo\nBloque de operación usado en Fusion o Color.\n\n\nA.3.8 Keyframe\nPunto que define un cambio en una animación o parámetro.",
+    "crumbs": [
+      "Apéndices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Anexo A</span>"
+    ]
+  },
+  {
+    "objectID": "anexos/atajos-y-glosario.html#uso-recomendado-del-anexo",
+    "href": "anexos/atajos-y-glosario.html#uso-recomendado-del-anexo",
+    "title": "Apéndice A — Anexo A",
+    "section": "A.4 Uso recomendado del anexo",
+    "text": "A.4 Uso recomendado del anexo\nConsulta este anexo cuando olvides un término o quieras acelerar acciones repetitivas.",
+    "crumbs": [
+      "Apéndices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Anexo A</span>"
+    ]
+  },
+  {
+    "objectID": "anexos/atajos-y-glosario.html#referencias",
+    "href": "anexos/atajos-y-glosario.html#referencias",
+    "title": "Apéndice A — Anexo A",
+    "section": "A.5 Referencias",
+    "text": "A.5 Referencias\n\nManual oficial de DaVinci Resolve.\nReferencias generales.",
+    "crumbs": [
+      "Apéndices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Anexo A</span>"
+    ]
+  },
+  {
+    "objectID": "anexos/errores-carpetas-y-checklist.html",
+    "href": "anexos/errores-carpetas-y-checklist.html",
+    "title": "Apéndice B — Anexo B",
+    "section": "",
+    "text": "B.1 Errores frecuentes y solución",
+    "crumbs": [
+      "Apéndices",
+      "<span class='chapter-number'>B</span>  <span class='chapter-title'>Anexo B</span>"
+    ]
+  },
+  {
+    "objectID": "anexos/errores-carpetas-y-checklist.html#errores-frecuentes-y-solución",
+    "href": "anexos/errores-carpetas-y-checklist.html#errores-frecuentes-y-solución",
+    "title": "Apéndice B — Anexo B",
+    "section": "",
+    "text": "B.1.1 El audio está muy bajo\nRevisa ganancia, normalización y equilibrio con la música.\n\n\nB.1.2 El video exportado pesa demasiado\nReduce bitrate o usa una configuración pensada para web.\n\n\nB.1.3 Aparecen clips offline\nEso suele pasar cuando se movieron archivos fuera de la ruta original.\n\n\nB.1.4 El proyecto se siente desordenado\nRevisa bins, nombres de archivos y separación de pistas.",
+    "crumbs": [
+      "Apéndices",
+      "<span class='chapter-number'>B</span>  <span class='chapter-title'>Anexo B</span>"
+    ]
+  },
+  {
+    "objectID": "anexos/errores-carpetas-y-checklist.html#estructura-recomendada-de-carpetas",
+    "href": "anexos/errores-carpetas-y-checklist.html#estructura-recomendada-de-carpetas",
+    "title": "Apéndice B — Anexo B",
+    "section": "B.2 Estructura recomendada de carpetas",
+    "text": "B.2 Estructura recomendada de carpetas\nUna base simple y funcional:\n\nproyecto/\nvideo/\naudio/\nimagenes/\ngraficos/\nexportaciones/\nrespaldo/",
+    "crumbs": [
+      "Apéndices",
+      "<span class='chapter-number'>B</span>  <span class='chapter-title'>Anexo B</span>"
+    ]
+  },
+  {
+    "objectID": "anexos/errores-carpetas-y-checklist.html#checklist-antes-de-exportar",
+    "href": "anexos/errores-carpetas-y-checklist.html#checklist-antes-de-exportar",
+    "title": "Apéndice B — Anexo B",
+    "section": "B.3 Checklist antes de exportar",
+    "text": "B.3 Checklist antes de exportar\n\nVerificar que no haya espacios negros.\nRevisar ortografía de títulos.\nConfirmar niveles de audio.\nRevisar color general.\nConfirmar resolución y frame rate.\nElegir formato correcto.\nComprobar carpeta de salida.",
+    "crumbs": [
+      "Apéndices",
+      "<span class='chapter-number'>B</span>  <span class='chapter-title'>Anexo B</span>"
+    ]
+  },
+  {
+    "objectID": "anexos/errores-carpetas-y-checklist.html#consejo-final",
+    "href": "anexos/errores-carpetas-y-checklist.html#consejo-final",
+    "title": "Apéndice B — Anexo B",
+    "section": "B.4 Consejo final",
+    "text": "B.4 Consejo final\nLa mayoría de errores en principiantes no son técnicos, sino de organización y revisión insuficiente.",
+    "crumbs": [
+      "Apéndices",
+      "<span class='chapter-number'>B</span>  <span class='chapter-title'>Anexo B</span>"
+    ]
+  },
+  {
+    "objectID": "anexos/errores-carpetas-y-checklist.html#referencias",
+    "href": "anexos/errores-carpetas-y-checklist.html#referencias",
+    "title": "Apéndice B — Anexo B",
+    "section": "B.5 Referencias",
+    "text": "B.5 Referencias\n\nManual oficial de gestión de medios y exportación.\nReferencias generales.",
+    "crumbs": [
+      "Apéndices",
+      "<span class='chapter-number'>B</span>  <span class='chapter-title'>Anexo B</span>"
+    ]
+  },
+  {
+    "objectID": "anexos/flujo-produccion-audiovisual.html",
+    "href": "anexos/flujo-produccion-audiovisual.html",
+    "title": "Apéndice C — Anexo C",
+    "section": "",
+    "text": "D Flujo de producción audiovisual\nEste anexo resume las tres grandes etapas de un proyecto audiovisual y muestra cómo se conectan entre sí antes de llegar a la edición final en DaVinci Resolve.",
+    "crumbs": [
+      "Apéndices",
+      "<span class='chapter-number'>C</span>  <span class='chapter-title'>Anexo C</span>"
+    ]
+  },
+  {
+    "objectID": "anexos/flujo-produccion-audiovisual.html#diagramas-por-etapa",
+    "href": "anexos/flujo-produccion-audiovisual.html#diagramas-por-etapa",
+    "title": "Apéndice C — Anexo C",
+    "section": "D.1 Diagramas por etapa",
+    "text": "D.1 Diagramas por etapa\n\nD.1.1 Preproducción\n\nLa preproducción define lo que se va a grabar y cómo se va a ejecutar. Aquí se busca reducir improvisaciones y problemas posteriores.\n\nD.1.1.1 Tareas clave\n\ndefinir objetivo del video,\nidentificar público y formato,\nescribir guion, escaleta o lista de escenas,\npreparar lista de planos,\nelegir locaciones,\nrevisar permisos,\nplanificar horarios,\norganizar equipo técnico y humano.\n\n\n\n\nD.1.2 Producción\n\nLa producción es la etapa de grabación. Lo importante aquí es capturar material suficiente, claro y bien organizado.\n\nD.1.2.1 Tareas clave\n\npreparar cámara, micrófonos e iluminación,\nverificar baterías, memoria y almacenamiento,\ngrabar toma principal y tomas de apoyo,\ncuidar continuidad visual y sonora,\nregistrar varias versiones cuando sea necesario,\nrespaldar el material al terminar.\n\n\n\n\nD.1.3 Postproducción\n\nLa postproducción convierte el material grabado en una pieza final. Es la fase donde DaVinci Resolve tiene mayor protagonismo.\n\nD.1.3.1 Tareas clave\n\ndescargar y ordenar archivos,\ncrear proyecto y timeline,\nhacer selección de tomas,\nmontar una primera versión,\nlimpiar audio y ajustar niveles,\ncorregir color,\nañadir títulos y elementos gráficos,\nrevisar,\nexportar y entregar.",
+    "crumbs": [
+      "Apéndices",
+      "<span class='chapter-number'>C</span>  <span class='chapter-title'>Anexo C</span>"
+    ]
+  },
+  {
+    "objectID": "anexos/flujo-produccion-audiovisual.html#relación-con-davinci-resolve",
+    "href": "anexos/flujo-produccion-audiovisual.html#relación-con-davinci-resolve",
+    "title": "Apéndice C — Anexo C",
+    "section": "D.2 Relación con DaVinci Resolve",
+    "text": "D.2 Relación con DaVinci Resolve\nDentro del flujo de Resolve, la etapa de postproducción se conecta así:\n\nMedia: importación y organización.\nCut/Edit: montaje.\nFairlight: audio.\nColor: corrección y continuidad.\nDeliver: exportación.",
+    "crumbs": [
+      "Apéndices",
+      "<span class='chapter-number'>C</span>  <span class='chapter-title'>Anexo C</span>"
+    ]
+  },
+  {
+    "objectID": "anexos/flujo-produccion-audiovisual.html#idea-clave",
+    "href": "anexos/flujo-produccion-audiovisual.html#idea-clave",
+    "title": "Apéndice C — Anexo C",
+    "section": "D.3 Idea clave",
+    "text": "D.3 Idea clave\nMuchos problemas de edición se originan antes de abrir Resolve. Una buena preproducción y una grabación ordenada reducen correcciones innecesarias en postproducción.",
+    "crumbs": [
+      "Apéndices",
+      "<span class='chapter-number'>C</span>  <span class='chapter-title'>Anexo C</span>"
+    ]
+  },
+  {
+    "objectID": "anexos/flujo-produccion-audiovisual.html#referencias",
+    "href": "anexos/flujo-produccion-audiovisual.html#referencias",
+    "title": "Apéndice C — Anexo C",
+    "section": "D.4 Referencias",
+    "text": "D.4 Referencias\n\nManual del principiante de DaVinci Resolve.\nGuía del editor de DaVinci Resolve.\nGuía de edición ágil con DaVinci Resolve.\nReferencias generales.",
+    "crumbs": [
+      "Apéndices",
+      "<span class='chapter-number'>C</span>  <span class='chapter-title'>Anexo C</span>"
+    ]
+  },
+  {
+    "objectID": "references.html",
+    "href": "references.html",
+    "title": "Apéndice D — Referencias",
+    "section": "",
+    "text": "E Referencias generales\nEstas referencias sirven como base para ampliar el curso y contrastar conceptos con material oficial y técnico.",
+    "crumbs": [
+      "Apéndices",
+      "<span class='chapter-number'>D</span>  <span class='chapter-title'>Referencias</span>"
+    ]
+  },
+  {
+    "objectID": "references.html#fuentes-oficiales-recomendadas",
+    "href": "references.html#fuentes-oficiales-recomendadas",
+    "title": "Apéndice D — Referencias",
+    "section": "E.1 Fuentes oficiales recomendadas",
+    "text": "E.1 Fuentes oficiales recomendadas\n\nBlackmagic Design. DaVinci Resolve Reference Manual.\nBlackmagic Design. The Beginner’s Guide to DaVinci Resolve.\nBlackmagic Design. The Editor’s Guide to DaVinci Resolve.\nBlackmagic Design. The Colorist Guide to DaVinci Resolve.\nBlackmagic Design. The Fairlight Audio Guide to DaVinci Resolve.\nBlackmagic Design. The Visual Effects Guide to DaVinci Resolve.",
+    "crumbs": [
+      "Apéndices",
+      "<span class='chapter-number'>D</span>  <span class='chapter-title'>Referencias</span>"
+    ]
+  },
+  {
+    "objectID": "references.html#material-disponible-en-la-carpeta-books",
+    "href": "references.html#material-disponible-en-la-carpeta-books",
+    "title": "Apéndice D — Referencias",
+    "section": "E.2 Material disponible en la carpeta books/",
+    "text": "E.2 Material disponible en la carpeta books/\nAdemás del material oficial general, este proyecto cuenta con documentos locales que sirvieron para complementar el curso:\n\nbooks/DaVinci-Resolve-20_Beginners-Guide.pdf\nbooks/DaVinci-Resolve-20-Editors-Guide.pdf\nbooks/DaVinci-Resolve-20-Colorist-Guide.pdf\nbooks/DaVinci-Resolve-20-Fairlight-Audio-Post.pdf\nbooks/DaVinci-Resolve-20-Fusion-Visual-Effects.pdf\nbooks/DaVinci_Resolve_20_New_Features_Guide.pdf\nbooks/DaVinci_Resolve_Studio_20_Features.pdf\nbooks/GUIA-DE-EDICION-AGIL-CON-DAVINCI-RESOLVE.pdf\nbooks/Atajos DaVinci.pdf\nbooks/17 Davinci Resolve Guia_Esp.pdf\nbooks/Manual_DaVinci_2020.pdf",
+    "crumbs": [
+      "Apéndices",
+      "<span class='chapter-number'>D</span>  <span class='chapter-title'>Referencias</span>"
+    ]
+  },
+  {
+    "objectID": "references.html#qué-consultar-según-el-tema",
+    "href": "references.html#qué-consultar-según-el-tema",
+    "title": "Apéndice D — Referencias",
+    "section": "E.3 Qué consultar según el tema",
+    "text": "E.3 Qué consultar según el tema\n\nInterfaz, edición y timeline: manual general y guía del editor.\nColor: guía del colorista y secciones de la página Color.\nAudio: guía de Fairlight.\nFusion: guía de efectos visuales y capítulos de composición.\nExportación: secciones de Deliver y render.\nFlujo de aprendizaje rápido en español: guía de edición ágil y guía de atajos.",
+    "crumbs": [
+      "Apéndices",
+      "<span class='chapter-number'>D</span>  <span class='chapter-title'>Referencias</span>"
+    ]
+  },
+  {
+    "objectID": "references.html#uso-recomendado-de-las-referencias",
+    "href": "references.html#uso-recomendado-de-las-referencias",
+    "title": "Apéndice D — Referencias",
+    "section": "E.4 Uso recomendado de las referencias",
+    "text": "E.4 Uso recomendado de las referencias\n\nUsa el manual como fuente principal de consulta técnica.\nUsa las guías de entrenamiento para practicar con ejercicios.\nContrasta términos del curso con el glosario y los anexos.",
+    "crumbs": [
+      "Apéndices",
+      "<span class='chapter-number'>D</span>  <span class='chapter-title'>Referencias</span>"
+    ]
+  },
+  {
+    "objectID": "references.html#nota-de-publicación",
+    "href": "references.html#nota-de-publicación",
+    "title": "Apéndice D — Referencias",
+    "section": "E.5 Nota de publicación",
+    "text": "E.5 Nota de publicación\nEste proyecto está estructurado en archivos .qmd para poder renderizarse con Quarto y publicarse en GitHub Pages generando el sitio final dentro de docs/.",
+    "crumbs": [
+      "Apéndices",
+      "<span class='chapter-number'>D</span>  <span class='chapter-title'>Referencias</span>"
+    ]
+  }
+]

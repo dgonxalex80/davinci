@@ -1,0 +1,55 @@
+---
+title: "Capítulo 18"
+---
+
+# Buenas prácticas de edición
+
+## Objetivo
+
+Adoptar hábitos de trabajo que reduzcan errores y mejoren velocidad.
+
+## Cómo organizar proyectos
+
+La organización debe mantenerse tanto fuera como dentro de Resolve.
+
+## Cómo no perder archivos
+
+-   No muevas archivos después de importarlos.
+-   Usa carpetas estables.
+-   Haz respaldos periódicos.
+
+## Cómo nombrar exportaciones
+
+Usa nombres con estructura:
+
+-   proyecto,
+-   versión,
+-   fecha o número.
+
+## Respaldo del trabajo
+
+Guardar varias versiones evita perder horas de edición por un error o archivo corrupto.
+
+## Errores de principiantes
+
+-   empezar sin organizar,
+-   usar demasiados efectos,
+-   ignorar el audio,
+-   exportar sin revisar.
+
+## Consejos para editar más rápido
+
+-   aprende atajos,
+-   usa bins,
+-   decide primero qué sobra,
+-   deja el detalle fino para el final.
+
+## Mini práctica
+
+Crea una convención de nombres para proyectos y exportaciones y aplícala a tu siguiente ejercicio.
+
+## Referencias sugeridas
+
+-   [Anexo de errores y checklist](../anexos/errores-carpetas-y-checklist.qmd).
+-   [Anexo de atajos](../anexos/atajos-y-glosario.qmd).
+-   [Referencias generales](../references.qmd).

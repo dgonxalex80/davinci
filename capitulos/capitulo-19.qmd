@@ -1,0 +1,46 @@
+---
+title: "Capítulo 19"
+---
+
+# Ejercicios para practicar
+
+## Objetivo
+
+Proponer ejercicios concretos para reforzar habilidades básicas.
+
+## Ejercicio 1. Presentación personal
+
+Graba un video corto hablando a cámara y elimina errores y pausas.
+
+## Ejercicio 2. Video familiar
+
+Usa clips cotidianos, agrega música y crea una secuencia con sentido.
+
+## Ejercicio 3. Video corto para redes
+
+Haz una pieza breve, directa y con ritmo más dinámico.
+
+## Ejercicio 4. Sincronizar voz con imágenes
+
+Combina narración con recursos visuales de apoyo.
+
+## Ejercicio 5. Corregir audio bajo
+
+Aplica ajuste de volumen y mejora de claridad.
+
+## Ejercicio 6. Mejorar color de un clip oscuro
+
+Corrige exposición y contraste sin destruir detalles.
+
+## Método recomendado
+
+Haz cada ejercicio en una sesión diferente y guarda una versión final por práctica.
+
+## Mini práctica
+
+Elige uno de los ejercicios y define un objetivo técnico claro antes de empezar.
+
+## Referencias sugeridas
+
+-   Volver a los capítulos relacionados según la práctica.
+-   [Referencias generales](../references.qmd).

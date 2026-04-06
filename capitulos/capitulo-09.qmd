@@ -1,0 +1,50 @@
+---
+title: "Capítulo 9"
+---
+
+# Transiciones y ritmo visual
+
+## Objetivo
+
+Usar transiciones con criterio y mejorar el ritmo general del video.
+
+## Qué es una transición
+
+Es el paso visual o sonoro entre un clip y otro.
+
+## Cortes directos
+
+Son la transición más común y normalmente la mejor opción.
+
+## Fundidos
+
+Los fundidos de entrada y salida se usan para iniciar o cerrar escenas con suavidad.
+
+## Transiciones entre clips
+
+Pueden ayudar cuando hay cambio claro de tiempo, lugar o tono.
+
+## Cuándo no abusar
+
+Usar demasiadas transiciones distrae y hace que el video se sienta amateur.
+
+## Ritmo del video
+
+El ritmo mejora cuando:
+
+-   los cortes llegan a tiempo,
+-   no hay pausas innecesarias,
+-   cada plano aporta algo.
+
+## Regla práctica
+
+Si una transición llama más la atención que el contenido, probablemente sobra.
+
+## Mini práctica
+
+Monta una secuencia de 5 clips usando solo cortes directos y añade un fundido solo al inicio o al final.
+
+## Referencias sugeridas
+
+-   Manual oficial de transiciones.
+-   [Referencias generales](../references.qmd).

@@ -1,0 +1,80 @@
+---
+title: "Capítulo 2"
+---
+
+# Instalación y configuración inicial
+
+## Objetivo
+
+Instalar DaVinci Resolve correctamente y dejar preparado un entorno de trabajo ordenado.
+
+## Descarga e instalación
+
+La instalación comienza descargando el instalador correspondiente a tu sistema operativo desde el sitio oficial del fabricante. Durante este paso:
+
+-   elige la versión correcta,
+-   revisa compatibilidad,
+-   asegúrate de tener espacio libre.
+
+## Requisitos básicos del equipo
+
+Para empezar, conviene contar con:
+
+-   procesador moderno,
+-   memoria RAM suficiente,
+-   almacenamiento rápido,
+-   tarjeta gráfica compatible.
+
+Si el equipo es limitado, trabaja con resoluciones moderadas y pocos efectos.
+
+## Configuración inicial del programa
+
+Al abrir Resolve por primera vez, revisa:
+
+-   idioma,
+-   ubicación de caché,
+-   discos de trabajo,
+-   preferencias generales.
+
+## Ajustes de proyecto
+
+Antes de editar, define:
+
+-   resolución,
+-   frame rate,
+-   formato de audio.
+
+Cambiar estas bases a mitad del proyecto puede generar inconsistencias.
+
+## Carpetas de trabajo
+
+Una estructura simple evita problemas:
+
+-   `proyecto/`
+-   `video/`
+-   `audio/`
+-   `imagenes/`
+-   `exportaciones/`
+-   `respaldo/`
+
+## Organización previa del material
+
+Antes de abrir el editor:
+
+-   renombra archivos confusos,
+-   elimina duplicados,
+-   separa por sesión, escena o fecha.
+
+## Consejo práctico
+
+El tiempo invertido en ordenar archivos antes de editar se recupera después con menos errores y búsquedas más rápidas.
+
+## Mini práctica
+
+Crea una carpeta de proyecto con subcarpetas para video, audio e imágenes. Luego abre Resolve y configura un proyecto nuevo.
+
+## Referencias sugeridas
+
+-   Manual oficial de instalación y configuración.
+-   [Anexo de estructura de carpetas](../anexos/errores-carpetas-y-checklist.qmd).
+-   [Referencias generales](../references.qmd).

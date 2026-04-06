@@ -1,0 +1,46 @@
+---
+title: "Capítulo 15"
+---
+
+# Velocidad, zoom y efectos básicos
+
+## Objetivo
+
+Aplicar efectos sencillos con intención y sin exagerar.
+
+## Cámara lenta y rápida
+
+Modificar velocidad puede:
+
+-   destacar una acción,
+-   acelerar procesos,
+-   dar energía al montaje.
+
+## Congelar fotogramas
+
+Sirve para remarcar un instante concreto.
+
+## Zoom digital
+
+Permite acercar visualmente una toma cuando no se grabó con otro encuadre.
+
+## Reencuadre
+
+Ayuda a centrar mejor al sujeto o adaptar el material a otro formato.
+
+## Efectos sencillos
+
+Usa solo los que aporten claridad o énfasis.
+
+## Moderación
+
+Los efectos deben apoyar la historia, no sustituirla.
+
+## Mini práctica
+
+Aplica un cambio de velocidad a un clip y un zoom suave a otro, revisando que el resultado siga viéndose natural.
+
+## Referencias sugeridas
+
+-   Manual oficial de retime y transformaciones.
+-   [Referencias generales](../references.qmd).

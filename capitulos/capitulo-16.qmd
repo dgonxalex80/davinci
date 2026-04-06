@@ -1,0 +1,69 @@
+---
+title: "Capítulo 16"
+---
+
+# Exportación del proyecto
+
+## Objetivo
+
+Exportar videos correctamente según el destino final.
+
+## Qué es la página Deliver
+
+Es la sección desde donde preparas y generas el archivo final.
+
+## Configuraciones de exportación
+
+Debes revisar:
+
+-   formato,
+-   códec,
+-   resolución,
+-   frame rate,
+-   calidad,
+-   nombre y carpeta de salida.
+
+## Exportar en MP4
+
+Es la opción más común para web, clases y redes.
+
+## Exportar para YouTube
+
+Suele bastar con un preset para web y buena calidad visual sin peso excesivo.
+
+## Exportación rápida y presets
+
+DaVinci Resolve incluye opciones de exportación rápida y presets que agilizan la salida de videos para plataformas comunes. Esto es útil cuando:
+
+- necesitas una revisión rápida,
+- vas a publicar en web,
+- no quieres configurar todo manualmente.
+
+## Buena calidad sin archivos demasiado pesados
+
+Busca equilibrio entre nitidez y tamaño. Exportar al máximo no siempre es necesario.
+
+## Errores comunes
+
+-   exportar con resolución equivocada,
+-   usar un frame rate distinto al proyecto,
+-   olvidar revisar el audio,
+-   guardar en una ruta incorrecta.
+
+## Checklist mínimo antes de exportar
+
+1.  Reproduce el final del video.
+2.  Verifica títulos.
+3.  Revisa niveles de audio.
+4.  Confirma formato de salida.
+
+## Mini práctica
+
+Exporta un video corto en MP4 y revisa el archivo final antes de compartirlo.
+
+## Referencias sugeridas
+
+-   Manual oficial de Deliver y render.
+-   Guías del principiante y de novedades sobre Quick Export y presets de salida.
+-   [Anexo de checklist](../anexos/errores-carpetas-y-checklist.qmd).
+-   [Referencias generales](../references.qmd).

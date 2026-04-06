@@ -1,0 +1,67 @@
+---
+title: "Capítulo 11"
+---
+
+# Trabajo con audio
+
+## Objetivo
+
+Mejorar el audio del proyecto con ajustes simples y efectivos.
+
+## Importar música y voz
+
+Mantén voz y música en pistas separadas para controlarlas por independiente.
+
+## Mono y estéreo
+
+Entender la diferencia ayuda a evitar problemas de reproducción y balance.
+
+## Subir y bajar volumen
+
+Ajusta niveles con criterio. La voz principal debe entenderse siempre.
+
+## Cortar audio
+
+Al igual que el video, el audio debe limpiarse de errores, silencios y sobras.
+
+## Fundidos de audio
+
+Ayudan a evitar entradas o salidas bruscas.
+
+## Monitoreo y orden de pistas
+
+Conviene escuchar el proyecto con atención y mantener un orden claro de pistas:
+
+- voz principal,
+- música,
+- efectos,
+- ambiente.
+
+También es útil nombrar pistas y diferenciarlas para evitar errores al mezclar.
+
+## Balance entre voz, música y efectos
+
+Una mezcla básica debe priorizar:
+
+1.  claridad de voz,
+2.  música de apoyo,
+3.  efectos solo cuando aportan.
+
+## Evitar saturación y distorsión
+
+Si el audio llega demasiado alto, perderá calidad y sonará desagradable.
+
+## Consejo práctico
+
+Antes de exportar, escucha con audífonos y con parlantes. Los problemas cambian según el dispositivo.
+
+## Mini práctica
+
+Ajusta una voz principal y baja la música hasta que la narración se entienda sin esfuerzo.
+
+## Referencias sugeridas
+
+-   Manual oficial de audio y mezcla básica.
+-   Guía de Fairlight sobre organización de pistas, niveles y edición de diálogo.
+-   [Anexo de errores frecuentes](../anexos/errores-carpetas-y-checklist.qmd).
+-   [Referencias generales](../references.qmd).

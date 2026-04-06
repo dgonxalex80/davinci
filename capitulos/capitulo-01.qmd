@@ -1,0 +1,95 @@
+---
+title: "Capítulo 1"
+---
+
+# Introducción a DaVinci Resolve
+
+## Objetivo
+
+Comprender qué es DaVinci Resolve, para qué sirve y cómo encaja cada página principal dentro del flujo de trabajo.
+
+## Qué es DaVinci Resolve
+
+DaVinci Resolve es un programa de edición de video profesional que integra en una sola aplicación:
+
+-   edición,
+-   corrección de color,
+-   composición,
+-   audio,
+-   exportación.
+
+Su gran ventaja es que permite trabajar en casi todas las etapas del video sin cambiar de software.
+
+## Para qué sirve
+
+Puedes usarlo para:
+
+-   editar videos para YouTube o redes sociales,
+-   montar entrevistas,
+-   crear cortos,
+-   corregir color,
+-   limpiar audio,
+-   hacer títulos y animaciones básicas.
+
+## Versión gratuita vs Studio
+
+La versión gratuita cubre perfectamente el aprendizaje inicial. La versión Studio añade funciones avanzadas como:
+
+-   más efectos,
+-   herramientas extra de inteligencia artificial,
+-   soporte ampliado para formatos y aceleración avanzada.
+
+## Páginas principales
+
+### Media
+
+Sirve para importar y revisar el material.
+
+### Cut
+
+Está pensada para edición rápida, recorte ágil y armado veloz de secuencias.
+
+### Edit
+
+Es la página principal para edición tradicional y detallada.
+
+### Fusion
+
+Se usa para composición, motion graphics y efectos basados en nodos.
+
+### Color
+
+Permite corregir y estilizar la imagen.
+
+### Fairlight
+
+Está orientada a mezcla, limpieza y mejora del audio.
+
+### Deliver
+
+Sirve para exportar el proyecto final.
+
+## Flujo general de trabajo
+
+Un flujo simple suele ser:
+
+1.  Importar archivos.
+2.  Organizar clips.
+3.  Montar la secuencia.
+4.  Limpiar audio.
+5.  Ajustar color.
+6.  Exportar.
+
+## Idea clave
+
+No necesitas dominar todas las páginas al principio. Con **Media, Edit, Color y Deliver** puedes resolver la mayoría de proyectos básicos.
+
+## Mini práctica
+
+Abre Resolve e identifica visualmente cada página. No edites nada todavía; solo ubica su función.
+
+## Referencias sugeridas
+
+-   Manual oficial de DaVinci Resolve.
+-   Guías de entrenamiento de Blackmagic Design.
+-   [Referencias generales](../references.qmd).
